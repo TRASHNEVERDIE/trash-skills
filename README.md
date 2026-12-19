@@ -1,9 +1,11 @@
 # TRASH Skills
 
-2000 practical agent skills for game development, vertical video, design,
-small-business marketing, coding, AI, defensive security, writing, 3D,
-and everyday creator life — written as original playbooks by
-TRASHNEVERDIE COMPANY.
+3,500 practical agent skills for game development and Roblox, vertical
+video, photo and audio, design, Indonesian UMKM and small-business
+marketing, coding, data and AI, education and languages, career, money,
+health and wellness, home and travel, creator and community work, music,
+writing and crafts, tech support, defensive security, and everyday life —
+written as original playbooks by TRASHNEVERDIE COMPANY.
 
 Each skill is a single `SKILL.md` file: YAML frontmatter (`name`,
 `description`) plus a focused workflow an AI agent (or a human) can follow —
@@ -31,7 +33,7 @@ Adjust the destination to your agent's configured skills directory
 Restart the agent or reload skills, then invoke a skill by name or let the
 agent pick it up from its description.
 
-## The 2000 skills
+## The 3,500 skills
 
 ### Roblox game development (34)
 
@@ -2299,3 +2301,1653 @@ MIT — see [LICENSE](LICENSE). Copyright (c) 2026 TRASHNEVERDIE COMPANY.
 | [software-license-compliance-basics](skills/software-license-compliance-basics/SKILL.md) | Keep software use legal across personal, business, fonts, and open-source components. |
 | [sulawesi-overland-exploration](skills/sulawesi-overland-exploration/SKILL.md) | Plan Sulawesi overland exploration across Toraja, lakes, and coasts with long transfers and cultural sensitivity. |
 | [sumatra-highlands-road-route](skills/sumatra-highlands-road-route/SKILL.md) | Plan a Sumatra highlands road route through lakes, volcano towns, and long winding drives with realistic pacing. |
+
+### UX research, design systems & short-form video specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [affinity-diagram-synthesis](skills/affinity-diagram-synthesis/SKILL.md) | Synthesize qualitative research into an affinity diagram that groups evidence into defensible themes, not topic buckets. |
+| [card-sorting-information-architecture](skills/card-sorting-information-architecture/SKILL.md) | Run open, closed, and hybrid card sorts to learn users' mental models for navigation and content grouping. |
+| [cognitive-walkthrough-method](skills/cognitive-walkthrough-method/SKILL.md) | Apply cognitive walkthroughs to test whether first-time users can learn a flow by exploration, step by step. |
+| [component-api-documentation](skills/component-api-documentation/SKILL.md) | Document component APIs (props, slots, events, accessibility) so designers and developers use components correctly the first time. |
+| [contextual-inquiry-fieldwork](skills/contextual-inquiry-fieldwork/SKILL.md) | Plan contextual inquiry sessions that observe people doing real work in their environment and interpret findings with them. |
+| [design-system-audit-inventory](skills/design-system-audit-inventory/SKILL.md) | Audit a design system inventory to find duplicate, orphaned, and inconsistent components across products. |
+| [diary-study-design-analysis](skills/diary-study-design-analysis/SKILL.md) | Design diary studies that capture behavior over time without exhausting participants or drowning in unstructured entries. |
+| [figma-branching-version-control](skills/figma-branching-version-control/SKILL.md) | Use Figma branching and version history to explore design changes safely and merge without overwriting teammates' work. |
+| [figma-component-properties](skills/figma-component-properties/SKILL.md) | Use Figma component properties (boolean, text, instance swap, variant) to make components flexible without variant explosion. |
+| [figma-dev-mode-handoff](skills/figma-dev-mode-handoff/SKILL.md) | Prepare Figma files for Dev Mode handoff so engineers get specs, tokens, and assets without designer archaeology. |
+| [figma-variants-state-matrix](skills/figma-variants-state-matrix/SKILL.md) | Build complete variant state matrices in Figma covering interaction, validation, and responsive states without gaps. |
+| [first-click-testing-analysis](skills/first-click-testing-analysis/SKILL.md) | Use first-click tests to check whether users start tasks in the right place, since first clicks predict eventual success. |
+| [five-second-test-interpretation](skills/five-second-test-interpretation/SKILL.md) | Run five-second tests to measure first impressions, message clarity, and what users remember from a screen. |
+| [heuristic-evaluation-reporting](skills/heuristic-evaluation-reporting/SKILL.md) | Conduct heuristic evaluations that produce prioritized, evidence-based findings instead of opinion lists. |
+| [jobs-to-be-done-interviews](skills/jobs-to-be-done-interviews/SKILL.md) | Run Jobs-to-Be-Done switch interviews that reconstruct the timeline, forces, and trade-offs behind a purchase or change. |
+| [journey-map-facilitation](skills/journey-map-facilitation/SKILL.md) | Facilitate journey mapping that aligns teams on the end-to-end experience, pain points, and opportunity ownership. |
+| [moderated-interview-guide-design](skills/moderated-interview-guide-design/SKILL.md) | Design a moderated interview guide with funnel questions, neutral probes, and time-boxed sections that surface real behavior. |
+| [participant-recruitment-screening](skills/participant-recruitment-screening/SKILL.md) | Recruit the right UX research participants with screeners that filter behavior without leaking the desired answers. |
+| [persona-evidence-auditing](skills/persona-evidence-auditing/SKILL.md) | Audit personas for evidence quality so teams stop designing for fictional characters with invented details. |
+| [reels-audio-mix-voiceover](skills/reels-audio-mix-voiceover/SKILL.md) | Mix voiceover, music, and natural sound for Reels so speech stays clear on phone speakers. |
+| [reels-before-after-transformation](skills/reels-before-after-transformation/SKILL.md) | Film a before/after transformation Reel with matched angles and honest lighting. |
+| [reels-cover-frame-design](skills/reels-cover-frame-design/SKILL.md) | Choose and design a Reel cover frame that stays legible in the profile grid and search results. |
+| [reels-insights-metric-review](skills/reels-insights-metric-review/SKILL.md) | Review Instagram Reels insights weekly to decide topics, lengths, and formats with data. |
+| [service-blueprint-mapping](skills/service-blueprint-mapping/SKILL.md) | Build service blueprints that connect customer actions to frontstage, backstage, and support processes and failure points. |
+| [short-form-retention-graph-reading](skills/short-form-retention-graph-reading/SKILL.md) | Read a retention graph to find exactly where viewers leave and what to change next time. |
+| [short-form-script-beats-30s](skills/short-form-script-beats-30s/SKILL.md) | Write a 30-second short-form script in timed beats: hook, tension, steps, payoff, and call to action. |
+| [short-form-series-episode-planning](skills/short-form-series-episode-planning/SKILL.md) | Plan a short-form series with a repeatable format, episode arc, and numbering viewers can binge. |
+| [shorts-audience-retention-fixes](skills/shorts-audience-retention-fixes/SKILL.md) | Fix specific Shorts retention problems: weak opens, mid-video sag, and abrupt endings. |
+| [shorts-loop-ending-design](skills/shorts-loop-ending-design/SKILL.md) | End a YouTube Short so the final frame and sentence flow naturally back into the opening for replays. |
+| [shorts-pov-camera-angles](skills/shorts-pov-camera-angles/SKILL.md) | Use POV and over-shoulder angles in Shorts to put the viewer inside the action. |
+| [shorts-title-hashtag-pack](skills/shorts-title-hashtag-pack/SKILL.md) | Write a Shorts title and hashtag set that clarifies topic for search without stuffing keywords. |
+| [stitch-commentary-structure](skills/stitch-commentary-structure/SKILL.md) | Build a Stitch that quotes a short clip fairly, then answers it with evidence or a better method. |
+| [tiktok-analytics-video-diagnosis](skills/tiktok-analytics-video-diagnosis/SKILL.md) | Diagnose a single TikTok's performance using traffic source, watch time, and audience data. |
+| [tiktok-comment-prompt-design](skills/tiktok-comment-prompt-design/SKILL.md) | Write comment prompts that invite specific, answerable replies instead of generic engagement bait. |
+| [tiktok-duet-response-format](skills/tiktok-duet-response-format/SKILL.md) | Structure a Duet that adds reaction, correction, or demonstration value beside the original video. |
+| [tiktok-hook-first-3-seconds](skills/tiktok-hook-first-3-seconds/SKILL.md) | Design a first-three-seconds hook that states the payoff, shows motion, and earns the next swipe-stop. |
+| [tiktok-live-repurpose-clips](skills/tiktok-live-repurpose-clips/SKILL.md) | Turn a TikTok LIVE session into standalone clips with context, captions, and clean starts and ends. |
+| [tiktok-trending-sound-selection](skills/tiktok-trending-sound-selection/SKILL.md) | Pick a trending sound that fits your niche and timing instead of chasing every viral audio. |
+| [tiktok-tutorial-step-reveal](skills/tiktok-tutorial-step-reveal/SKILL.md) | Teach a multi-step process on TikTok with numbered reveals paced for saves and replays. |
+| [tree-testing-navigation-validation](skills/tree-testing-navigation-validation/SKILL.md) | Validate navigation labels and hierarchy with tree tests that measure findability without visual design distractions. |
+| [unmoderated-test-task-writing](skills/unmoderated-test-task-writing/SKILL.md) | Write unmoderated usability test tasks that are realistic, unbiased, and scorable without a moderator present. |
+| [user-flow-diagramming](skills/user-flow-diagramming/SKILL.md) | Diagram user flows that cover decisions, errors, and edge cases so screens are designed as a system, not isolated pages. |
+| [ux-research-plan-writing](skills/ux-research-plan-writing/SKILL.md) | Write a decision-focused UX research plan that ties questions, methods, participants, and deadlines to a product decision. |
+| [vertical-broll-shot-list](skills/vertical-broll-shot-list/SKILL.md) | Plan a vertical B-roll shot list that covers every script line with 9:16-safe framing. |
+| [vertical-product-demo-15s](skills/vertical-product-demo-15s/SKILL.md) | Demo a product in 15 vertical seconds: problem, use, result, and one proof detail. |
+| [vertical-video-caption-burn-in](skills/vertical-video-caption-burn-in/SKILL.md) | Burn in readable captions for vertical video with correct timing, line breaks, and safe-zone placement. |
+| [vertical-video-color-grade-mobile](skills/vertical-video-color-grade-mobile/SKILL.md) | Grade vertical phone footage for consistent skin tones and contrast across clips and lighting changes. |
+| [vertical-video-text-hierarchy](skills/vertical-video-text-hierarchy/SKILL.md) | Design on-screen text hierarchy for vertical video: headline, support line, and caption roles. |
+| [vertical-video-thumbnail-ab-test](skills/vertical-video-thumbnail-ab-test/SKILL.md) | A/B test vertical video covers or opening frames with one variable changed at a time. |
+| [wireframe-fidelity-decisions](skills/wireframe-fidelity-decisions/SKILL.md) | Choose wireframe fidelity deliberately so stakeholders review structure and flow instead of arguing about colors. |
+
+### Short-form video, databases, APIs & backend specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [api-idempotency-key-design](skills/api-idempotency-key-design/SKILL.md) | Design idempotency keys for unsafe API operations so retries never double-charge or double-create. |
+| [api-pagination-cursor-design](skills/api-pagination-cursor-design/SKILL.md) | Design cursor-based API pagination that stays stable under inserts and scales past offset limits. |
+| [api-rate-limiting-strategy](skills/api-rate-limiting-strategy/SKILL.md) | Design API rate limits by tier, endpoint cost, and abuse signals with clear 429 responses. |
+| [api-versioning-migration-plan](skills/api-versioning-migration-plan/SKILL.md) | Plan API versioning and client migration with deprecation headers, telemetry, and sunset dates. |
+| [background-job-queue-design](skills/background-job-queue-design/SKILL.md) | Design background job queues with visibility timeouts, dead letters, and per-queue concurrency. |
+| [cron-job-idempotency-audit](skills/cron-job-idempotency-audit/SKILL.md) | Audit cron and scheduled jobs for idempotency, overlap locking, and missed-run recovery. |
+| [dockerfile-layer-optimization](skills/dockerfile-layer-optimization/SKILL.md) | Optimize Dockerfiles for cache hits, small images, and reproducible builds with multi-stage patterns. |
+| [elasticsearch-mapping-design](skills/elasticsearch-mapping-design/SKILL.md) | Design Elasticsearch/OpenSearch mappings with correct field types, analyzers, and shard sizing. |
+| [graphql-n-plus-one-detection](skills/graphql-n-plus-one-detection/SKILL.md) | Detect and fix GraphQL N+1 queries with DataLoader batching and query logging. |
+| [graphql-schema-federation-planning](skills/graphql-schema-federation-planning/SKILL.md) | Plan GraphQL federation boundaries, entity keys, and ownership across services. |
+| [grpc-service-contract-design](skills/grpc-service-contract-design/SKILL.md) | Design gRPC protobuf contracts with backward-compatible evolution and deadline-aware clients. |
+| [mongodb-aggregation-pipeline-review](skills/mongodb-aggregation-pipeline-review/SKILL.md) | Review MongoDB aggregation pipelines for index use, stage ordering, and memory limits. |
+| [mongodb-schema-migration-plan](skills/mongodb-schema-migration-plan/SKILL.md) | Plan MongoDB schema migrations with dual-write or lazy migration and validation rules. |
+| [mysql-innodb-lock-debugging](skills/mysql-innodb-lock-debugging/SKILL.md) | Debug MySQL InnoDB lock waits and deadlocks using performance_schema and SHOW ENGINE INNODB STATUS. |
+| [mysql-replication-lag-diagnosis](skills/mysql-replication-lag-diagnosis/SKILL.md) | Diagnose MySQL replica lag from long transactions, single-threaded apply, or network and disk bottlenecks. |
+| [postgres-connection-pool-sizing](skills/postgres-connection-pool-sizing/SKILL.md) | Size PostgreSQL connection pools (PgBouncer or app pools) from concurrency, query time, and database limits. |
+| [postgres-index-design-review](skills/postgres-index-design-review/SKILL.md) | Review PostgreSQL index proposals for column order, selectivity, partial predicates, and write overhead. |
+| [postgres-slow-query-triage](skills/postgres-slow-query-triage/SKILL.md) | Triage slow PostgreSQL queries using EXPLAIN ANALYZE, pg_stat_statements, and wait events before changing indexes or code. |
+| [postgres-vacuum-bloat-check](skills/postgres-vacuum-bloat-check/SKILL.md) | Diagnose PostgreSQL table and index bloat and tune autovacuum for update-heavy tables. |
+| [redis-cache-stampede-prevention](skills/redis-cache-stampede-prevention/SKILL.md) | Prevent Redis cache stampedes with request coalescing, early refresh, and jittered TTLs on hot keys. |
+| [redis-memory-eviction-audit](skills/redis-memory-eviction-audit/SKILL.md) | Audit Redis memory use, eviction policy, and big keys before hitting maxmemory in production. |
+| [reels-brand-safety-review](skills/reels-brand-safety-review/SKILL.md) | Review a Reel for brand safety: claims, music rights, disclosures, and comment-risk before posting. |
+| [reels-collab-post-planning](skills/reels-collab-post-planning/SKILL.md) | Plan an Instagram Collab Reel with shared roles, credit, timing, and audience fit. |
+| [reels-cross-post-adaptation](skills/reels-cross-post-adaptation/SKILL.md) | Adapt one video for TikTok, Reels, and Shorts with platform-specific captions, covers, and UI safe zones. |
+| [reels-myth-busting-format](skills/reels-myth-busting-format/SKILL.md) | Bust a niche myth on Reels by stating it fairly, testing it visibly, and giving the correct practice. |
+| [reels-save-worthy-checklist-video](skills/reels-save-worthy-checklist-video/SKILL.md) | Design a checklist Reel viewers save: clear items, readable pacing, and a screenshot-friendly summary. |
+| [reels-transition-match-cut](skills/reels-transition-match-cut/SKILL.md) | Execute match-cut transitions in Reels by aligning shape, movement, and framing between shots. |
+| [rest-error-response-standard](skills/rest-error-response-standard/SKILL.md) | Standardize REST error responses with stable codes, request IDs, and safe messages. |
+| [short-form-content-batch-shooting](skills/short-form-content-batch-shooting/SKILL.md) | Batch-shoot a week of short-form videos in one session without them looking identical. |
+| [short-form-content-calendar-30day](skills/short-form-content-calendar-30day/SKILL.md) | Build a 30-day short-form content calendar balancing pillars, series, trends, and rest days. |
+| [short-form-ugc-brief-writing](skills/short-form-ugc-brief-writing/SKILL.md) | Write a UGC brief for short-form creators covering hook options, must-show shots, claims, and deliverables. |
+| [shorts-listicle-countdown-format](skills/shorts-listicle-countdown-format/SKILL.md) | Format a countdown listicle Short with escalating value and a strongest-item finale. |
+| [shorts-playlist-series-organization](skills/shorts-playlist-series-organization/SKILL.md) | Organize Shorts into playlists and series shelves so binge-watching is effortless. |
+| [shorts-remix-trend-adaptation](skills/shorts-remix-trend-adaptation/SKILL.md) | Adapt a trending Shorts format to your niche while adding an original twist viewers remember. |
+| [shorts-voiceover-pacing-edit](skills/shorts-voiceover-pacing-edit/SKILL.md) | Edit voiceover pacing for Shorts by cutting breaths, tightening pauses, and matching cuts to emphasis. |
+| [sqlite-wal-mode-tuning](skills/sqlite-wal-mode-tuning/SKILL.md) | Tune SQLite WAL mode, synchronous settings, and checkpointing for embedded and small-server workloads. |
+| [tiktok-challenge-original-design](skills/tiktok-challenge-original-design/SKILL.md) | Design an original TikTok challenge with a simple repeatable action, clear rules, and a branded sound or hashtag. |
+| [tiktok-comment-reply-video](skills/tiktok-comment-reply-video/SKILL.md) | Turn a viewer comment into a reply video that answers fully and credits the asker. |
+| [tiktok-green-screen-explainer](skills/tiktok-green-screen-explainer/SKILL.md) | Use TikTok green screen to explain screenshots, charts, maps, and articles with clear pointing and pacing. |
+| [tiktok-posting-time-experiment](skills/tiktok-posting-time-experiment/SKILL.md) | Run a posting-time experiment that separates time-of-day effects from topic and hook quality. |
+| [tiktok-search-seo-captions](skills/tiktok-search-seo-captions/SKILL.md) | Write TikTok captions and on-screen text for search discovery using phrases viewers actually type. |
+| [tiktok-storytime-arc-structure](skills/tiktok-storytime-arc-structure/SKILL.md) | Structure a TikTok storytime with stakes, escalation, a turning point, and a payoff within minutes. |
+| [vertical-video-accessibility-captions](skills/vertical-video-accessibility-captions/SKILL.md) | Make vertical video accessible with captions, contrast, flashing safety, and audio description choices. |
+| [vertical-video-export-settings](skills/vertical-video-export-settings/SKILL.md) | Export vertical video with resolution, bitrate, frame rate, and color settings that survive platform compression. |
+| [vertical-video-lighting-small-room](skills/vertical-video-lighting-small-room/SKILL.md) | Light vertical video in a small room with one key light, window control, and background separation. |
+| [vertical-video-prop-styling](skills/vertical-video-prop-styling/SKILL.md) | Style props and set dressing for vertical video so the frame reads clearly at phone size. |
+| [vertical-video-speed-ramp](skills/vertical-video-speed-ramp/SKILL.md) | Use speed ramps in vertical video to compress waiting and emphasize key action moments. |
+| [vertical-video-teleprompter-delivery](skills/vertical-video-teleprompter-delivery/SKILL.md) | Deliver scripted vertical video from a teleprompter while keeping eye contact and natural expression. |
+| [webhook-delivery-reliability](skills/webhook-delivery-reliability/SKILL.md) | Build reliable webhook delivery with signing, retries, ordering notes, and receiver debugging tools. |
+| [websocket-reconnection-strategy](skills/websocket-reconnection-strategy/SKILL.md) | Design WebSocket reconnection with backoff, resume tokens, and missed-message recovery. |
+
+### DevOps, infrastructure & fitness habit specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [active-recovery-day-planning](skills/active-recovery-day-planning/SKILL.md) | Plan active recovery days with easy movement that supports training without adding fatigue. |
+| [ankle-mobility-balance-drills](skills/ankle-mobility-balance-drills/SKILL.md) | Improve ankle movement and steadiness with simple drills that support walking, stairs, and sport. |
+| [api-contract-testing-setup](skills/api-contract-testing-setup/SKILL.md) | Set up API contract tests between consumers and providers to catch breaking changes in CI. |
+| [balance-training-for-beginners](skills/balance-training-for-beginners/SKILL.md) | Develop everyday balance safely with progressive standing drills and environmental supports. |
+| [beginner-bodyweight-circuit-planning](skills/beginner-bodyweight-circuit-planning/SKILL.md) | Plan a safe beginner bodyweight circuit using foundational movements, sensible work-rest ratios, and gradual progression. |
+| [blue-green-deployment-plan](skills/blue-green-deployment-plan/SKILL.md) | Plan blue-green deployments with traffic switching, DB compatibility, and instant rollback. |
+| [canary-release-monitoring](skills/canary-release-monitoring/SKILL.md) | Run canary releases with progressive traffic, SLO comparison, and automatic halt criteria. |
+| [ci-flaky-test-quarantine](skills/ci-flaky-test-quarantine/SKILL.md) | Quarantine and fix flaky CI tests with detection, ownership, and expiry dates. |
+| [ci-pipeline-cache-optimization](skills/ci-pipeline-cache-optimization/SKILL.md) | Speed up CI pipelines with dependency caching, parallelism, and fail-fast job ordering. |
+| [core-stability-foundations](skills/core-stability-foundations/SKILL.md) | Build foundational core stability with breathing, bracing, and low-risk exercises that support daily movement. |
+| [database-backup-restore-drill](skills/database-backup-restore-drill/SKILL.md) | Run database backup and restore drills proving RPO/RTO with timed, verified recovery. |
+| [database-migration-rollback-plan](skills/database-migration-rollback-plan/SKILL.md) | Write database migration plans with expand-contract steps and tested rollback for each change. |
+| [docker-compose-local-dev-setup](skills/docker-compose-local-dev-setup/SKILL.md) | Set up Docker Compose local development that mirrors production services without production secrets. |
+| [docker-image-security-scan-triage](skills/docker-image-security-scan-triage/SKILL.md) | Triage container image vulnerability scans by exploitability, base image updates, and fix SLAs. |
+| [dumbbell-home-workout-structure](skills/dumbbell-home-workout-structure/SKILL.md) | Structure effective dumbbell workouts at home with exercise selection, sets, and progression using limited weights. |
+| [evening-wind-down-checklist](skills/evening-wind-down-checklist/SKILL.md) | Design a repeatable 60-minute evening wind-down that signals bedtime and protects sleep quality. |
+| [exercise-soreness-general-education](skills/exercise-soreness-general-education/SKILL.md) | Understand normal post-exercise muscle soreness, its typical timeline, and red flags that need medical attention. |
+| [feature-flag-cleanup-audit](skills/feature-flag-cleanup-audit/SKILL.md) | Audit and remove stale feature flags to reduce code paths and testing burden. |
+| [firewall-ufw-rule-design](skills/firewall-ufw-rule-design/SKILL.md) | Design UFW firewall rules with default deny, least-privilege ports, and safe remote changes. |
+| [hip-mobility-daily-routine](skills/hip-mobility-daily-routine/SKILL.md) | Maintain comfortable hip movement for walking, squatting, and sitting with a short daily routine. |
+| [home-workout-space-setup](skills/home-workout-space-setup/SKILL.md) | Set up a compact, safe home workout corner that removes friction from daily exercise. |
+| [hydration-during-exercise-planning](skills/hydration-during-exercise-planning/SKILL.md) | Plan fluid intake before, during, and after exercise for comfort and performance in different conditions. |
+| [incident-postmortem-backend](skills/incident-postmortem-backend/SKILL.md) | Write blameless backend incident postmortems with timeline, root cause, and tracked action items. |
+| [jump-rope-beginner-technique](skills/jump-rope-beginner-technique/SKILL.md) | Learn jump rope from scratch with sizing, footwork, and short intervals that build coordination and fitness. |
+| [kubernetes-pod-crashloop-debugging](skills/kubernetes-pod-crashloop-debugging/SKILL.md) | Debug Kubernetes CrashLoopBackOff pods via logs, events, probes, and resource limits. |
+| [kubernetes-resource-requests-tuning](skills/kubernetes-resource-requests-tuning/SKILL.md) | Tune Kubernetes CPU/memory requests and limits from real usage to stop throttling and OOMKills. |
+| [kubernetes-rolling-update-safety](skills/kubernetes-rolling-update-safety/SKILL.md) | Make Kubernetes rolling updates safe with readiness gates, surge settings, and rollback triggers. |
+| [linux-disk-full-incident-response](skills/linux-disk-full-incident-response/SKILL.md) | Respond to Linux disk-full incidents by finding culprits safely without deleting needed data. |
+| [linux-log-rotation-setup](skills/linux-log-rotation-setup/SKILL.md) | Set up logrotate and journald limits so logs never fill the disk while retaining needed history. |
+| [linux-systemd-service-authoring](skills/linux-systemd-service-authoring/SKILL.md) | Author systemd units with restart policy, sandboxing, resource limits, and journal logging. |
+| [linux-user-permission-audit](skills/linux-user-permission-audit/SKILL.md) | Audit Linux users, sudo rights, SSH keys, and file permissions on a server. |
+| [load-testing-capacity-planning](skills/load-testing-capacity-planning/SKILL.md) | Plan load tests that find capacity limits safely with realistic traffic models and SLO thresholds. |
+| [low-impact-cardio-options-guide](skills/low-impact-cardio-options-guide/SKILL.md) | Choose and rotate low-impact cardio options that raise heart rate while being kind to joints. |
+| [mobility-flow-for-desk-workers](skills/mobility-flow-for-desk-workers/SKILL.md) | Use a short daily mobility flow to counteract hours of sitting and restore comfortable movement. |
+| [morning-light-wake-routine](skills/morning-light-wake-routine/SKILL.md) | Build a gentle morning routine using daylight, movement, and a consistent wake time to start the day alert. |
+| [neck-and-shoulder-movement-breaks](skills/neck-and-shoulder-movement-breaks/SKILL.md) | Relieve everyday neck and shoulder stiffness from screens with gentle movement breaks and workspace tweaks. |
+| [nginx-reverse-proxy-config](skills/nginx-reverse-proxy-config/SKILL.md) | Configure Nginx as reverse proxy with correct headers, timeouts, buffering, and upstream health handling. |
+| [nginx-tls-certificate-renewal](skills/nginx-tls-certificate-renewal/SKILL.md) | Automate TLS certificate issuance and renewal for Nginx with monitoring before expiry. |
+| [observability-logging-standard](skills/observability-logging-standard/SKILL.md) | Define structured logging standards with correlation IDs, levels, and PII rules across services. |
+| [post-workout-cool-down-routine](skills/post-workout-cool-down-routine/SKILL.md) | Use a short cool-down to bring breathing down, restore comfortable range, and transition out of training. |
+| [pre-workout-snack-timing-guide](skills/pre-workout-snack-timing-guide/SKILL.md) | Time and choose pre-workout snacks for energy and stomach comfort across different session types. |
+| [progressive-overload-logging-basics](skills/progressive-overload-logging-basics/SKILL.md) | Track workouts so small, planned increases in reps, load, or time drive steady fitness progress. |
+| [resistance-band-workout-planning](skills/resistance-band-workout-planning/SKILL.md) | Plan full-body resistance band workouts with anchoring safety, tension selection, and progression. |
+| [rest-day-routine-design](skills/rest-day-routine-design/SKILL.md) | Design rest days that genuinely restore energy through sleep, food, light activity, and mental downtime. |
+| [secrets-rotation-runbook](skills/secrets-rotation-runbook/SKILL.md) | Rotate application secrets and API keys with dual-credential overlap and zero downtime. |
+| [ssh-hardening-checklist-server](skills/ssh-hardening-checklist-server/SKILL.md) | Harden SSH on a Linux server with key-only auth, fail2ban, and safe lockout prevention. |
+| [stair-climbing-fitness-habit](skills/stair-climbing-fitness-habit/SKILL.md) | Build cardiovascular fitness and leg strength by adding planned stair climbing to everyday routes. |
+| [walking-meeting-route-planning](skills/walking-meeting-route-planning/SKILL.md) | Turn suitable meetings and calls into walks with planned routes, timing, and note-taking safeguards. |
+| [workout-warm-up-sequence-design](skills/workout-warm-up-sequence-design/SKILL.md) | Design a five-to-ten-minute warm-up that prepares joints, muscles, and focus for the session ahead. |
+| [wrist-and-hand-mobility-breaks](skills/wrist-and-hand-mobility-breaks/SKILL.md) | Keep wrists and hands comfortable during typing-heavy days with mobility, stretch, and workload pacing. |
+
+### Nutrition, sleep, wellness & defensive security specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [account-recovery-kit-design](skills/account-recovery-kit-design/SKILL.md) | Build an offline recovery kit so account loss does not become permanent lockout. |
+| [activity-tracker-data-review](skills/activity-tracker-data-review/SKILL.md) | Review activity tracker data weekly to spot trends and make one useful adjustment without obsessing over numbers. |
+| [alcohol-free-evening-routine-ideas](skills/alcohol-free-evening-routine-ideas/SKILL.md) | Design satisfying alcohol-free evenings with alternative drinks, activities, and social scripts. |
+| [bedroom-temperature-comfort-setup](skills/bedroom-temperature-comfort-setup/SKILL.md) | Set up bedroom temperature, bedding, and airflow for comfortable, uninterrupted sleep. |
+| [body-scan-relaxation-practice](skills/body-scan-relaxation-practice/SKILL.md) | Use a guided body scan to release physical tension and build awareness from head to toe. |
+| [border-crossing-device-privacy](skills/border-crossing-device-privacy/SKILL.md) | Understand lawful options to protect device data when crossing borders. |
+| [browser-extension-risk-audit](skills/browser-extension-risk-audit/SKILL.md) | Audit browser extensions for excessive permissions, abandonment, and data collection. |
+| [caffeine-timing-and-sleep](skills/caffeine-timing-and-sleep/SKILL.md) | Adjust caffeine timing and amount to protect sleep while keeping the morning ritual you enjoy. |
+| [child-online-safety-settings](skills/child-online-safety-settings/SKILL.md) | Set age-appropriate device, app, and platform controls with the child involved. |
+| [community-fitness-class-selection](skills/community-fitness-class-selection/SKILL.md) | Choose community fitness classes that match your level, schedule, budget, and social preferences. |
+| [cookie-consent-privacy-review](skills/cookie-consent-privacy-review/SKILL.md) | Review cookie banners and trackers so consent choices are real and honored. |
+| [cooking-at-home-frequency-habit](skills/cooking-at-home-frequency-habit/SKILL.md) | Increase home cooking gradually with simple repeatable meals, batch strategies, and realistic scheduling. |
+| [credential-stuffing-defense-basics](skills/credential-stuffing-defense-basics/SKILL.md) | Defend accounts and login pages against automated reuse of leaked passwords. |
+| [data-breach-notification-playbook](skills/data-breach-notification-playbook/SKILL.md) | Prepare a calm, lawful notification process before a breach forces improvisation. |
+| [digital-footprint-reduction-plan](skills/digital-footprint-reduction-plan/SKILL.md) | Shrink a person's public data trail across search results, brokers, and old accounts. |
+| [digital-sunset-evening-habit](skills/digital-sunset-evening-habit/SKILL.md) | Create a digital sunset that ends recreational screen time before bed to protect sleep and attention. |
+| [doxxing-prevention-for-creators](skills/doxxing-prevention-for-creators/SKILL.md) | Protect a public creator's home, family, and routine from being identified. |
+| [elder-fraud-prevention-coaching](skills/elder-fraud-prevention-coaching/SKILL.md) | Coach older adults to recognize and resist common financial scams. |
+| [email-alias-privacy-system](skills/email-alias-privacy-system/SKILL.md) | Use email aliases to contain spam, track leaks, and protect the primary address. |
+| [fitness-goal-setting-framework](skills/fitness-goal-setting-framework/SKILL.md) | Set fitness goals that are specific, measurable, and process-based so progress survives motivation swings. |
+| [grocery-list-for-balanced-meals](skills/grocery-list-for-balanced-meals/SKILL.md) | Build a grocery list template that makes balanced meals easy and reduces impulse buys and waste. |
+| [investment-scam-red-flags](skills/investment-scam-red-flags/SKILL.md) | Evaluate investment offers for fraud signals before any money moves. |
+| [jet-lag-general-adjustment-tips](skills/jet-lag-general-adjustment-tips/SKILL.md) | Reduce jet lag with light, meal, and sleep timing strategies before, during, and after long flights. |
+| [journaling-for-stress-reflection](skills/journaling-for-stress-reflection/SKILL.md) | Use structured journaling to process stress, spot patterns, and turn rumination into next steps. |
+| [lost-device-remote-lock-drill](skills/lost-device-remote-lock-drill/SKILL.md) | Rehearse the first hour after a phone or laptop goes missing. |
+| [mindful-eating-practice-guide](skills/mindful-eating-practice-guide/SKILL.md) | Practise mindful eating to notice hunger, fullness, and flavour, and to make meals more satisfying. |
+| [mindfulness-meditation-beginner-guide](skills/mindfulness-meditation-beginner-guide/SKILL.md) | Start a sustainable mindfulness meditation practice with short sessions, posture basics, and handling a wandering mind. |
+| [nature-walk-mindfulness-practice](skills/nature-walk-mindfulness-practice/SKILL.md) | Combine walking in green spaces with mindful attention for restoration, gentle exercise, and mood support. |
+| [outdoor-exercise-weather-safety](skills/outdoor-exercise-weather-safety/SKILL.md) | Exercise outdoors safely across heat, cold, rain, and poor air quality with clothing and route adjustments. |
+| [pantry-staples-for-quick-meals](skills/pantry-staples-for-quick-meals/SKILL.md) | Stock a pantry and freezer that can produce a balanced meal in 15 minutes on low-energy days. |
+| [passkey-migration-planning](skills/passkey-migration-planning/SKILL.md) | Plan a phased move from passwords to passkeys without locking users out of critical accounts. |
+| [phishing-simulation-training-design](skills/phishing-simulation-training-design/SKILL.md) | Design ethical phishing simulations that teach rather than shame employees. |
+| [post-workout-meal-planning-basics](skills/post-workout-meal-planning-basics/SKILL.md) | Plan post-workout meals with protein, carbohydrate, and fluids to support recovery and daily nutrition. |
+| [progressive-muscle-relaxation-guide](skills/progressive-muscle-relaxation-guide/SKILL.md) | Practise progressive muscle relaxation by tensing and releasing muscle groups to learn the feeling of letting go. |
+| [protein-at-breakfast-habit-building](skills/protein-at-breakfast-habit-building/SKILL.md) | Add a reliable protein source to breakfast to support satiety, muscle, and steadier morning energy. |
+| [public-wifi-safety-protocol](skills/public-wifi-safety-protocol/SKILL.md) | Use public Wi-Fi safely for work and personal tasks while traveling. |
+| [qr-code-scam-awareness](skills/qr-code-scam-awareness/SKILL.md) | Teach people to verify QR codes before scanning and paying. |
+| [quit-smoking-support-planning](skills/quit-smoking-support-planning/SKILL.md) | Plan a quit-smoking attempt with trigger mapping, support options, and relapse-prevention strategies. |
+| [ransomware-prevention-for-families](skills/ransomware-prevention-for-families/SKILL.md) | Protect household computers and photos from ransomware with backups and habits. |
+| [ransomware-recovery-readiness](skills/ransomware-recovery-readiness/SKILL.md) | Prepare an organization to recover from ransomware without paying under pressure. |
+| [romance-scam-recognition-guide](skills/romance-scam-recognition-guide/SKILL.md) | Spot romance-scam patterns early and exit safely before money is sent. |
+| [secure-dns-configuration-guide](skills/secure-dns-configuration-guide/SKILL.md) | Configure encrypted, filtered DNS for a home or small office without breaking services. |
+| [session-token-hygiene-review](skills/session-token-hygiene-review/SKILL.md) | Review active sessions and tokens across accounts and revoke stale or risky access. |
+| [sim-swap-defense-checklist](skills/sim-swap-defense-checklist/SKILL.md) | Reduce the risk and impact of a fraudulent SIM swap on phone-number-based accounts. |
+| [stolen-laptop-data-protection](skills/stolen-laptop-data-protection/SKILL.md) | Limit damage after a laptop theft through encryption, revocation, and reporting. |
+| [travel-device-security-prep](skills/travel-device-security-prep/SKILL.md) | Prepare phones and laptops before travel to limit loss, theft, and account exposure. |
+| [travel-sleep-routine-preservation](skills/travel-sleep-routine-preservation/SKILL.md) | Keep sleep steady while travelling with portable routines, light management, and hotel room setup. |
+| [vegetable-variety-weekly-challenge](skills/vegetable-variety-weekly-challenge/SKILL.md) | Increase vegetable variety week by week with shopping, cooking, and flavour strategies that make it enjoyable. |
+| [weekly-wellness-review-check-in](skills/weekly-wellness-review-check-in/SKILL.md) | Run a 20-minute weekly wellness review covering movement, sleep, food, mood, and one adjustment for next week. |
+| [workout-buddy-accountability-system](skills/workout-buddy-accountability-system/SKILL.md) | Set up a workout buddy system with shared schedules, check-ins, and kind accountability that lasts. |
+
+### Security governance, privacy & frontend framework specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [angular-signals-migration](skills/angular-signals-migration/SKILL.md) | Migrate Angular components from RxJS/zone-heavy patterns to signals, computed, and effects incrementally. |
+| [angular-standalone-components](skills/angular-standalone-components/SKILL.md) | Structure Angular apps with standalone components, lazy routes, and functional providers instead of NgModules. |
+| [anonymization-deidentification-basics](skills/anonymization-deidentification-basics/SKILL.md) | De-identify datasets while understanding re-identification limits. |
+| [astro-islands-architecture](skills/astro-islands-architecture/SKILL.md) | Build content sites with Astro islands: zero JS by default, hydrate only interactive components with the right directive. |
+| [business-email-compromise-defense](skills/business-email-compromise-defense/SKILL.md) | Prevent and detect mailbox takeover and payment-diversion fraud in a business. |
+| [byod-security-policy-design](skills/byod-security-policy-design/SKILL.md) | Balance personal-device convenience with company data protection. |
+| [consent-management-design](skills/consent-management-design/SKILL.md) | Design consent flows that are informed, granular, and revocable. |
+| [css-anchor-positioning-tooltips](skills/css-anchor-positioning-tooltips/SKILL.md) | Position tooltips, popovers, and menus relative to their trigger with CSS anchor positioning instead of JavaScript measurement. |
+| [css-cascade-layers-architecture](skills/css-cascade-layers-architecture/SKILL.md) | Organize CSS specificity with cascade layers so utilities, components, and overrides win predictably without !important wars. |
+| [css-container-queries-layout](skills/css-container-queries-layout/SKILL.md) | Build component layouts that respond to their container size instead of the viewport using CSS container queries. |
+| [css-custom-properties-theming](skills/css-custom-properties-theming/SKILL.md) | Build a themeable design system with CSS custom properties, color-scheme, and scoped overrides for dark mode and brands. |
+| [css-grid-subgrid-patterns](skills/css-grid-subgrid-patterns/SKILL.md) | Align nested card content across rows using CSS subgrid so titles, bodies, and footers line up. |
+| [css-has-selector-patterns](skills/css-has-selector-patterns/SKILL.md) | Use :has() as a parent/relational selector for form states, card highlighting, and quantity queries without JavaScript. |
+| [css-logical-properties-i18n](skills/css-logical-properties-i18n/SKILL.md) | Write direction-agnostic CSS with logical properties so layouts flip correctly for RTL languages. |
+| [css-nesting-authoring](skills/css-nesting-authoring/SKILL.md) | Author maintainable nested CSS natively, mirroring component structure while avoiding specificity traps. |
+| [css-scroll-driven-animations](skills/css-scroll-driven-animations/SKILL.md) | Create scroll-linked progress bars, reveals, and parallax with CSS scroll-timeline and view-timeline without JavaScript scroll handlers. |
+| [css-view-transitions-spa](skills/css-view-transitions-spa/SKILL.md) | Animate route and state changes with the View Transitions API for smooth shared-element morphs in SPAs and MPAs. |
+| [data-classification-policy-design](skills/data-classification-policy-design/SKILL.md) | Design data labels people actually use to protect information appropriately. |
+| [data-retention-deletion-schedule](skills/data-retention-deletion-schedule/SKILL.md) | Create retention periods and deletion routines that reduce breach impact. |
+| [end-of-life-software-risk-plan](skills/end-of-life-software-risk-plan/SKILL.md) | Plan migration away from unsupported software before it becomes an incident. |
+| [htmx-progressive-enhancement](skills/htmx-progressive-enhancement/SKILL.md) | Add interactivity with htmx attributes and server-rendered fragments while keeping pages working without JavaScript. |
+| [insider-risk-awareness-program](skills/insider-risk-awareness-program/SKILL.md) | Reduce insider risk through culture, access design, and early support. |
+| [invoice-fraud-verification-workflow](skills/invoice-fraud-verification-workflow/SKILL.md) | Verify invoices and payment instructions before money leaves the business. |
+| [least-privilege-access-review](skills/least-privilege-access-review/SKILL.md) | Run recurring reviews that trim excessive permissions to what jobs need. |
+| [nextjs-app-router-caching](skills/nextjs-app-router-caching/SKILL.md) | Control Next.js App Router caching layers — data cache, full route cache, router cache — and revalidation precisely. |
+| [nextjs-image-optimization](skills/nextjs-image-optimization/SKILL.md) | Use next/image correctly with sizes, priority, placeholders, and remote patterns to cut LCP and bandwidth. |
+| [patch-management-scheduling](skills/patch-management-scheduling/SKILL.md) | Schedule OS and application patching that balances security and uptime. |
+| [privacy-impact-assessment-basics](skills/privacy-impact-assessment-basics/SKILL.md) | Assess privacy risk before launching a product, feature, or vendor. |
+| [privacy-rights-request-handling](skills/privacy-rights-request-handling/SKILL.md) | Handle access, correction, and deletion requests accurately and on time. |
+| [privileged-account-monitoring](skills/privileged-account-monitoring/SKILL.md) | Monitor admin and service accounts for misuse and dormant risk. |
+| [react-concurrent-features-tuning](skills/react-concurrent-features-tuning/SKILL.md) | Keep React UIs responsive during heavy updates using transitions, deferred values, and Suspense-aware rendering. |
+| [react-error-boundary-recovery](skills/react-error-boundary-recovery/SKILL.md) | Contain render errors with error boundaries, fallback UIs, and retry/reset strategies per region. |
+| [react-hook-form-validation](skills/react-hook-form-validation/SKILL.md) | Build performant accessible forms with React Hook Form, schema validation, and server error mapping. |
+| [react-suspense-data-boundaries](skills/react-suspense-data-boundaries/SKILL.md) | Design Suspense boundaries and data-fetching patterns so loading states are granular, not full-page spinners. |
+| [react-virtualized-lists](skills/react-virtualized-lists/SKILL.md) | Render thousands of rows smoothly with list virtualization, dynamic heights, and keyboard accessibility. |
+| [remix-loader-action-patterns](skills/remix-loader-action-patterns/SKILL.md) | Structure Remix/React Router data flow with loaders, actions, optimistic UI, and progressive enhancement. |
+| [secure-remote-work-policy](skills/secure-remote-work-policy/SKILL.md) | Write a remote-work security policy employees can actually follow. |
+| [secure-sdlc-checklist](skills/secure-sdlc-checklist/SKILL.md) | Embed security checks into software delivery from design to release. |
+| [security-awareness-training-calendar](skills/security-awareness-training-calendar/SKILL.md) | Plan a year of short, relevant security training instead of one annual lecture. |
+| [security-log-review-basics](skills/security-log-review-basics/SKILL.md) | Build a sustainable routine for reviewing security logs that matter. |
+| [siem-alert-triage-fundamentals](skills/siem-alert-triage-fundamentals/SKILL.md) | Triage SIEM alerts consistently from first look to closure or escalation. |
+| [spear-phishing-defense-executives](skills/spear-phishing-defense-executives/SKILL.md) | Protect executives and assistants from targeted impersonation and urgent-payment lures. |
+| [svelte-runes-state](skills/svelte-runes-state/SKILL.md) | Model reactive state in Svelte 5 with $state, $derived, and $effect, including shared state in .svelte.ts modules. |
+| [third-party-risk-assessment-basics](skills/third-party-risk-assessment-basics/SKILL.md) | Assess and monitor risks from suppliers, contractors, and integrated apps. |
+| [threat-modeling-workshop-facilitation](skills/threat-modeling-workshop-facilitation/SKILL.md) | Facilitate a focused threat-modeling session that produces actionable mitigations. |
+| [vendor-security-questionnaire-review](skills/vendor-security-questionnaire-review/SKILL.md) | Review vendor security answers critically instead of filing them unread. |
+| [vue-nuxt-hydration-debugging](skills/vue-nuxt-hydration-debugging/SKILL.md) | Diagnose and fix Nuxt/Vue hydration mismatches from dates, random values, browser APIs, and invalid HTML. |
+| [vue-pinia-store-design](skills/vue-pinia-store-design/SKILL.md) | Design Pinia stores with clear state/getters/actions boundaries, persistence, and testing strategy. |
+| [vulnerability-prioritization-framework](skills/vulnerability-prioritization-framework/SKILL.md) | Prioritize patching by exploitability and exposure, not raw severity scores alone. |
+| [zero-trust-access-basics](skills/zero-trust-access-basics/SKILL.md) | Apply zero-trust principles to a small network without buying a platform first. |
+
+### Frontend performance, accessibility & tech support specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [accessibility-aria-live-regions](skills/accessibility-aria-live-regions/SKILL.md) | Announce dynamic updates to screen readers with aria-live regions, roles status/alert, and timing discipline. |
+| [accessibility-color-contrast-audit](skills/accessibility-color-contrast-audit/SKILL.md) | Audit and fix color contrast for text, UI components, and states to WCAG AA/AAA ratios. |
+| [accessibility-focus-management-modals](skills/accessibility-focus-management-modals/SKILL.md) | Manage focus correctly in modals/dialogs: trap, initial focus, return focus, and background inertness. |
+| [accessibility-keyboard-navigation](skills/accessibility-keyboard-navigation/SKILL.md) | Make all interactive elements keyboard operable with visible focus, logical tab order, and skip links. |
+| [accessibility-reduced-motion](skills/accessibility-reduced-motion/SKILL.md) | Honor prefers-reduced-motion by disabling parallax, autoplay animation, and large transitions while keeping meaning. |
+| [accessibility-screen-reader-testing](skills/accessibility-screen-reader-testing/SKILL.md) | Test with real screen readers (NVDA, JAWS, VoiceOver) using structured passes for headings, landmarks, forms, and widgets. |
+| [android-storage-cleanup-safe](skills/android-storage-cleanup-safe/SKILL.md) | Reclaim Android storage safely without deleting photos, chats, or app data that matters. |
+| [bluetooth-pairing-loop-fix](skills/bluetooth-pairing-loop-fix/SKILL.md) | Break Bluetooth pairing loops where a device connects, drops, and asks to pair again. |
+| [bundle-splitting-code-splitting](skills/bundle-splitting-code-splitting/SKILL.md) | Reduce initial JavaScript with route/component code splitting, dynamic imports, and bundle analysis. |
+| [corrupted-zip-archive-recovery](skills/corrupted-zip-archive-recovery/SKILL.md) | Recover usable files from corrupted ZIP archives and verify what could not be saved. |
+| [critical-css-extraction](skills/critical-css-extraction/SKILL.md) | Extract and inline above-the-fold critical CSS while deferring the rest to speed first paint. |
+| [dhcp-address-conflict-resolution](skills/dhcp-address-conflict-resolution/SKILL.md) | Find and fix IP address conflicts caused by duplicate static addresses and overlapping DHCP pools. |
+| [dns-over-https-setup-audit](skills/dns-over-https-setup-audit/SKILL.md) | Enable and verify DNS over HTTPS in browsers and operating systems without breaking local services. |
+| [dual-band-steering-troubleshooting](skills/dual-band-steering-troubleshooting/SKILL.md) | Fix devices clinging to the wrong 2.4 GHz or 5 GHz band on a combined-SSID router. |
+| [ethernet-link-speed-negotiation](skills/ethernet-link-speed-negotiation/SKILL.md) | Diagnose wired links stuck at 100 Mbps instead of gigabit and restore full link speed. |
+| [file-duplicate-cleanup-workflow](skills/file-duplicate-cleanup-workflow/SKILL.md) | Remove duplicate files safely using hashes and review, keeping the best copy of each. |
+| [font-loading-performance](skills/font-loading-performance/SKILL.md) | Load web fonts fast without FOIT/FOUT layout shift using subsetting, preload, and metric-matched fallbacks. |
+| [form-accessibility-error-handling](skills/form-accessibility-error-handling/SKILL.md) | Design form validation errors that are identified in text, associated with fields, summarized, and focus-managed. |
+| [frontend-design-system-tokens](skills/frontend-design-system-tokens/SKILL.md) | Define design tokens (color, spacing, type, radius) as single source of truth generating CSS variables and platform outputs. |
+| [frontend-feature-flags-rollout](skills/frontend-feature-flags-rollout/SKILL.md) | Roll out frontend features safely with feature flags, percentage ramps, kill switches, and cleanup discipline. |
+| [hdmi-handshake-troubleshooting](skills/hdmi-handshake-troubleshooting/SKILL.md) | Fix HDMI no-signal and flickering caused by handshake, cable bandwidth, and input settings. |
+| [image-responsive-srcset-pipeline](skills/image-responsive-srcset-pipeline/SKILL.md) | Generate and serve responsive images with srcset/sizes, modern formats, and CDN resizing pipeline. |
+| [iphone-photo-backup-verification](skills/iphone-photo-backup-verification/SKILL.md) | Verify iPhone photos are truly backed up and restorable, not just syncing somewhere. |
+| [laptop-overheating-diagnosis](skills/laptop-overheating-diagnosis/SKILL.md) | Diagnose laptop overheating by separating dust, paste, workload, and blocked airflow causes. |
+| [linux-disk-space-triage](skills/linux-disk-space-triage/SKILL.md) | Find what filled a Linux disk using safe, read-only inspection before deleting anything. |
+| [lit-element-component-library](skills/lit-element-component-library/SKILL.md) | Build a Lit-based web component library with reactive properties, templates, and distribution for multiple frameworks. |
+| [macos-login-item-audit](skills/macos-login-item-audit/SKILL.md) | Audit macOS login items and background agents to cut slow boots and mystery pop-ups. |
+| [mesh-backhaul-wired-vs-wireless](skills/mesh-backhaul-wired-vs-wireless/SKILL.md) | Decide between wired and wireless mesh backhaul and verify the real throughput at each node. |
+| [modem-sync-loss-logging](skills/modem-sync-loss-logging/SKILL.md) | Log modem sync losses with timestamps and line stats to prove intermittent line faults to an ISP. |
+| [monitor-flicker-refresh-rate-fix](skills/monitor-flicker-refresh-rate-fix/SKILL.md) | Diagnose monitor flicker from refresh rate, cable, adaptive sync, and driver settings. |
+| [pdf-form-field-repair](skills/pdf-form-field-repair/SKILL.md) | Fix PDF forms whose fields do not tab correctly, print blank, or lose entered data. |
+| [phone-battery-drain-audit](skills/phone-battery-drain-audit/SKILL.md) | Find what is actually draining a phone battery using built-in stats before replacing hardware. |
+| [printer-offline-status-diagnosis](skills/printer-offline-status-diagnosis/SKILL.md) | Diagnose why a printer shows offline when it is powered on and reachable. |
+| [pwa-install-prompt-ux](skills/pwa-install-prompt-ux/SKILL.md) | Implement installable PWA criteria and a respectful custom install prompt with dismissal handling. |
+| [pwa-offline-sync-queue](skills/pwa-offline-sync-queue/SKILL.md) | Queue user mutations offline with Background Sync / IndexedDB and replay them safely on reconnect. |
+| [pwa-push-notifications](skills/pwa-push-notifications/SKILL.md) | Implement Web Push with VAPID, permission UX, notification handling, and subscription lifecycle. |
+| [pwa-service-worker-caching](skills/pwa-service-worker-caching/SKILL.md) | Design service worker caching strategies per resource type with versioning and safe updates. |
+| [qwik-resumability-patterns](skills/qwik-resumability-patterns/SKILL.md) | Build Qwik apps that resume from server state without hydration, using lazy-loaded event handlers. |
+| [ram-memory-error-testing-plan](skills/ram-memory-error-testing-plan/SKILL.md) | Test RAM methodically to confirm or rule out memory errors behind random crashes. |
+| [scanner-driver-mismatch-fix](skills/scanner-driver-mismatch-fix/SKILL.md) | Fix scanners that print fine but fail to scan due to driver or protocol mismatches. |
+| [semantic-html-landmark-structure](skills/semantic-html-landmark-structure/SKILL.md) | Structure pages with semantic landmarks and heading hierarchy for accessibility, SEO, and maintainability. |
+| [solidjs-fine-grained-reactivity](skills/solidjs-fine-grained-reactivity/SKILL.md) | Write SolidJS components with signals, memos, and effects understanding run-once component semantics. |
+| [ssd-health-check-interpretation](skills/ssd-health-check-interpretation/SKILL.md) | Interpret SSD health reports to decide whether a drive is safe, aging, or about to fail. |
+| [usb-device-not-recognized-triage](skills/usb-device-not-recognized-triage/SKILL.md) | Triage USB devices that are not recognized, separating cable, port, power, and driver causes. |
+| [web-components-shadow-dom](skills/web-components-shadow-dom/SKILL.md) | Build encapsulated custom elements with Shadow DOM, slots, CSS custom properties, and proper lifecycle cleanup. |
+| [web-vitals-cls-prevention](skills/web-vitals-cls-prevention/SKILL.md) | Eliminate Cumulative Layout Shift from images, fonts, ads, embeds, and injected content. |
+| [web-vitals-inp-optimization](skills/web-vitals-inp-optimization/SKILL.md) | Diagnose and improve Interaction to Next Paint by breaking long tasks and optimizing event handlers. |
+| [web-vitals-lcp-optimization](skills/web-vitals-lcp-optimization/SKILL.md) | Optimize Largest Contentful Paint by prioritizing hero resource, reducing server time, and removing render blocking. |
+| [wifi-coverage-walk-test-plan](skills/wifi-coverage-walk-test-plan/SKILL.md) | Map real WiFi coverage room by room with repeatable signal and speed tests before moving hardware. |
+| [windows-update-failure-recovery](skills/windows-update-failure-recovery/SKILL.md) | Recover from stuck or failing Windows updates without losing files or reinstalling blindly. |
+
+### Tech support, productivity & personal finance specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [accessibility-settings-device-setup](skills/accessibility-settings-device-setup/SKILL.md) | Set up device accessibility settings for vision, hearing, motor, and cognitive needs. |
+| [atm-withdrawal-safety-and-fees](skills/atm-withdrawal-safety-and-fees/SKILL.md) | Teach safer ATM use, fee awareness, and what to do when a card is retained or cash is short. |
+| [backup-restore-test-drill](skills/backup-restore-test-drill/SKILL.md) | Test that backups actually restore, on a schedule, before a real disaster demands it. |
+| [bank-fee-avoidance-guide](skills/bank-fee-avoidance-guide/SKILL.md) | Identify common bank account fees and the account habits or product choices that avoid them. |
+| [bill-due-date-calendar-system](skills/bill-due-date-calendar-system/SKILL.md) | Build a bill calendar that maps due dates, amounts, autopay status, and reminders to prevent late fees. |
+| [bonus-and-thr-budgeting](skills/bonus-and-thr-budgeting/SKILL.md) | Plan annual bonus or holiday allowance money across debt, savings, family obligations, and celebration. |
+| [browser-profile-corruption-recovery](skills/browser-profile-corruption-recovery/SKILL.md) | Recover a corrupted browser profile while preserving bookmarks, passwords, and sessions. |
+| [charging-port-intermittent-diagnosis](skills/charging-port-intermittent-diagnosis/SKILL.md) | Diagnose intermittent charging from lint, cable wear, port damage, and battery faults. |
+| [cloud-sync-conflict-resolution](skills/cloud-sync-conflict-resolution/SKILL.md) | Resolve cloud sync conflicts without losing the newest work from any device. |
+| [compound-interest-visualization-lesson](skills/compound-interest-visualization-lesson/SKILL.md) | Teach compound growth with tables and charts showing time, rate, and contribution effects. |
+| [data-migration-new-laptop-checklist](skills/data-migration-new-laptop-checklist/SKILL.md) | Migrate to a new laptop without losing files, licences, browser data, or two-factor access. |
+| [digital-declutter-weekly-system](skills/digital-declutter-weekly-system/SKILL.md) | Run a weekly digital declutter that keeps files, downloads, and inboxes under control. |
+| [e-wallet-balance-sweeping](skills/e-wallet-balance-sweeping/SKILL.md) | Set a routine to sweep leftover e-wallet and app balances into savings instead of letting them leak. |
+| [email-attachment-size-reduction](skills/email-attachment-size-reduction/SKILL.md) | Shrink email attachments to fit size limits while keeping documents readable. |
+| [envelope-cash-stuffing-guide](skills/envelope-cash-stuffing-guide/SKILL.md) | Teach the cash-envelope method for variable spending categories with clear refill and tracking rules. |
+| [fifty-thirty-twenty-rule-education](skills/fifty-thirty-twenty-rule-education/SKILL.md) | Explain the 50/30/20 needs-wants-savings split, how to classify spending, and how to adapt it to local costs. |
+| [freelance-income-smoothing](skills/freelance-income-smoothing/SKILL.md) | Smooth irregular freelance income by paying yourself a steady salary from a holding account. |
+| [game-console-nat-type-fix](skills/game-console-nat-type-fix/SKILL.md) | Fix strict NAT on game consoles that blocks parties, matchmaking, and voice chat. |
+| [gig-worker-expense-tracking](skills/gig-worker-expense-tracking/SKILL.md) | Track fuel, maintenance, data, and platform fees so gig workers know their true hourly earnings. |
+| [government-bond-basics-education](skills/government-bond-basics-education/SKILL.md) | Explain government bonds, coupons, maturity, price movement, and how retail investors typically buy them. |
+| [home-network-security-audit](skills/home-network-security-audit/SKILL.md) | Audit a home network for exposed services, weak settings, and forgotten devices. |
+| [impulse-buying-cooldown-system](skills/impulse-buying-cooldown-system/SKILL.md) | Set up waiting-period rules, wish lists, and friction that reduce impulse purchases without banning treats. |
+| [inflation-impact-on-savings-education](skills/inflation-impact-on-savings-education/SKILL.md) | Explain how inflation erodes cash purchasing power and what that means for where savings sit. |
+| [keyboard-key-chatter-diagnosis](skills/keyboard-key-chatter-diagnosis/SKILL.md) | Diagnose keyboard chatter where one press types double letters. |
+| [meeting-room-av-checklist](skills/meeting-room-av-checklist/SKILL.md) | Prepare meeting room audio-visual equipment with a repeatable pre-meeting checklist. |
+| [microphone-echo-cancellation-setup](skills/microphone-echo-cancellation-setup/SKILL.md) | Set up microphone echo cancellation so call partners stop hearing themselves. |
+| [mobile-wallet-topup-fee-comparison](skills/mobile-wallet-topup-fee-comparison/SKILL.md) | Compare e-wallet top-up channels and fees to find the cheapest reliable way to load balance. |
+| [mouse-double-click-fault-check](skills/mouse-double-click-fault-check/SKILL.md) | Check whether mouse double-clicks are switch wear, settings, or software. |
+| [no-spend-challenge-design](skills/no-spend-challenge-design/SKILL.md) | Design a realistic no-spend challenge with allowed essentials, rules, tracking, and a use for the money saved. |
+| [office-printer-toner-cost-tracking](skills/office-printer-toner-cost-tracking/SKILL.md) | Track printer toner use and cost per page to budget supplies and spot waste. |
+| [password-manager-migration-plan](skills/password-manager-migration-plan/SKILL.md) | Migrate passwords into a manager safely, including cleanup of weak and reused entries. |
+| [paycheck-to-paycheck-escape-plan](skills/paycheck-to-paycheck-escape-plan/SKILL.md) | Build a staged plan to create a one-paycheck buffer by stabilizing bills, leaks, and a starter cushion. |
+| [payday-routine-checklist](skills/payday-routine-checklist/SKILL.md) | Create a repeatable payday routine that pays bills, moves savings, and sets spending money in the right order. |
+| [phone-screen-touch-ghosting-test](skills/phone-screen-touch-ghosting-test/SKILL.md) | Test phone screens for ghost touches, dead zones, and digitizer faults. |
+| [powerpoint-template-consistency-fix](skills/powerpoint-template-consistency-fix/SKILL.md) | Fix PowerPoint decks where slides ignore the template and fonts shift between computers. |
+| [remote-desktop-lag-tuning](skills/remote-desktop-lag-tuning/SKILL.md) | Tune remote desktop settings to reduce lag on slow or high-latency connections. |
+| [round-up-savings-habit](skills/round-up-savings-habit/SKILL.md) | Use purchase round-ups, manual or automatic, to build savings from small everyday amounts. |
+| [savings-automation-setup](skills/savings-automation-setup/SKILL.md) | Set up automatic transfers to savings with the right amount, timing, and safeguards against overdraft. |
+| [side-income-tax-record-basics](skills/side-income-tax-record-basics/SKILL.md) | Keep clean records for side income so tax filing is accurate, with education on common obligations. |
+| [simple-vs-compound-interest-math](skills/simple-vs-compound-interest-math/SKILL.md) | Calculate and compare simple and compound interest for loans and savings with worked examples. |
+| [sinking-fund-planner](skills/sinking-fund-planner/SKILL.md) | Plan sinking funds for predictable irregular costs like school fees, vehicle service, holidays, and annual bills. |
+| [smart-tv-app-crashing-fix](skills/smart-tv-app-crashing-fix/SKILL.md) | Fix smart TV apps that crash, freeze, or refuse to sign in. |
+| [spreadsheet-formula-error-audit](skills/spreadsheet-formula-error-audit/SKILL.md) | Audit spreadsheet formulas for errors, broken references, and silent wrong answers. |
+| [time-deposit-ladder-education](skills/time-deposit-ladder-education/SKILL.md) | Explain deposit laddering across maturities for liquidity, rate capture, and reinvestment discipline. |
+| [two-factor-authenticator-backup](skills/two-factor-authenticator-backup/SKILL.md) | Back up two-factor authentication so a lost phone does not lock you out of every account. |
+| [utility-bill-reduction-audit](skills/utility-bill-reduction-audit/SKILL.md) | Audit electricity, water, gas, and internet bills to find tariff, usage, and standby-power savings. |
+| [vpn-connection-drop-diagnosis](skills/vpn-connection-drop-diagnosis/SKILL.md) | Diagnose VPN connections that drop, stall, or only fail on certain networks. |
+| [webcam-audio-sync-troubleshooting](skills/webcam-audio-sync-troubleshooting/SKILL.md) | Fix webcam and microphone sync problems in video calls and recordings. |
+| [windfall-money-allocation-guide](skills/windfall-money-allocation-guide/SKILL.md) | Allocate unexpected money such as refunds, prizes, or inheritance with a calm percentage framework. |
+| [word-document-style-cleanup](skills/word-document-style-cleanup/SKILL.md) | Clean up Word documents with inconsistent styles so formatting survives edits and exports. |
+
+### Investing education, scam defense & sports specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [amateur-referee-game-management](skills/amateur-referee-game-management/SKILL.md) | Manage amateur matches as a referee with positioning, communication, and consistent foul thresholds. |
+| [asset-allocation-basics-education](skills/asset-allocation-basics-education/SKILL.md) | Explain asset allocation by goal horizon and risk capacity across cash, bonds, and equities. |
+| [badminton-footwork-drill-planner](skills/badminton-footwork-drill-planner/SKILL.md) | Plan badminton footwork drills that build split-step timing, lunge recovery, and six-corner court coverage. |
+| [basketball-pick-and-roll-reads](skills/basketball-pick-and-roll-reads/SKILL.md) | Teach basketball ball-handlers and screeners to read coverages and choose the right pick-and-roll counter. |
+| [bnpl-paylater-cost-education](skills/bnpl-paylater-cost-education/SKILL.md) | Calculate buy-now-pay-later total cost, late fees, and credit impact before splitting purchases. |
+| [brokerage-account-opening-checklist](skills/brokerage-account-opening-checklist/SKILL.md) | Prepare documents, verify licensing, understand account types, and secure a new brokerage account. |
+| [calisthenics-muscle-up-progression](skills/calisthenics-muscle-up-progression/SKILL.md) | Progress toward a strict bar muscle-up through pulling strength, transition drills, and dip support work. |
+| [credit-score-myths-education](skills/credit-score-myths-education/SKILL.md) | Debunk common credit score myths and explain behaviors that actually build a healthy credit record. |
+| [cycling-cadence-gear-selection-practice](skills/cycling-cadence-gear-selection-practice/SKILL.md) | Choose cycling gears and cadence deliberately for climbs, flats, and accelerations instead of grinding one gear. |
+| [debt-collector-scam-verification](skills/debt-collector-scam-verification/SKILL.md) | Verify debt collection claims, demand written proof, and avoid paying fraudulent or inflated debts. |
+| [diversification-principle-education](skills/diversification-principle-education/SKILL.md) | Teach diversification across assets, sectors, and regions and its limits during market-wide falls. |
+| [dividend-basics-education](skills/dividend-basics-education/SKILL.md) | Explain dividends, yield, ex-dividend dates, payout ratio, and why high yield can be a warning. |
+| [dollar-cost-averaging-education](skills/dollar-cost-averaging-education/SKILL.md) | Explain regular fixed-amount investing, its behavioral benefits, and how it compares with lump-sum investing. |
+| [esports-team-communication-callouts](skills/esports-team-communication-callouts/SKILL.md) | Build concise esports callouts for positions, utility, economy, and rotations that teammates can act on instantly. |
+| [esports-vod-review-note-system](skills/esports-vod-review-note-system/SKILL.md) | Review esports match recordings with a note system that turns mistakes into focused practice goals. |
+| [expense-ratio-fee-education](skills/expense-ratio-fee-education/SKILL.md) | Explain fund expense ratios, compounding fee drag, and comparing total cost across similar funds. |
+| [fake-charity-donation-scam-checks](skills/fake-charity-donation-scam-checks/SKILL.md) | Verify charity appeals, disaster fundraisers, and donation accounts before giving. |
+| [fake-trading-app-scam-spotting](skills/fake-trading-app-scam-spotting/SKILL.md) | Identify fake trading platforms with manipulated dashboards, deposit pressure, and blocked withdrawals. |
+| [fantasy-league-trade-evaluation](skills/fantasy-league-trade-evaluation/SKILL.md) | Evaluate fantasy league trades using role, schedule, and replacement value instead of name recognition. |
+| [fighting-game-frame-data-study-method](skills/fighting-game-frame-data-study-method/SKILL.md) | Study fighting game frame data to build punish lists, pressure strings, and defensive options. |
+| [football-set-piece-defending-organization](skills/football-set-piece-defending-organization/SKILL.md) | Organize football set-piece defending with clear marking jobs, zonal responsibilities, and second-ball reactions. |
+| [fps-crosshair-placement-habit-training](skills/fps-crosshair-placement-habit-training/SKILL.md) | Train FPS crosshair placement so your aim starts at head height and pre-aims common angles. |
+| [futsal-rotation-system-coaching](skills/futsal-rotation-system-coaching/SKILL.md) | Coach a futsal team to rotate positions fluidly without losing defensive balance or court width. |
+| [goalkeeper-distribution-decision-training](skills/goalkeeper-distribution-decision-training/SKILL.md) | Train a goalkeeper to choose throws, short passes, and long kicks based on pressure, scoreline, and teammate positions. |
+| [guaranteed-return-scam-warning](skills/guaranteed-return-scam-warning/SKILL.md) | Spot investments promising guaranteed high returns and apply verification steps before sending money. |
+| [index-fund-basics-education](skills/index-fund-basics-education/SKILL.md) | Explain index funds, tracking an index, low costs, and why they differ from actively managed funds. |
+| [investment-risk-tolerance-questionnaire-guide](skills/investment-risk-tolerance-questionnaire-guide/SKILL.md) | Use risk tolerance and capacity questions honestly to match investments with horizon and loss reaction. |
+| [loan-apr-comparison-education](skills/loan-apr-comparison-education/SKILL.md) | Compare loans by annual percentage rate, total repayment, fees, and term rather than monthly installment. |
+| [lottery-prize-scam-spotting](skills/lottery-prize-scam-spotting/SKILL.md) | Recognize fake prize notifications that demand fees, taxes, or personal data to release winnings. |
+| [marathon-pacing-negative-split-plan](skills/marathon-pacing-negative-split-plan/SKILL.md) | Plan marathon pacing, fueling, and checkpoint decisions so the second half stays controlled instead of fading. |
+| [minimum-payment-trap-education](skills/minimum-payment-trap-education/SKILL.md) | Show how paying only credit card minimums stretches debt and multiplies interest over years. |
+| [moba-laning-phase-decision-review](skills/moba-laning-phase-decision-review/SKILL.md) | Review MOBA laning decisions around wave state, trading windows, and jungle tracking to die less early. |
+| [mobility-routine-for-desk-athletes](skills/mobility-routine-for-desk-athletes/SKILL.md) | Design a short mobility routine for desk workers who train, targeting hips, thoracic spine, and ankles. |
+| [mutual-fund-types-education](skills/mutual-fund-types-education/SKILL.md) | Explain money market, fixed income, balanced, and equity mutual funds and their typical risk profiles. |
+| [open-water-swimming-sighting-skills](skills/open-water-swimming-sighting-skills/SKILL.md) | Swim straight and calmly in open water using sighting rhythm, drafting awareness, and buoy turns. |
+| [otp-code-scam-defense](skills/otp-code-scam-defense/SKILL.md) | Protect one-time passwords from social engineering and know what to do if a code was shared. |
+| [pawnshop-loan-cost-education](skills/pawnshop-loan-cost-education/SKILL.md) | Explain pawn loan costs, redemption deadlines, auction risk, and comparing with other emergency options. |
+| [phishing-bank-message-defense](skills/phishing-bank-message-defense/SKILL.md) | Recognize phishing messages impersonating banks and respond through official channels only. |
+| [ponzi-scheme-red-flags](skills/ponzi-scheme-red-flags/SKILL.md) | Recognize Ponzi structures where new investors' money pays old investors, and verify before investing. |
+| [pyramid-scheme-recognition](skills/pyramid-scheme-recognition/SKILL.md) | Distinguish legitimate direct selling from pyramid schemes driven by recruitment fees and inventory loading. |
+| [racing-game-racing-line-consistency](skills/racing-game-racing-line-consistency/SKILL.md) | Improve racing game lap consistency by braking references, apex discipline, and throttle control. |
+| [rebalancing-portfolio-education](skills/rebalancing-portfolio-education/SKILL.md) | Explain portfolio rebalancing by calendar or threshold, using new contributions first to limit costs and taxes. |
+| [return-to-play-communication-plan](skills/return-to-play-communication-plan/SKILL.md) | Coordinate a return to sport after injury with clear roles for athlete, coach, and medical professionals. |
+| [sports-tournament-bracket-seeding-fairness](skills/sports-tournament-bracket-seeding-fairness/SKILL.md) | Seed a sports tournament bracket fairly using results, tiebreakers, and transparent scheduling rules. |
+| [sprint-start-block-technique-checklist](skills/sprint-start-block-technique-checklist/SKILL.md) | Build a repeatable sprint block start with set position angles, first-step projection, and early acceleration posture. |
+| [stock-market-order-types-education](skills/stock-market-order-types-education/SKILL.md) | Explain market, limit, and stop orders, bid-ask spread, and execution risks for beginners. |
+| [trail-running-downhill-technique](skills/trail-running-downhill-technique/SKILL.md) | Run technical trail descents faster and safer with foot placement, cadence, and line choice skills. |
+| [volleyball-serve-receive-positioning](skills/volleyball-serve-receive-positioning/SKILL.md) | Set volleyball serve-receive formations that protect seams, respect server tendencies, and give the setter a clean first contact. |
+| [weightlifting-snatch-catch-position-drills](skills/weightlifting-snatch-catch-position-drills/SKILL.md) | Improve the snatch catch position with overhead stability, footwork, and receiving-depth drills. |
+| [youth-sports-practice-session-design](skills/youth-sports-practice-session-design/SKILL.md) | Design youth sports practices that maximise touches, decision-making, and enjoyment in limited time. |
+
+### Games, hobbies, collecting & Indonesia travel specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [angkot-route-navigation-indonesia](skills/angkot-route-navigation-indonesia/SKILL.md) | Navigate Indonesian angkot routes by trayek code, fare etiquette, and safe boarding and alighting. |
+| [archery-anchor-point-consistency](skills/archery-anchor-point-consistency/SKILL.md) | Make archery shots consistent through anchor point, back tension, and a calm shot sequence. |
+| [arus-balik-traffic-avoidance-planning](skills/arus-balik-traffic-avoidance-planning/SKILL.md) | Plan arus balik return journeys after Lebaran to avoid peak congestion and unsafe fatigue. |
+| [bali-nyepi-travel-blackout-planning](skills/bali-nyepi-travel-blackout-planning/SKILL.md) | Plan Bali travel around Nyepi silence day, airport closure, hotel restrictions, and respectful observance. |
+| [bandung-public-transport-navigation](skills/bandung-public-transport-navigation/SKILL.md) | Combine Bandung angkot, DAMRI buses, trains, and ride-hailing for hills, campuses, and tourist areas. |
+| [billiards-cue-ball-position-play](skills/billiards-cue-ball-position-play/SKILL.md) | Plan billiards shots around cue ball position, choosing speed and spin to leave the next shot simple. |
+| [board-game-teach-in-five-minutes](skills/board-game-teach-in-five-minutes/SKILL.md) | Teach a board game in five minutes with goal-first explanation, a demo turn, and just-in-time rules. |
+| [brick-set-sorting-storage-system](skills/brick-set-sorting-storage-system/SKILL.md) | Sort and store interlocking brick sets so building, rebuilding, and finding pieces stay enjoyable. |
+| [bridge-bidding-partnership-notes](skills/bridge-bidding-partnership-notes/SKILL.md) | Build bridge bidding partnership notes covering conventions, responses, and agreements after interference. |
+| [bromo-sunrise-trip-logistics](skills/bromo-sunrise-trip-logistics/SKILL.md) | Organise a Mount Bromo sunrise trip covering jeep booking, viewpoint choice, cold layers, and volcanic advisories. |
+| [chess-endgame-rook-pawn-study-plan](skills/chess-endgame-rook-pawn-study-plan/SKILL.md) | Study rook and pawn chess endgames through key positions, active rook principles, and sparring practice. |
+| [chess-opening-repertoire-maintenance](skills/chess-opening-repertoire-maintenance/SKILL.md) | Maintain a chess opening repertoire with model games, trap awareness, and regular review of your own losses. |
+| [coin-collection-cataloging-and-provenance](skills/coin-collection-cataloging-and-provenance/SKILL.md) | Catalog a coin collection with identification, condition, and provenance notes that preserve its history. |
+| [darts-throw-consistency-routine](skills/darts-throw-consistency-routine/SKILL.md) | Build a consistent darts throw through stance, grip, release point, and a repeatable pre-throw routine. |
+| [ferry-port-queue-management-indonesia](skills/ferry-port-queue-management-indonesia/SKILL.md) | Plan Indonesian ferry port arrival, vehicle queues, and ticket checks to avoid missing a sailing. |
+| [game-clan-recruitment-trial-process](skills/game-clan-recruitment-trial-process/SKILL.md) | Run a fair clan recruitment trial that tests skill, communication, and attitude over several sessions. |
+| [gaming-community-moderation-playbook](skills/gaming-community-moderation-playbook/SKILL.md) | Moderate a gaming community fairly with clear rules, escalating responses, and transparent appeals. |
+| [gaming-server-event-hosting-guide](skills/gaming-server-event-hosting-guide/SKILL.md) | Host gaming server events with sign-ups, balanced teams, clear formats, and a friendly post-event recap. |
+| [go-territory-counting-practice](skills/go-territory-counting-practice/SKILL.md) | Practise counting territory and influence in Go so endgame decisions and invasions are based on numbers. |
+| [ijen-blue-fire-night-hike-planning](skills/ijen-blue-fire-night-hike-planning/SKILL.md) | Plan a Kawah Ijen night hike with gas mask, guide, sulphur-gas awareness, and crater access rules. |
+| [interisland-flight-connection-buffer](skills/interisland-flight-connection-buffer/SKILL.md) | Set safe connection buffers for Indonesian inter-island flights involving weather, separate tickets, and terminal changes. |
+| [jakarta-krl-commuter-crowd-strategy](skills/jakarta-krl-commuter-crowd-strategy/SKILL.md) | Ride Jakarta KRL commuter trains with peak-hour strategy, station exits, and personal-space safety. |
+| [jakarta-transjakarta-transfer-guide](skills/jakarta-transjakarta-transfer-guide/SKILL.md) | Use Jakarta Transjakarta BRT corridors, shelters, tap cards, and transfers without getting lost. |
+| [java-toll-road-rest-area-planning](skills/java-toll-road-rest-area-planning/SKILL.md) | Plan Java toll-road rest areas for fuel, prayer, food, and driver rotation on long drives. |
+| [jigsaw-puzzle-sorting-strategy](skills/jigsaw-puzzle-sorting-strategy/SKILL.md) | Solve large jigsaw puzzles efficiently with sorting, edge discipline, and section-by-section assembly. |
+| [kai-train-seat-class-selection](skills/kai-train-seat-class-selection/SKILL.md) | Choose between KAI economy, business, executive, and luxury classes by journey length, luggage, and sleep needs. |
+| [karimunjawa-boat-weather-window](skills/karimunjawa-boat-weather-window/SKILL.md) | Time Karimunjawa crossings around sea conditions, ferry versus fast-boat choices, and island tour weather. |
+| [labuan-bajo-komodo-boat-charter](skills/labuan-bajo-komodo-boat-charter/SKILL.md) | Charter a Labuan Bajo boat for Komodo National Park with permits, ranger rules, and sea-safety checks. |
+| [makassar-trans-mamminasata-guide](skills/makassar-trans-mamminasata-guide/SKILL.md) | Use Makassar Trans Mamminasata buses linking the city, airport, port, and Gowa-Maros corridors. |
+| [medan-airport-rail-link-guide](skills/medan-airport-rail-link-guide/SKILL.md) | Use Medan's airport rail link and alternatives between Kualanamu Airport and Medan city station. |
+| [merapi-lava-tour-safety-briefing](skills/merapi-lava-tour-safety-briefing/SKILL.md) | Brief visitors for Merapi lava tours by jeep, covering exclusion zones, river crossings, and eruption updates. |
+| [model-kit-building-sprue-to-display](skills/model-kit-building-sprue-to-display/SKILL.md) | Build a scale model kit from sprue to display with clean assembly, painting order, and decal technique. |
+| [mudik-lebaran-route-timing](skills/mudik-lebaran-route-timing/SKILL.md) | Time mudik Lebaran journeys around one-way schemes, contraflow, ferry peaks, and rest requirements. |
+| [ojek-online-safety-briefing](skills/ojek-online-safety-briefing/SKILL.md) | Brief riders and passengers on ojek online helmet use, pickup verification, and wet-weather limits. |
+| [pelni-ship-voyage-planning](skills/pelni-ship-voyage-planning/SKILL.md) | Plan multi-day Pelni voyages with cabin class, meal, seasickness, and port-call preparation. |
+| [raja-ampat-homestay-transfer-planning](skills/raja-ampat-homestay-transfer-planning/SKILL.md) | Coordinate Raja Ampat homestay transfers by ferry, speedboat, tides, and village pickup points. |
+| [rinjani-summit-permit-planning](skills/rinjani-summit-permit-planning/SKILL.md) | Plan a Mount Rinjani trek with e-ticket quotas, licensed guides, fitness, and summit-day turnaround rules. |
+| [semeru-basecamp-registration-check](skills/semeru-basecamp-registration-check/SKILL.md) | Verify Mount Semeru registration, health checks, briefing, and eruption advisories before a Mahameru trek. |
+| [sneaker-collection-rotation-care](skills/sneaker-collection-rotation-care/SKILL.md) | Care for a sneaker collection through rotation, cleaning, and storage that prevents yellowing and sole damage. |
+| [speedrun-route-practice-segmenting](skills/speedrun-route-practice-segmenting/SKILL.md) | Practise a speedrun route in segments with reset rules, backup strategies, and honest timing splits. |
+| [stamp-collection-mounting-organization](skills/stamp-collection-mounting-organization/SKILL.md) | Organize a stamp collection with safe mounting, country order, and condition awareness. |
+| [strategy-game-build-order-notebook](skills/strategy-game-build-order-notebook/SKILL.md) | Keep a strategy game build-order notebook with timings, scouting triggers, and adaptation branches. |
+| [surabaya-suroboyo-bus-navigation](skills/surabaya-suroboyo-bus-navigation/SKILL.md) | Navigate Surabaya's Suroboyo Bus and feeder services with payment apps, stops, and transfer points. |
+| [table-tennis-serve-spin-reading](skills/table-tennis-serve-spin-reading/SKILL.md) | Read table tennis serve spin from contact, trajectory, and bounce to return with control. |
+| [tabletop-miniature-painting-batch-workflow](skills/tabletop-miniature-painting-batch-workflow/SKILL.md) | Paint tabletop miniatures in batches with consistent colours, efficient stages, and tabletop-ready finishes. |
+| [tabletop-rpg-session-zero-agreements](skills/tabletop-rpg-session-zero-agreements/SKILL.md) | Run a tabletop RPG session zero covering tone, boundaries, scheduling, and character connections. |
+| [trading-card-collection-storage-and-catalog](skills/trading-card-collection-storage-and-catalog/SKILL.md) | Store and catalog a trading card collection with condition notes, set organization, and safe handling. |
+| [trick-taking-card-game-suit-counting](skills/trick-taking-card-game-suit-counting/SKILL.md) | Count suits and key cards in trick-taking card games to plan endplays and safe discards. |
+| [vinyl-record-collection-cleaning-catalog](skills/vinyl-record-collection-cleaning-catalog/SKILL.md) | Clean, store, and catalog vinyl records so playback quality and collection value are protected. |
+| [yogyakarta-heritage-walking-route](skills/yogyakarta-heritage-walking-route/SKILL.md) | Design a Yogyakarta heritage walking route linking Kraton, Taman Sari, Malioboro, and museums with heat management. |
+
+### Indonesia travel safety, creator & community event specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [altitude-sickness-volcano-awareness](skills/altitude-sickness-volcano-awareness/SKILL.md) | Recognise altitude sickness on Indonesian volcanoes and apply ascent, hydration, and descent rules. |
+| [beginner-surf-beach-selection-bali](skills/beginner-surf-beach-selection-bali/SKILL.md) | Pick beginner surf beaches in Bali by swell, tide, reef versus sand, and lesson quality. |
+| [car-rental-with-driver-indonesia](skills/car-rental-with-driver-indonesia/SKILL.md) | Rent a car with driver in Indonesia with clear pricing, fuel, overtime, and route agreements. |
+| [community-ambassador-program-design](skills/community-ambassador-program-design/SKILL.md) | Design an ambassador program that rewards genuine community contribution, not spammy promotion. |
+| [community-book-club-facilitation](skills/community-book-club-facilitation/SKILL.md) | Facilitate a community book club with fair picks, good discussion, and spoiler care. |
+| [community-crowdfunding-reward-fulfillment](skills/community-crowdfunding-reward-fulfillment/SKILL.md) | Fulfill crowdfunding rewards accurately and communicate delays before backers ask. |
+| [community-mentorship-matching](skills/community-mentorship-matching/SKILL.md) | Match community mentors and mentees with clear goals, boundaries, and review points. |
+| [community-moderator-training-program](skills/community-moderator-training-program/SKILL.md) | Train community moderators in consistent, humane enforcement and escalation. |
+| [community-office-hours-design](skills/community-office-hours-design/SKILL.md) | Design recurring community office hours that give members predictable access without burning out hosts. |
+| [community-showcase-night-curation](skills/community-showcase-night-curation/SKILL.md) | Curate a community showcase night that spotlights members fairly and keeps the show tight. |
+| [creator-ama-question-curation](skills/creator-ama-question-curation/SKILL.md) | Curate AMA questions for depth, fairness, and safety while keeping answers honest. |
+| [creator-brand-safety-audit](skills/creator-brand-safety-audit/SKILL.md) | Audit a creator's public presence for brand safety before sponsorships or partnerships. |
+| [creator-content-calendar-sustainability](skills/creator-content-calendar-sustainability/SKILL.md) | Build a creator content calendar that sustains quality and health instead of chasing every trend. |
+| [creator-course-cohort-launch](skills/creator-course-cohort-launch/SKILL.md) | Launch a creator-led course cohort with clear outcomes, support limits, and honest marketing. |
+| [creator-fan-mail-triage-system](skills/creator-fan-mail-triage-system/SKILL.md) | Build a safe, kind system for sorting and answering fan mail without exposing private details. |
+| [creator-live-shopping-demo-ethics](skills/creator-live-shopping-demo-ethics/SKILL.md) | Host live shopping demos that inform buyers honestly instead of pressuring impulse purchases. |
+| [creator-merch-drop-planning](skills/creator-merch-drop-planning/SKILL.md) | Plan a creator merch drop with realistic inventory, clear sizing, and honest scarcity. |
+| [creator-sponsorship-deliverable-tracking](skills/creator-sponsorship-deliverable-tracking/SKILL.md) | Track sponsorship deliverables so creators deliver on time and brands get what was promised. |
+| [diving-liveaboard-briefing-basics](skills/diving-liveaboard-briefing-basics/SKILL.md) | Prepare for Indonesian diving liveaboards with certification, insurance, currents, and boat safety routines. |
+| [domestic-baggage-allowance-indonesia](skills/domestic-baggage-allowance-indonesia/SKILL.md) | Compare Indonesian domestic airline baggage allowances, cabin limits, and excess fees before booking. |
+| [emoney-toll-transit-topup-planning](skills/emoney-toll-transit-topup-planning/SKILL.md) | Manage Indonesian e-money cards for tolls, Transjakarta, KRL, and parking without balance failures. |
+| [event-registration-waitlist-fairness](skills/event-registration-waitlist-fairness/SKILL.md) | Run event registration and waitlists that feel fair and prevent scalping or hoarding. |
+| [event-speaker-briefing-packet](skills/event-speaker-briefing-packet/SKILL.md) | Prepare speaker briefing packets that prevent day-of confusion and respect speakers' time. |
+| [event-vendor-load-in-scheduling](skills/event-vendor-load-in-scheduling/SKILL.md) | Schedule event vendor load-in so docks, elevators, and crews do not collide. |
+| [fan-convention-panel-proposal](skills/fan-convention-panel-proposal/SKILL.md) | Write a fan convention panel proposal that programmers can accept and audiences will enjoy. |
+| [fan-meetup-safety-briefing](skills/fan-meetup-safety-briefing/SKILL.md) | Plan fan meetups that are welcoming, public, and safe for attendees and the creator. |
+| [fan-submission-rights-release](skills/fan-submission-rights-release/SKILL.md) | Handle fan submissions with clear rights, credit, and consent for any reuse. |
+| [indonesia-airport-rail-link-comparison](skills/indonesia-airport-rail-link-comparison/SKILL.md) | Compare airport rail links in Jakarta, Medan, Yogyakarta, and Palembang by time, cost, and station access. |
+| [indonesia-national-park-permit-guide](skills/indonesia-national-park-permit-guide/SKILL.md) | Obtain Indonesian national park entry, research, filming, and climbing permits through official channels. |
+| [java-coastal-cycling-tour-planning](skills/java-coastal-cycling-tour-planning/SKILL.md) | Plan Java coastal cycling tours with heat, traffic, support vehicles, and village stops. |
+| [jungle-trekking-river-crossing-safety](skills/jungle-trekking-river-crossing-safety/SKILL.md) | Trek Indonesian jungle trails with river-crossing technique, leech care, and flash-flood awareness. |
+| [livestream-charity-fundraiser-compliance](skills/livestream-charity-fundraiser-compliance/SKILL.md) | Run a livestream charity fundraiser with transparent totals, verified recipients, and clean receipts. |
+| [livestream-raid-etiquette-handoff](skills/livestream-raid-etiquette-handoff/SKILL.md) | Hand off livestream audiences with raids that respect the receiving creator and viewers. |
+| [long-distance-bus-terminal-safety](skills/long-distance-bus-terminal-safety/SKILL.md) | Use Indonesian long-distance bus terminals safely with ticket verification, luggage, and night arrivals. |
+| [lost-luggage-airport-claim-process](skills/lost-luggage-airport-claim-process/SKILL.md) | Handle delayed or lost luggage at Indonesian and international airports with PIR reports and follow-up. |
+| [mangrove-kayaking-tour-safety](skills/mangrove-kayaking-tour-safety/SKILL.md) | Plan mangrove kayaking with tides, wildlife distance, heat, and capsize preparation. |
+| [mosque-temple-visitor-etiquette-indonesia](skills/mosque-temple-visitor-etiquette-indonesia/SKILL.md) | Visit Indonesian mosques and temples respectfully with dress, timing, photography, and guide norms. |
+| [motion-sickness-travel-management](skills/motion-sickness-travel-management/SKILL.md) | Prevent and manage motion sickness on boats, buses, and winding mountain roads. |
+| [motorbike-rain-riding-tropical-safety](skills/motorbike-rain-riding-tropical-safety/SKILL.md) | Ride motorbikes safely in tropical downpours with visibility, braking, flooding, and lightning rules. |
+| [night-train-sleep-and-security-tips](skills/night-train-sleep-and-security-tips/SKILL.md) | Sleep safely on night trains with seat choice, valuables security, and arrival preparation. |
+| [podcast-guest-booking-pipeline](skills/podcast-guest-booking-pipeline/SKILL.md) | Build a podcast guest pipeline that books fitting guests and prepares them well. |
+| [podcast-listener-survey-insights](skills/podcast-listener-survey-insights/SKILL.md) | Survey podcast listeners to guide topics and formats without skewing results. |
+| [porter-and-guide-negotiation-ethics](skills/porter-and-guide-negotiation-ethics/SKILL.md) | Negotiate porter and guide services ethically with fair loads, wages, insurance, and clear inclusions. |
+| [prayer-stop-road-trip-planning](skills/prayer-stop-road-trip-planning/SKILL.md) | Plan prayer and rest stops on Indonesian road trips using rest areas, mosques, and schedule buffers. |
+| [self-drive-rental-inspection-indonesia](skills/self-drive-rental-inspection-indonesia/SKILL.md) | Inspect self-drive rental cars and motorbikes in Indonesia for damage, documents, and insurance before leaving. |
+| [simaksi-mountain-registration-guide](skills/simaksi-mountain-registration-guide/SKILL.md) | Complete SIMAKSI mountain registration accurately with group data, gear lists, and basecamp briefing. |
+| [snorkeling-reef-etiquette-indonesia](skills/snorkeling-reef-etiquette-indonesia/SKILL.md) | Snorkel Indonesian reefs without damaging coral, with current, boat, and marine-life safety. |
+| [village-homestay-etiquette-indonesia](skills/village-homestay-etiquette-indonesia/SKILL.md) | Stay in Indonesian village homestays respectfully with greetings, dress, food, and contribution norms. |
+| [waterfall-swimming-safety-indonesia](skills/waterfall-swimming-safety-indonesia/SKILL.md) | Assess Indonesian waterfall pools for currents, submerged rocks, flash floods, and safe entry points. |
+| [wetland-birdwatching-field-ethics](skills/wetland-birdwatching-field-ethics/SKILL.md) | Watch wetland birds ethically with distance, playback restraint, hide use, and habitat protection. |
+
+### Creator/community events & Indonesian civic service specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [akta-kelahiran-late-registration-guide](skills/akta-kelahiran-late-registration-guide/SKILL.md) | Prepare a late birth-certificate (akta kelahiran) registration for a child or adult with witness and supporting-document planning. |
+| [akta-kematian-family-paperwork](skills/akta-kematian-family-paperwork/SKILL.md) | Handle death-certificate (akta kematian) paperwork and the follow-on updates to KK, BPJS, bank, and inheritance administration. |
+| [bantuan-sosial-eligibility-check-education](skills/bantuan-sosial-eligibility-check-education/SKILL.md) | Understand social-assistance (bansos) eligibility checks through official DTKS and Kemensos channels without falling for scams. |
+| [bpjs-health-referral-pathway-explainer](skills/bpjs-health-referral-pathway-explainer/SKILL.md) | Explain the BPJS Kesehatan tiered referral pathway from faskes tingkat pertama to hospital specialist care and emergency exceptions. |
+| [community-archive-preservation](skills/community-archive-preservation/SKILL.md) | Preserve a community's history with organized archives members can actually search. |
+| [community-crisis-communication-playbook](skills/community-crisis-communication-playbook/SKILL.md) | Prepare a community crisis communication playbook for outages, incidents, and misinformation. |
+| [community-gamification-without-manipulation](skills/community-gamification-without-manipulation/SKILL.md) | Use points and badges to recognize contribution without manipulative engagement traps. |
+| [community-local-chapter-launch](skills/community-local-chapter-launch/SKILL.md) | Launch a local chapter of an online community with hosts, norms, and a first event. |
+| [community-newcomer-buddy-system](skills/community-newcomer-buddy-system/SKILL.md) | Pair newcomers with buddies who help them find their footing in the community. |
+| [community-translation-volunteer-coordination](skills/community-translation-volunteer-coordination/SKILL.md) | Coordinate volunteer translators so community content reaches more languages accurately. |
+| [community-volunteer-recognition-program](skills/community-volunteer-recognition-program/SKILL.md) | Recognize community volunteers in ways that feel meaningful and fair. |
+| [creator-affiliate-product-testing-protocol](skills/creator-affiliate-product-testing-protocol/SKILL.md) | Test affiliate products rigorously before recommending them to an audience. |
+| [creator-comment-section-boundaries](skills/creator-comment-section-boundaries/SKILL.md) | Set comment section boundaries that keep discussion useful without silencing fair criticism. |
+| [creator-cross-platform-repurposing-system](skills/creator-cross-platform-repurposing-system/SKILL.md) | Repurpose creator content across platforms while respecting each format and audience. |
+| [creator-digital-product-launch-checklist](skills/creator-digital-product-launch-checklist/SKILL.md) | Launch a creator digital product with working delivery, support, and honest sales pages. |
+| [creator-fan-community-migration](skills/creator-fan-community-migration/SKILL.md) | Migrate a fan community between platforms without losing members or trust. |
+| [creator-negotiation-preparation](skills/creator-negotiation-preparation/SKILL.md) | Prepare for creator deal negotiations with numbers, alternatives, and clear walk-away points. |
+| [creator-short-form-series-bible](skills/creator-short-form-series-bible/SKILL.md) | Create a short-form video series bible that keeps episodes consistent and producible. |
+| [dukcapil-online-queue-preparation](skills/dukcapil-online-queue-preparation/SKILL.md) | Prepare for Dukcapil online queues and document uploads so an appointment is not wasted by rejected files or missing originals. |
+| [event-afterparty-networking-design](skills/event-afterparty-networking-design/SKILL.md) | Design event afterparties and networking that include newcomers instead of cliquish corners. |
+| [event-child-safeguarding-policy](skills/event-child-safeguarding-policy/SKILL.md) | Write an event safeguarding policy that protects children and gives staff clear steps. |
+| [event-emergency-communications-plan](skills/event-emergency-communications-plan/SKILL.md) | Build an event emergency communications plan for weather, medical, and safety incidents. |
+| [event-food-vendor-coordination](skills/event-food-vendor-coordination/SKILL.md) | Coordinate food vendors at events for variety, safety, and smooth service. |
+| [event-sponsor-activation-measurement](skills/event-sponsor-activation-measurement/SKILL.md) | Measure sponsor activations at events with honest metrics sponsors can trust. |
+| [fan-art-contest-judging-fairness](skills/fan-art-contest-judging-fairness/SKILL.md) | Judge fan art contests fairly with published criteria and conflict-free judges. |
+| [fan-community-spoiler-policy](skills/fan-community-spoiler-policy/SKILL.md) | Set spoiler policies that let fans discuss new releases without ruining them for others. |
+| [halal-certification-umkm-preparation](skills/halal-certification-umkm-preparation/SKILL.md) | Prepare halal certification for UMKM food products through BPJPH pathways, ingredient traceability, and self-declare vs regular routes. |
+| [jkn-mobile-app-task-guide](skills/jkn-mobile-app-task-guide/SKILL.md) | Use the Mobile JKN app for BPJS Kesehatan tasks: membership status, faskes change, queue, screening, and premium information. |
+| [kartu-keluarga-update-checklist](skills/kartu-keluarga-update-checklist/SKILL.md) | Plan Kartu Keluarga updates for births, deaths, marriage, divorce, or members moving in or out, in the right document order. |
+| [kecamatan-administration-navigation](skills/kecamatan-administration-navigation/SKILL.md) | Navigate kecamatan-level administration such as legalization, recommendations, and forwarded civil documents without repeat trips. |
+| [kelurahan-service-visit-preparation](skills/kelurahan-service-visit-preparation/SKILL.md) | Prepare an efficient kelurahan office visit for letters and certificates with a document folder, copies, and polite queue conduct. |
+| [kip-kuliah-scholarship-document-prep](skills/kip-kuliah-scholarship-document-prep/SKILL.md) | Prepare KIP Kuliah scholarship applications with economic-condition documents, school data consistency, and campus verification steps. |
+| [ktp-el-replacement-navigation](skills/ktp-el-replacement-navigation/SKILL.md) | Guide replacing a lost, damaged, or data-changed Indonesian KTP-el through official Dukcapil channels with document preparation and status tracking. |
+| [livestream-accessibility-captions-workflow](skills/livestream-accessibility-captions-workflow/SKILL.md) | Add captions and accessibility features to livestreams that actually help viewers. |
+| [livestream-technical-rehearsal-checklist](skills/livestream-technical-rehearsal-checklist/SKILL.md) | Rehearse livestream tech end-to-end so show day failures are rare and recoverable. |
+| [nib-oss-microbusiness-registration-prep](skills/nib-oss-microbusiness-registration-prep/SKILL.md) | Prepare NIB business identification through OSS for micro and small businesses with KBLI selection and risk-based licensing basics. |
+| [npwp-personal-registration-education](skills/npwp-personal-registration-education/SKILL.md) | Explain personal NPWP registration, NIK integration, and when employees, freelancers, or business owners need tax identity. |
+| [passport-application-indonesia-preparation](skills/passport-application-indonesia-preparation/SKILL.md) | Prepare an Indonesian passport application at Kantor Imigrasi with identity documents, M-Paspor queue, and interview readiness. |
+| [pindah-domisili-skpwni-guide](skills/pindah-domisili-skpwni-guide/SKILL.md) | Plan an inter-regency domicile move (pindah domisili / SKPWNI) so KK and KTP-el transfer cleanly to the new address. |
+| [pirt-home-food-license-preparation](skills/pirt-home-food-license-preparation/SKILL.md) | Prepare PIRT home-industry food licensing with food-safety training, label rules, and Dinas Kesehatan requirements. |
+| [podcast-ad-read-authenticity](skills/podcast-ad-read-authenticity/SKILL.md) | Deliver podcast ad reads that are persuasive because they are honest and well-matched. |
+| [podcast-transcript-accessibility-publishing](skills/podcast-transcript-accessibility-publishing/SKILL.md) | Publish accurate podcast transcripts that serve accessibility and search. |
+| [posyandu-visit-preparation-parents](skills/posyandu-visit-preparation-parents/SKILL.md) | Prepare parents and caregivers for posyandu visits covering child weighing, immunization records, nutrition notes, and cadre communication. |
+| [puskesmas-first-visit-navigation](skills/puskesmas-first-visit-navigation/SKILL.md) | Navigate a first puskesmas visit: registration, BPJS or general payment, poli flow, pharmacy, and referral basics. |
+| [rt-rw-introduction-letter-etiquette](skills/rt-rw-introduction-letter-etiquette/SKILL.md) | Request RT/RW introduction letters (surat pengantar) politely with correct purpose statements and neighborhood courtesy. |
+| [samsat-visit-document-checklist](skills/samsat-visit-document-checklist/SKILL.md) | Plan a Samsat office visit for balik nama, five-year renewal, or lost STNK with cek fisik and file-order preparation. |
+| [sekolah-zonasi-ppdb-preparation](skills/sekolah-zonasi-ppdb-preparation/SKILL.md) | Prepare families for PPDB school admission under zonasi and other pathways with domicile documents and timeline tracking. |
+| [sim-driving-license-renewal-preparation](skills/sim-driving-license-renewal-preparation/SKILL.md) | Prepare SIM driving-license renewal or new application at Satpas with health, psychology, and document requirements verified officially. |
+| [stnk-annual-tax-renewal-guide](skills/stnk-annual-tax-renewal-guide/SKILL.md) | Renew annual vehicle tax and STNK validation through Samsat, drive-thru, or official online channels with ownership documents ready. |
+| [village-office-service-etiquette-indonesia](skills/village-office-service-etiquette-indonesia/SKILL.md) | Work respectfully with a desa village office for letters, land administration basics, and community programs in rural Indonesia. |
+
+### Indonesian community life, culture & career specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [angkot-and-ojek-daily-transport-etiquette](skills/angkot-and-ojek-daily-transport-etiquette/SKILL.md) | Use angkot and conventional ojek daily transport with route knowledge, fare courtesy, and safety habits. |
+| [arisan-group-rules-and-records](skills/arisan-group-rules-and-records/SKILL.md) | Run a neighborhood or family arisan with transparent rotation, contribution records, late-payment rules, and dispute prevention. |
+| [ats-resume-keyword-mapping](skills/ats-resume-keyword-mapping/SKILL.md) | Map a job posting's required skills to truthful resume evidence so applicant tracking systems and human readers both find a match. |
+| [balinese-banjar-community-life-guide](skills/balinese-banjar-community-life-guide/SKILL.md) | Understand Balinese banjar community life: membership, ngayah service, ceremony contributions, and neighbor obligations for residents and guests. |
+| [batak-marga-clan-introduction-etiquette](skills/batak-marga-clan-introduction-etiquette/SKILL.md) | Introduce yourself within Batak marga clan customs, kinship terms, and adat event participation respectfully. |
+| [behavioral-interview-star-stories](skills/behavioral-interview-star-stories/SKILL.md) | Build a bank of STAR stories that answer behavioral questions with evidence instead of adjectives. |
+| [bugis-makassar-siri-values-explainer](skills/bugis-makassar-siri-values-explainer/SKILL.md) | Explain Bugis-Makassar values of siri' (honor/dignity), pacce (empathy), and respectful conduct for guests and colleagues. |
+| [career-gap-explanation-script](skills/career-gap-explanation-script/SKILL.md) | Explain an employment gap briefly and confidently in applications and interviews without oversharing or apologizing excessively. |
+| [case-interview-market-sizing-drills](skills/case-interview-market-sizing-drills/SKILL.md) | Answer market-sizing case questions with structured estimation and sanity checks under time pressure. |
+| [cover-letter-for-internal-transfer](skills/cover-letter-for-internal-transfer/SKILL.md) | Write an internal transfer letter that sells fit for the new team while keeping your current manager as an ally. |
+| [cover-letter-hook-personalization](skills/cover-letter-hook-personalization/SKILL.md) | Open a cover letter with a specific, researched hook about the company instead of 'I am writing to apply'. |
+| [data-analyst-portfolio-project-selection](skills/data-analyst-portfolio-project-selection/SKILL.md) | Choose and present analyst portfolio projects that demonstrate business questions, clean methods, and communicated findings. |
+| [dayak-longhouse-visit-etiquette](skills/dayak-longhouse-visit-etiquette/SKILL.md) | Visit a Dayak longhouse (betang) community respectfully with permission, gift customs, and cultural sensitivity in Kalimantan. |
+| [developer-portfolio-readme-showcase](skills/developer-portfolio-readme-showcase/SKILL.md) | Turn GitHub repositories into a portfolio with READMEs that explain problem, architecture, and how to run the project. |
+| [e-filing-annual-tax-return-preparation](skills/e-filing-annual-tax-return-preparation/SKILL.md) | Prepare annual individual tax return (SPT Tahunan) e-filing with withholding slips, asset lists, and DJP Online checks. |
+| [entry-level-resume-transferable-skills](skills/entry-level-resume-transferable-skills/SKILL.md) | Build a first professional resume from retail, campus, volunteer, and family-business experience that maps to the target job. |
+| [executive-resume-achievement-quantification](skills/executive-resume-achievement-quantification/SKILL.md) | Turn senior leadership responsibilities into quantified outcomes that show scope, scale, and business impact. |
+| [gotong-royong-community-work-planning](skills/gotong-royong-community-work-planning/SKILL.md) | Plan gotong royong neighborhood work days with task division, tools, consumption, safety, and inclusive participation. |
+| [hajatan-wedding-neighborhood-coordination](skills/hajatan-wedding-neighborhood-coordination/SKILL.md) | Coordinate a home wedding hajatan with RT/RW permits, tent and road use, neighbor notice, vendor timing, and cleanup. |
+| [idul-fitri-halal-bihalal-etiquette](skills/idul-fitri-halal-bihalal-etiquette/SKILL.md) | Practice Idul Fitri and halal bihalal visiting etiquette with family order, apologies, envelopes, and guest hosting. |
+| [informational-interview-request-and-followup](skills/informational-interview-request-and-followup/SKILL.md) | Request, run, and follow up informational interviews that build real relationships and market insight. |
+| [interview-questions-to-ask-employer](skills/interview-questions-to-ask-employer/SKILL.md) | Ask interview questions that reveal team health, expectations, and growth while signaling senior judgment. |
+| [interview-salary-expectation-deflection](skills/interview-salary-expectation-deflection/SKILL.md) | Handle early salary-expectation questions without lowballing yourself or pricing yourself out. |
+| [javanese-krama-speech-levels-practice](skills/javanese-krama-speech-levels-practice/SKILL.md) | Practice Javanese speech levels (ngoko, madya, krama) for respectful conversation with elders and in formal settings. |
+| [job-offer-comparison-total-compensation](skills/job-offer-comparison-total-compensation/SKILL.md) | Compare job offers on total compensation, growth, and risk instead of base salary alone. |
+| [legalisir-document-copy-navigation](skills/legalisir-document-copy-navigation/SKILL.md) | Get document copies legalized (legalisir) by the issuing institution with copy counts, originals, and purpose planning. |
+| [linkedin-recommendation-request-scripts](skills/linkedin-recommendation-request-scripts/SKILL.md) | Ask former managers and clients for LinkedIn recommendations that come back specific instead of generic praise. |
+| [materai-e-meterai-document-guide](skills/materai-e-meterai-document-guide/SKILL.md) | Use materai tempel and e-Meterai correctly on Indonesian documents, including placement, signing, and validity misconceptions. |
+| [minangkabau-merantau-family-communication](skills/minangkabau-merantau-family-communication/SKILL.md) | Understand Minangkabau merantau culture and maintain family ties, remittances, adat roles, and pulang kampung expectations. |
+| [mudik-lebaran-journey-planning](skills/mudik-lebaran-journey-planning/SKILL.md) | Plan mudik Lebaran travel home with ticket timing, route rest stops, house security, and family gift budgeting. |
+| [networking-cold-outreach-messages](skills/networking-cold-outreach-messages/SKILL.md) | Write cold outreach to professionals that earns replies through relevance, brevity, and a small specific ask. |
+| [ojek-online-driver-passenger-etiquette](skills/ojek-online-driver-passenger-etiquette/SKILL.md) | Be a considerate ojek online passenger: accurate pickup pins, helmet hygiene, chat courtesy, ratings, and safety. |
+| [pasar-tradisional-shopping-etiquette](skills/pasar-tradisional-shopping-etiquette/SKILL.md) | Shop at an Indonesian traditional market with bargaining courtesy, freshness checks, cash preparation, and vendor relationships. |
+| [pengajian-community-gathering-etiquette](skills/pengajian-community-gathering-etiquette/SKILL.md) | Host or attend neighborhood pengajian respectfully with seating, sound, consumption, and speaker coordination norms. |
+| [photographer-client-portfolio-curation](skills/photographer-client-portfolio-curation/SKILL.md) | Curate a photography portfolio that books a specific client type instead of showing everything you can shoot. |
+| [qurban-community-distribution-planning](skills/qurban-community-distribution-planning/SKILL.md) | Plan community qurban sacrifice and meat distribution with committee roles, animal welfare, hygiene, and fair recipient lists. |
+| [ramadan-neighborhood-etiquette-guide](skills/ramadan-neighborhood-etiquette-guide/SKILL.md) | Navigate Ramadan neighborhood life respectfully: sahur, tarawih, iftar sharing, work hours, and interfaith courtesy. |
+| [referral-request-without-awkwardness](skills/referral-request-without-awkwardness/SKILL.md) | Ask a contact for a job referral in a way that protects the relationship whether they say yes or no. |
+| [resume-for-career-changers-bridge](skills/resume-for-career-changers-bridge/SKILL.md) | Reframe a previous career so a hiring manager in a new field sees continuity of skill rather than a restart. |
+| [selamatan-neighborhood-event-planning](skills/selamatan-neighborhood-event-planning/SKILL.md) | Plan a selamatan for a new house, birth, recovery, or venture with prayer, neighbor invitations, and food sharing customs. |
+| [sundanese-politeness-someah-guide](skills/sundanese-politeness-someah-guide/SKILL.md) | Practice Sundanese someah politeness: warm greetings, soft speech, hospitality, and respectful address in West Java social life. |
+| [surat-kuasa-drafting-basics-indonesia](skills/surat-kuasa-drafting-basics-indonesia/SKILL.md) | Draft a clear Indonesian surat kuasa (power of attorney) with scope limits, identity details, and when notarial form is needed. |
+| [system-design-interview-framework-practice](skills/system-design-interview-framework-practice/SKILL.md) | Practice system design interviews with a repeatable framework covering requirements, scale, data, and failure modes. |
+| [tahlilan-hosting-and-guest-etiquette](skills/tahlilan-hosting-and-guest-etiquette/SKILL.md) | Host or attend tahlilan prayers for the deceased with family coordination, guest flow, and modest consumption planning. |
+| [take-home-assignment-timeboxing](skills/take-home-assignment-timeboxing/SKILL.md) | Complete take-home interview assignments within a sane time budget while showing professional judgment. |
+| [technical-interview-whiteboard-communication](skills/technical-interview-whiteboard-communication/SKILL.md) | Communicate reasoning during coding interviews so partial solutions still demonstrate strong engineering judgment. |
+| [technical-resume-project-bullets](skills/technical-resume-project-bullets/SKILL.md) | Write engineering project bullets that show problem, design choice, and measured result instead of a tool list. |
+| [ux-designer-portfolio-storytelling](skills/ux-designer-portfolio-storytelling/SKILL.md) | Structure UX case studies around decisions and outcomes so reviewers see thinking, not just polished screens. |
+| [warung-kopi-neighborhood-social-guide](skills/warung-kopi-neighborhood-social-guide/SKILL.md) | Understand warung kopi (warkop) as neighborhood social space: ordering, ngobrol etiquette, tabs, and community information flow. |
+| [writer-portfolio-clips-organization](skills/writer-portfolio-clips-organization/SKILL.md) | Organize writing clips so editors and clients can verify range, niche expertise, and results quickly. |
+
+### Freelance, remote work, data & automation specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [ab-test-sample-size-planning](skills/ab-test-sample-size-planning/SKILL.md) | Plan A/B test sample size and duration from baseline rate, minimum detectable effect, power, and traffic reality. |
+| [api-data-ingestion-retries](skills/api-data-ingestion-retries/SKILL.md) | Ingest API data reliably with pagination, rate-limit handling, idempotent upserts, and resumable checkpoints. |
+| [basket-analysis-market-rules](skills/basket-analysis-market-rules/SKILL.md) | Mine basket association rules with support, confidence, and lift, then sanity-check them before merchandising decisions. |
+| [cohort-retention-curve-reading](skills/cohort-retention-curve-reading/SKILL.md) | Read cohort retention curves correctly by separating cohort size, age, calendar effects, and right-censoring. |
+| [counteroffer-risk-assessment](skills/counteroffer-risk-assessment/SKILL.md) | Evaluate a counteroffer from your current employer with clear eyes about why you wanted to leave. |
+| [csv-messy-import-repair](skills/csv-messy-import-repair/SKILL.md) | Repair messy CSV imports by fixing delimiters, encodings, quoted fields, and inconsistent types before analysis. |
+| [customer-segmentation-rfm](skills/customer-segmentation-rfm/SKILL.md) | Segment customers with recency, frequency, and monetary scoring and turn segments into distinct actions. |
+| [customer-support-ticket-escalation-writing](skills/customer-support-ticket-escalation-writing/SKILL.md) | Write support escalation notes that let engineering or tier-two act without re-asking the customer everything. |
+| [data-quality-sla-monitoring](skills/data-quality-sla-monitoring/SKILL.md) | Set data-quality checks and SLAs for freshness, completeness, validity, and uniqueness with alerting that people trust. |
+| [difficult-feedback-receiving-and-response](skills/difficult-feedback-receiving-and-response/SKILL.md) | Receive difficult workplace feedback without defensiveness and turn it into a visible improvement plan. |
+| [duplicate-record-deduplication](skills/duplicate-record-deduplication/SKILL.md) | Deduplicate records with deterministic and fuzzy matching, survivorship rules, and an audit trail for merges. |
+| [equity-compensation-offer-evaluation](skills/equity-compensation-offer-evaluation/SKILL.md) | Evaluate startup equity in an offer: options, vesting, strike price, dilution, and exercise costs. |
+| [excel-pivot-table-audit](skills/excel-pivot-table-audit/SKILL.md) | Audit Excel pivot tables for stale caches, wrong aggregations, hidden filters, and totals that do not reconcile. |
+| [freelance-client-offboarding-handoff](skills/freelance-client-offboarding-handoff/SKILL.md) | Offboard a freelance client with documentation, asset transfer, and a door left open for future work. |
+| [freelance-client-onboarding-checklist](skills/freelance-client-onboarding-checklist/SKILL.md) | Onboard a new freelance client with contracts, access, communication norms, and a kickoff that prevents chaos. |
+| [freelance-deposit-and-milestone-billing](skills/freelance-deposit-and-milestone-billing/SKILL.md) | Structure freelance payments with deposits and milestones that keep cash flow ahead of work delivered. |
+| [freelance-fiverr-gig-tier-design](skills/freelance-fiverr-gig-tier-design/SKILL.md) | Design Fiverr gig tiers that upsell scope and speed without creating delivery traps. |
+| [freelance-niche-positioning-statement](skills/freelance-niche-positioning-statement/SKILL.md) | Write a freelance positioning statement that names a niche, outcome, and proof so referrals become easy. |
+| [freelance-project-brief-intake-form](skills/freelance-project-brief-intake-form/SKILL.md) | Design an intake form that extracts goals, audience, constraints, and budget before you quote freelance work. |
+| [freelance-scope-change-order-process](skills/freelance-scope-change-order-process/SKILL.md) | Handle freelance scope changes with a friendly change-order process that protects margin and the relationship. |
+| [freelance-service-page-copywriting](skills/freelance-service-page-copywriting/SKILL.md) | Write a freelance service page that converts visitors with problem, process, proof, pricing anchors, and a clear next step. |
+| [freelance-upwork-profile-optimization](skills/freelance-upwork-profile-optimization/SKILL.md) | Optimize an Upwork profile title, overview, and portfolio to win relevant invitations instead of competing on price. |
+| [funnel-conversion-diagnosis](skills/funnel-conversion-diagnosis/SKILL.md) | Diagnose funnel drop-off by validating step definitions, segmenting converters, and sizing each leak before proposing fixes. |
+| [inventory-demand-forecasting-small-shop](skills/inventory-demand-forecasting-small-shop/SKILL.md) | Forecast SKU demand for a small shop using sales history, lead times, and safety stock that fits cash constraints. |
+| [keyword-extraction-seo-content](skills/keyword-extraction-seo-content/SKILL.md) | Extract and prioritize keywords from search and content data by intent, volume, difficulty, and topical fit. |
+| [kpi-definition-governance](skills/kpi-definition-governance/SKILL.md) | Govern KPI definitions with owners, formulas, and change logs so the same metric means the same thing everywhere. |
+| [manager-one-on-one-agenda-preparation](skills/manager-one-on-one-agenda-preparation/SKILL.md) | Prepare one-on-one agendas that surface blockers, growth, and feedback instead of status recitation. |
+| [managing-up-communication-style](skills/managing-up-communication-style/SKILL.md) | Adapt communication to your manager's style so decisions, risks, and requests land the first time. |
+| [metric-anomaly-investigation](skills/metric-anomaly-investigation/SKILL.md) | Investigate a sudden metric movement by checking data pipelines, segmentation, and external events before declaring a real change. |
+| [missing-data-imputation-choices](skills/missing-data-imputation-choices/SKILL.md) | Choose missing-data treatments by diagnosing why values are missing and testing sensitivity of conclusions. |
+| [no-code-workflow-error-handling](skills/no-code-workflow-error-handling/SKILL.md) | Harden no-code automations with error routes, retries, human fallback, and run-history reviews. |
+| [ocr-receipt-extraction-workflow](skills/ocr-receipt-extraction-workflow/SKILL.md) | Extract structured data from receipts and invoices with OCR, field validation, and human review for low-confidence fields. |
+| [outlier-treatment-decisions](skills/outlier-treatment-decisions/SKILL.md) | Decide whether outliers are errors, rare real events, or signal, and treat them transparently in analysis and models. |
+| [performance-review-self-assessment-writing](skills/performance-review-self-assessment-writing/SKILL.md) | Write a self-assessment that ties achievements to goals with evidence your manager can reuse in calibration. |
+| [price-elasticity-estimation](skills/price-elasticity-estimation/SKILL.md) | Estimate price elasticity from historical price and demand data while controlling for seasonality, promotions, and stock-outs. |
+| [promotion-case-documentation](skills/promotion-case-documentation/SKILL.md) | Document a promotion case over time with scope, impact, and sponsorship evidence aligned to the next level's rubric. |
+| [qualitative-coding-interviews](skills/qualitative-coding-interviews/SKILL.md) | Code interview transcripts systematically with a codebook, double-coding checks, and themes tied to evidence. |
+| [real-estate-agent-listing-presentation](skills/real-estate-agent-listing-presentation/SKILL.md) | Present a home listing plan to sellers with pricing evidence, marketing steps, and honest expectations. |
+| [remote-async-standup-updates](skills/remote-async-standup-updates/SKILL.md) | Write async standup updates that unblock teammates across time zones without a daily meeting. |
+| [remote-meeting-facilitation-timezones](skills/remote-meeting-facilitation-timezones/SKILL.md) | Facilitate remote meetings across time zones fairly, with agendas, notes, and rotating inconvenient hours. |
+| [remote-work-home-office-ergonomics-setup](skills/remote-work-home-office-ergonomics-setup/SKILL.md) | Set up a home office that prevents neck, back, and wrist pain during full-time remote work. |
+| [remote-worker-visibility-and-promotion](skills/remote-worker-visibility-and-promotion/SKILL.md) | Build visibility as a remote worker so impact is recognized in reviews and promotion decisions. |
+| [retail-shift-lead-opening-checklist](skills/retail-shift-lead-opening-checklist/SKILL.md) | Open a retail store as shift lead with cash, safety, stock, and team checks completed before doors unlock. |
+| [sales-discovery-call-question-framework](skills/sales-discovery-call-question-framework/SKILL.md) | Run sales discovery calls that uncover pain, budget, authority, and timeline before pitching anything. |
+| [spreadsheet-scenario-modeling](skills/spreadsheet-scenario-modeling/SKILL.md) | Build spreadsheet scenario models with separated inputs, calculations, and outputs so what-if analysis stays auditable. |
+| [sql-join-duplication-debugging](skills/sql-join-duplication-debugging/SKILL.md) | Debug SQL joins that duplicate rows by checking key uniqueness, join grain, and fan-out before aggregating. |
+| [substitute-teacher-classroom-entry-plan](skills/substitute-teacher-classroom-entry-plan/SKILL.md) | Walk into an unfamiliar classroom as a substitute teacher with a first-ten-minutes plan that establishes calm authority. |
+| [survey-question-bias-review](skills/survey-question-bias-review/SKILL.md) | Review survey questions for leading wording, double-barrelled items, unbalanced scales, and ordering effects before fielding. |
+| [text-clustering-topic-discovery](skills/text-clustering-topic-discovery/SKILL.md) | Discover topics in large text collections with embeddings or TF-IDF clustering, then label and validate clusters manually. |
+| [webhook-automation-reliability](skills/webhook-automation-reliability/SKILL.md) | Build webhook automations that verify signatures, deduplicate deliveries, queue work, and recover from failures. |
+
+### AI automation & school subject specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [acids-bases-ph-titration-study](skills/acids-bases-ph-titration-study/SKILL.md) | Calculate pH of strong and weak acids and bases and plan titration calculations with indicators and endpoints. |
+| [agent-evaluation-test-suites](skills/agent-evaluation-test-suites/SKILL.md) | Build agent evaluation suites with task scenarios, graders, and regression tracking across model or prompt changes. |
+| [atomic-structure-electron-configuration](skills/atomic-structure-electron-configuration/SKILL.md) | Write electron configurations, identify groups and periods, and predict ion charges from valence electrons. |
+| [calendar-scheduling-agent-design](skills/calendar-scheduling-agent-design/SKILL.md) | Design a scheduling agent that proposes times across timezones, respects buffers and preferences, and confirms before booking. |
+| [chemical-bonding-molecular-shapes](skills/chemical-bonding-molecular-shapes/SKILL.md) | Explain ionic, covalent, and metallic bonding and predict molecular geometry and polarity with VSEPR. |
+| [circle-theorems-geometry-study](skills/circle-theorems-geometry-study/SKILL.md) | Apply central and inscribed angle, tangent, chord, and cyclic quadrilateral theorems to find unknown angles and lengths. |
+| [document-classification-routing](skills/document-classification-routing/SKILL.md) | Classify and route incoming documents to teams or workflows with confidence thresholds and feedback loops. |
+| [email-inbox-triage-automation](skills/email-inbox-triage-automation/SKILL.md) | Automate email triage with classification, priority rules, and draft replies while keeping humans in control of sending. |
+| [embedding-model-selection-guide](skills/embedding-model-selection-guide/SKILL.md) | Select embedding models by domain fit, language, dimension cost, and measured retrieval quality. |
+| [evolution-natural-selection-study](skills/evolution-natural-selection-study/SKILL.md) | Use variation, selection pressure, and inheritance to explain adaptation and interpret fossil and comparative evidence. |
+| [geometry-triangles-proof-practice](skills/geometry-triangles-proof-practice/SKILL.md) | Build two-column and paragraph proofs about congruent and similar triangles using marked diagrams and stated theorems. |
+| [human-digestive-system-study](skills/human-digestive-system-study/SKILL.md) | Trace food through digestive organs and match enzymes, pH conditions, and absorption sites to each stage. |
+| [image-classification-dataset-curation](skills/image-classification-dataset-curation/SKILL.md) | Curate image classification datasets with balanced classes, deduplication, split hygiene, and label audits. |
+| [indonesian-argumentative-text-writing](skills/indonesian-argumentative-text-writing/SKILL.md) | Write teks eksposisi and argumentasi with a clear thesis, sequenced arguments, evidence, and a reinforcing conclusion. |
+| [indonesian-poetry-puisi-analysis](skills/indonesian-poetry-puisi-analysis/SKILL.md) | Analyse Indonesian poems for theme, imagery, diction, rhyme, and figurative language and write an evidence-based interpretation. |
+| [indonesian-procedure-text-writing](skills/indonesian-procedure-text-writing/SKILL.md) | Write teks prosedur with goal, materials, and ordered imperative steps that a reader can actually follow safely. |
+| [integrals-area-under-curve-intro](skills/integrals-area-under-curve-intro/SKILL.md) | Compute definite and indefinite integrals of polynomials and simple trig functions and use them for area and displacement. |
+| [lead-scoring-model-basics](skills/lead-scoring-model-basics/SKILL.md) | Build a transparent lead-scoring model from fit and engagement signals, validated against actual conversion. |
+| [limits-derivatives-intro-calculus](skills/limits-derivatives-intro-calculus/SKILL.md) | Evaluate simple limits and differentiate polynomial, product, quotient, and chain-rule functions with tangent-line applications. |
+| [linear-equations-two-variables-graphing](skills/linear-equations-two-variables-graphing/SKILL.md) | Solve systems of two linear equations by elimination, substitution, and graphing and interpret the intersection in context. |
+| [llm-cost-latency-optimization](skills/llm-cost-latency-optimization/SKILL.md) | Optimize LLM application cost and latency with model routing, caching, prompt trimming, and streaming. |
+| [llm-function-calling-design](skills/llm-function-calling-design/SKILL.md) | Design LLM function/tool calling with clear schemas, safe side effects, confirmation gates, and error recovery. |
+| [llm-guardrails-output-filtering](skills/llm-guardrails-output-filtering/SKILL.md) | Add LLM output guardrails for policy, format, PII, and brand safety with measured false-positive rates. |
+| [llm-structured-extraction-json](skills/llm-structured-extraction-json/SKILL.md) | Use LLMs for structured JSON extraction with schemas, validation, retries, and fallback rules. |
+| [logarithms-exponents-school-drills](skills/logarithms-exponents-school-drills/SKILL.md) | Simplify exponent and logarithm expressions and solve exponential equations using base conversion and domain checks. |
+| [microbiology-bacteria-viruses-school](skills/microbiology-bacteria-viruses-school/SKILL.md) | Compare bacteria, viruses, and fungi and explain infection, immunity, antibiotics, and vaccination at school level. |
+| [ml-class-imbalance-handling](skills/ml-class-imbalance-handling/SKILL.md) | Handle imbalanced classification with appropriate metrics, resampling, thresholds, and cost-sensitive decisions. |
+| [model-card-documentation-writing](skills/model-card-documentation-writing/SKILL.md) | Write model cards documenting intended use, training data, performance by subgroup, limitations, and maintenance. |
+| [multi-agent-handoff-protocols](skills/multi-agent-handoff-protocols/SKILL.md) | Design multi-agent handoffs with explicit state, ownership, acceptance criteria, and failure escalation. |
+| [named-entity-extraction-documents](skills/named-entity-extraction-documents/SKILL.md) | Extract named entities from documents with type definitions, normalization, and precision-focused validation. |
+| [newton-laws-force-diagram-practice](skills/newton-laws-force-diagram-practice/SKILL.md) | Draw free-body diagrams and solve friction, incline, and connected-mass problems with Newton's second law. |
+| [object-detection-annotation-guide](skills/object-detection-annotation-guide/SKILL.md) | Write object-detection annotation guidelines covering box tightness, occlusion, small objects, and quality review. |
+| [organic-chemistry-functional-groups](skills/organic-chemistry-functional-groups/SKILL.md) | Recognise and name alkanes, alkenes, alcohols, carboxylic acids, and esters and predict simple reaction products. |
+| [pdf-table-extraction-validation](skills/pdf-table-extraction-validation/SKILL.md) | Extract tables from PDFs and validate row counts, totals, and column types before using the data. |
+| [plant-photosynthesis-respiration-study](skills/plant-photosynthesis-respiration-study/SKILL.md) | Explain light and dark reactions, limiting factors, and how photosynthesis and respiration balance in plants. |
+| [probability-combinatorics-school-problems](skills/probability-combinatorics-school-problems/SKILL.md) | Count outcomes with permutations, combinations, and tree diagrams and compute probabilities for cards, dice, and sampling without replacement. |
+| [prompt-injection-defense-apps](skills/prompt-injection-defense-apps/SKILL.md) | Defend LLM applications against prompt injection from user input, documents, and tool results. |
+| [quadratic-equations-factoring-drills](skills/quadratic-equations-factoring-drills/SKILL.md) | Factor and solve quadratic equations by grouping, difference of squares, and completing the square with checked roots. |
+| [rag-citation-grounding-checks](skills/rag-citation-grounding-checks/SKILL.md) | Check RAG answers for citation grounding so every claim traces to retrieved passages. |
+| [rag-hybrid-search-tuning](skills/rag-hybrid-search-tuning/SKILL.md) | Tune hybrid RAG search combining keyword and vector retrieval with reranking and measured recall. |
+| [recommendation-system-cold-start](skills/recommendation-system-cold-start/SKILL.md) | Handle recommendation cold start for new users and items with onboarding signals, popularity fallbacks, and exploration. |
+| [redox-electrochemistry-school-study](skills/redox-electrochemistry-school-study/SKILL.md) | Assign oxidation numbers, balance redox equations, and describe galvanic and electrolytic cells with electrode reactions. |
+| [sentiment-aspect-mining-reviews](skills/sentiment-aspect-mining-reviews/SKILL.md) | Mine reviews by aspect and sentiment so product teams see which features drive praise and complaints. |
+| [sequences-series-arithmetic-geometric](skills/sequences-series-arithmetic-geometric/SKILL.md) | Find nth terms and sums of arithmetic and geometric sequences and model savings, depreciation, and stacking patterns. |
+| [speech-to-text-transcript-cleanup](skills/speech-to-text-transcript-cleanup/SKILL.md) | Clean speech-to-text transcripts with speaker labels, punctuation restoration, and domain vocabulary correction. |
+| [synthetic-data-generation-privacy](skills/synthetic-data-generation-privacy/SKILL.md) | Generate synthetic data that preserves statistical utility while protecting privacy of real records. |
+| [thermodynamics-heat-transfer-school](skills/thermodynamics-heat-transfer-school/SKILL.md) | Solve calorimetry, thermal expansion, and ideal-gas problems and explain conduction, convection, and radiation with examples. |
+| [vector-database-index-maintenance](skills/vector-database-index-maintenance/SKILL.md) | Maintain vector indexes with versioning, deletion handling, compaction, and recall monitoring as data changes. |
+| [waves-sound-light-optics-study](skills/waves-sound-light-optics-study/SKILL.md) | Relate frequency, wavelength, and speed and trace reflection and refraction through mirrors, lenses, and prisms. |
+| [work-energy-momentum-problems](skills/work-energy-momentum-problems/SKILL.md) | Use work-energy and impulse-momentum principles for collisions, springs, and height-speed conversions. |
+
+### School exam & language specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [anthropology-culture-diversity-indonesia-study](skills/anthropology-culture-diversity-indonesia-study/SKILL.md) | Describe Indonesian cultural diversity, acculturation, and local wisdom with respectful field-observation methods. |
+| [arabic-basic-vocabulary-school](skills/arabic-basic-vocabulary-school/SKILL.md) | Learn foundational Arabic vocabulary and simple sentences for school subjects with script reading and pronunciation practice. |
+| [arabic-msa-dialect-choice](skills/arabic-msa-dialect-choice/SKILL.md) | Choose between Modern Standard Arabic and regional dialects based on audience, medium, and learning goals. |
+| [arts-music-theory-rhythm-reading](skills/arts-music-theory-rhythm-reading/SKILL.md) | Read rhythms, scales, and simple notation and clap or play patterns in common time signatures. |
+| [banjarese-language-basics](skills/banjarese-language-basics/SKILL.md) | Speak basic Banjarese for daily life in South Kalimantan, from greetings to river-market vocabulary. |
+| [bugis-language-greetings-etiquette](skills/bugis-language-greetings-etiquette/SKILL.md) | Use Bugis greetings and respectful address appropriately in South Sulawesi social settings. |
+| [dutch-g-sound-pronunciation](skills/dutch-g-sound-pronunciation/SKILL.md) | Produce the Dutch g/ch fricative and distinguish it from English h and German ch sounds. |
+| [economics-inflation-monetary-policy-school](skills/economics-inflation-monetary-policy-school/SKILL.md) | Explain inflation causes, CPI measurement, and how central bank policy rate and money supply affect prices. |
+| [economics-supply-demand-elasticity](skills/economics-supply-demand-elasticity/SKILL.md) | Draw and shift supply-demand curves and calculate price elasticity to predict market and tax effects. |
+| [english-conditional-sentences-drills](skills/english-conditional-sentences-drills/SKILL.md) | Form zero, first, second, and third conditionals and choose the type matching real, possible, imaginary, or past situations. |
+| [english-listening-note-taking-school](skills/english-listening-note-taking-school/SKILL.md) | Capture main points, numbers, and signpost language in English listening tasks and answer detail questions accurately. |
+| [english-reading-inference-question-drills](skills/english-reading-inference-question-drills/SKILL.md) | Answer inference, main idea, and vocabulary-in-context questions by locating textual evidence and eliminating distractors. |
+| [french-liaison-pronunciation-drills](skills/french-liaison-pronunciation-drills/SKILL.md) | Produce correct French liaisons and enchaînement so spoken French flows without dropped or invented links. |
+| [geography-plate-tectonics-volcanoes-study](skills/geography-plate-tectonics-volcanoes-study/SKILL.md) | Explain plate boundaries, earthquake and volcano formation, and mitigation in Indonesia's Ring of Fire setting. |
+| [geography-urbanization-migration-study](skills/geography-urbanization-migration-study/SKILL.md) | Analyse push and pull factors, urban growth, and impacts on housing, transport, and environment in Indonesian cities. |
+| [german-case-declension-drills](skills/german-case-declension-drills/SKILL.md) | Automate German nominative, accusative, dative, and genitive endings for articles and adjectives. |
+| [hebrew-niqqud-reading-basics](skills/hebrew-niqqud-reading-basics/SKILL.md) | Read Hebrew with niqqud vowel points and transition gradually to unpointed everyday text. |
+| [hindi-devanagari-conjunct-reading](skills/hindi-devanagari-conjunct-reading/SKILL.md) | Read Hindi Devanagari conjunct consonants and half-forms fluently in real words and signs. |
+| [hsk-mandarin-tone-pairs](skills/hsk-mandarin-tone-pairs/SKILL.md) | Master Mandarin tone pairs and tone sandhi through minimal-pair drilling for HSK speaking and listening. |
+| [indonesian-history-independence-era-study](skills/indonesian-history-independence-era-study/SKILL.md) | Sequence events from Japanese occupation to proclamation and early republic and explain causes with source evidence. |
+| [informatics-algorithms-flowchart-study](skills/informatics-algorithms-flowchart-study/SKILL.md) | Design algorithms with sequence, selection, and repetition and represent them in flowcharts and simple pseudocode. |
+| [informatics-spreadsheet-data-school](skills/informatics-spreadsheet-data-school/SKILL.md) | Clean, calculate, chart, and interpret school survey data in spreadsheets with formulas and absolute references. |
+| [italian-auxiliary-verb-choice](skills/italian-auxiliary-verb-choice/SKILL.md) | Choose correctly between essere and avere in Italian compound tenses, including reflexive and movement verbs. |
+| [javanese-language-krama-basics](skills/javanese-language-krama-basics/SKILL.md) | Use ngoko and krama levels appropriately in everyday Javanese conversation with elders, peers, and formal settings. |
+| [jlpt-n5-kanji-mnemonics](skills/jlpt-n5-kanji-mnemonics/SKILL.md) | Memorize JLPT N5 kanji through radical stories, stroke order, and compound-word anchoring. |
+| [minangkabau-language-basics](skills/minangkabau-language-basics/SKILL.md) | Learn conversational Minangkabau for West Sumatra, including its Malay-related vocabulary and polite address. |
+| [modern-greek-sign-reading](skills/modern-greek-sign-reading/SKILL.md) | Read Modern Greek signs, menus, and transport boards by mastering the alphabet and common letter combinations. |
+| [osn-science-olympiad-study-plan](skills/osn-science-olympiad-study-plan/SKILL.md) | Build a legitimate OSN preparation plan balancing concept depth, problem sets, experiments, and school workload. |
+| [persian-farsi-script-basics](skills/persian-farsi-script-basics/SKILL.md) | Read and write Persian (Farsi) script, including letters Arabic does not have and ezafe linking. |
+| [physical-education-fitness-test-prep](skills/physical-education-fitness-test-prep/SKILL.md) | Prepare safely for school fitness tests with progressive training, technique, warm-up, and recovery habits. |
+| [polish-consonant-cluster-drills](skills/polish-consonant-cluster-drills/SKILL.md) | Pronounce Polish consonant clusters and nasal vowels clearly without inserting extra vowels. |
+| [portuguese-nasal-vowel-practice](skills/portuguese-nasal-vowel-practice/SKILL.md) | Pronounce Portuguese nasal vowels and diphthongs distinctly from their oral counterparts. |
+| [ppkn-constitution-uud1945-study](skills/ppkn-constitution-uud1945-study/SKILL.md) | Explain structure of UUD 1945, state institutions, rights and obligations, and amendment history for civics exams. |
+| [ppkn-pancasila-values-case-study](skills/ppkn-pancasila-values-case-study/SKILL.md) | Analyse school and community cases through the five Pancasila sila and propose actions consistent with each value. |
+| [russian-cyrillic-handwriting-fluency](skills/russian-cyrillic-handwriting-fluency/SKILL.md) | Write Russian Cyrillic by hand in both print and cursive forms, including letters that differ between them. |
+| [school-exam-revision-timetable-design](skills/school-exam-revision-timetable-design/SKILL.md) | Design a realistic revision timetable balancing subjects, active recall, rest, and past-paper practice before school exams. |
+| [school-science-fair-project-method](skills/school-science-fair-project-method/SKILL.md) | Design a school karya ilmiah project with research question, variables, fair test, data analysis, and honest reporting. |
+| [snbt-indonesian-literacy-passage-drills](skills/snbt-indonesian-literacy-passage-drills/SKILL.md) | Answer SNBT-style Indonesian literacy questions on main idea, inference, vocabulary, and text evaluation with evidence. |
+| [snbt-quantitative-reasoning-drills](skills/snbt-quantitative-reasoning-drills/SKILL.md) | Practise SNBT-style quantitative reasoning with number patterns, ratios, geometry, and data interpretation under timed conditions. |
+| [sociology-socialization-deviance-study](skills/sociology-socialization-deviance-study/SKILL.md) | Apply socialization agents, norms, and deviance theories to school and community case studies. |
+| [spanish-subjunctive-trigger-map](skills/spanish-subjunctive-trigger-map/SKILL.md) | Decide reliably between Spanish indicative and subjunctive using trigger categories instead of memorized lists. |
+| [sundanese-language-conversation-basics](skills/sundanese-language-conversation-basics/SKILL.md) | Build everyday Sundanese conversation with polite vocabulary, greetings, and regional usage awareness. |
+| [swedish-pitch-accent-practice](skills/swedish-pitch-accent-practice/SKILL.md) | Distinguish Swedish accent 1 and accent 2 word melodies in common vocabulary pairs. |
+| [tamil-spoken-travel-phrases](skills/tamil-spoken-travel-phrases/SKILL.md) | Use spoken Tamil phrases for transport, food, bargaining, and directions while traveling in Tamil Nadu. |
+| [thai-tone-mark-reading-rules](skills/thai-tone-mark-reading-rules/SKILL.md) | Decode Thai tones from consonant class, vowel length, and tone marks instead of memorizing each word. |
+| [topik-korean-listening-drills](skills/topik-korean-listening-drills/SKILL.md) | Build TOPIK listening accuracy with dictation, shadowing, and question-type strategies for Korean audio. |
+| [turkish-vowel-harmony-drills](skills/turkish-vowel-harmony-drills/SKILL.md) | Apply Turkish vowel harmony and consonant alternation when adding suffixes to any stem. |
+| [urdu-nastaliq-reading-basics](skills/urdu-nastaliq-reading-basics/SKILL.md) | Read Urdu in Nastaliq script, recognizing its sloped ligatures and Perso-Arabic letter additions. |
+| [vietnamese-diacritic-typing-fluency](skills/vietnamese-diacritic-typing-fluency/SKILL.md) | Type Vietnamese diacritics accurately with Telex or VNI input at conversational speed. |
+| [world-history-cold-war-study](skills/world-history-cold-war-study/SKILL.md) | Explain origins, proxy conflicts, and end of the Cold War using ideology, deterrence, and decolonisation contexts. |
+
+### Regional languages, translation & UX design specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [audiobook-narration-pacing](skills/audiobook-narration-pacing/SKILL.md) | Narrate audiobooks with consistent character voices, pacing, and chapter-to-chapter continuity. |
+| [betawi-dialect-phrasebook](skills/betawi-dialect-phrasebook/SKILL.md) | Use Betawi dialect phrases naturally in Jakarta conversation without sounding like a caricature. |
+| [bilingual-wedding-mc-script](skills/bilingual-wedding-mc-script/SKILL.md) | Write and deliver a bilingual wedding MC script that keeps two language groups equally included. |
+| [color-blind-safe-visualization](skills/color-blind-safe-visualization/SKILL.md) | Design charts and status systems distinguishable under color vision deficiency using redundant encoding. |
+| [color-system-contrast-palette](skills/color-system-contrast-palette/SKILL.md) | Build a color palette system with accessible contrast pairings, semantic roles, and tested state colors. |
+| [commercial-voiceover-reads](skills/commercial-voiceover-reads/SKILL.md) | Record commercial voiceover reads with varied takes, timing to picture, and client-ready delivery. |
+| [condolence-speech-etiquette](skills/condolence-speech-etiquette/SKILL.md) | Deliver a short condolence speech that comforts the bereaved without clichés or theological missteps. |
+| [court-interpreting-protocol](skills/court-interpreting-protocol/SKILL.md) | Interpret in court settings with first-person accuracy, impartiality, and proper intervention protocol. |
+| [dark-mode-color-adaptation](skills/dark-mode-color-adaptation/SKILL.md) | Adapt color systems for dark mode with elevation, contrast, and brand integrity instead of simple color inversion. |
+| [dashboard-information-hierarchy](skills/dashboard-information-hierarchy/SKILL.md) | Design dashboards with clear information hierarchy, scannable KPIs, and drill-down paths matched to decisions. |
+| [data-table-ux-design](skills/data-table-ux-design/SKILL.md) | Design data tables for scanning, sorting, filtering, and bulk action across dense operational workflows. |
+| [design-critique-facilitation](skills/design-critique-facilitation/SKILL.md) | Facilitate design critiques that produce actionable feedback tied to goals instead of taste arguments. |
+| [design-token-naming-taxonomy](skills/design-token-naming-taxonomy/SKILL.md) | Design a token naming taxonomy (primitive, semantic, component) that scales across themes, platforms, and teams. |
+| [error-message-writing-system](skills/error-message-writing-system/SKILL.md) | Build an error message system with consistent voice, structure, and recovery guidance across a product. |
+| [form-validation-ux-patterns](skills/form-validation-ux-patterns/SKILL.md) | Design form validation timing, messages, and recovery that help users finish instead of punishing mistakes. |
+| [game-localization-string-budgets](skills/game-localization-string-budgets/SKILL.md) | Localize game UI strings within character limits while preserving variables, tone, and context. |
+| [grant-proposal-narrative-writing](skills/grant-proposal-narrative-writing/SKILL.md) | Write grant proposal narratives that align need, activities, outcomes, and budget into one fundable story. |
+| [icon-system-consistency](skills/icon-system-consistency/SKILL.md) | Build an icon system with consistent grid, stroke, metaphor, and naming so icons are recognizable and maintainable. |
+| [keyboard-navigation-audit](skills/keyboard-navigation-audit/SKILL.md) | Audit keyboard navigation for logical tab order, visible focus, skip links, and trap-free interactive widgets. |
+| [lampung-language-basics](skills/lampung-language-basics/SKILL.md) | Use Lampung language basics, including its script awareness and respectful address in Lampung province. |
+| [legal-translation-verification-checklist](skills/legal-translation-verification-checklist/SKILL.md) | Verify legal translations for terminology, numbers, names, and formatting before certification or filing. |
+| [madurese-speech-levels-etiquette](skills/madurese-speech-levels-etiquette/SKILL.md) | Navigate Madurese speech levels (engghi-bhunten, engghi-enten, enja'-iya) for respectful interaction. |
+| [medical-interpreting-ethics](skills/medical-interpreting-ethics/SKILL.md) | Interpret medical encounters accurately while protecting confidentiality and patient autonomy. |
+| [microinteraction-design-spec](skills/microinteraction-design-spec/SKILL.md) | Specify microinteractions (trigger, rules, feedback, loops) for buttons, toggles, likes, and other small moments. |
+| [mobile-thumb-zone-design](skills/mobile-thumb-zone-design/SKILL.md) | Design mobile layouts around thumb reach, one-handed use, and safe zones for primary actions. |
+| [motion-design-ui-transitions](skills/motion-design-ui-transitions/SKILL.md) | Design UI motion and transitions that communicate spatial relationships, state change, and feedback without slowing users down. |
+| [papuan-malay-phrase-basics](skills/papuan-malay-phrase-basics/SKILL.md) | Communicate in Papuan Malay basics for respectful interaction in Papua's towns and markets. |
+| [permission-request-ux-design](skills/permission-request-ux-design/SKILL.md) | Design permission requests (notifications, location, camera) that earn consent through timing, context, and honest value exchange. |
+| [plain-language-public-forms](skills/plain-language-public-forms/SKILL.md) | Rewrite government and public-service forms in plain language that residents complete correctly first time. |
+| [plain-language-ux-content](skills/plain-language-ux-content/SKILL.md) | Write UX content in plain language that users understand on first read, across literacy levels and languages. |
+| [podcast-interview-question-design](skills/podcast-interview-question-design/SKILL.md) | Design podcast interview questions that draw stories instead of yes/no answers. |
+| [poetry-translation-form-keeping](skills/poetry-translation-form-keeping/SKILL.md) | Translate poetry while balancing meter, rhyme, imagery, and line breaks against literal meaning. |
+| [press-release-structure-writing](skills/press-release-structure-writing/SKILL.md) | Write press releases journalists can publish from, with a news lead, quotes, and verifiable facts. |
+| [radio-host-voice-delivery](skills/radio-host-voice-delivery/SKILL.md) | Deliver radio hosting segments with timing, energy control, and listener-focused scripting. |
+| [recommendation-letter-writing-guide](skills/recommendation-letter-writing-guide/SKILL.md) | Write specific, credible recommendation letters for students and colleagues with evidence over adjectives. |
+| [reduced-motion-accessibility-design](skills/reduced-motion-accessibility-design/SKILL.md) | Design reduced-motion alternatives that remove vestibular triggers while preserving comprehension and feedback. |
+| [responsive-breakpoint-strategy](skills/responsive-breakpoint-strategy/SKILL.md) | Set responsive breakpoints from content needs, with layout, navigation, and component behavior defined per range. |
+| [rtl-website-localization-checks](skills/rtl-website-localization-checks/SKILL.md) | Localize websites for right-to-left languages with correct mirroring, bidi text, and numeral handling. |
+| [sasak-language-basics](skills/sasak-language-basics/SKILL.md) | Learn conversational Sasak for Lombok, including greetings, numbers, and village etiquette. |
+| [screen-reader-testing-protocol](skills/screen-reader-testing-protocol/SKILL.md) | Test with screen readers (NVDA, JAWS, VoiceOver, TalkBack) using task-based protocols and defect reporting. |
+| [simultaneous-conference-interpreting](skills/simultaneous-conference-interpreting/SKILL.md) | Work simultaneous interpreting at conferences with booth discipline, relay, and terminology preparation. |
+| [skeleton-screen-loading-design](skills/skeleton-screen-loading-design/SKILL.md) | Design skeleton screens and loading states that reduce perceived wait and prevent layout shift. |
+| [spacing-grid-layout-system](skills/spacing-grid-layout-system/SKILL.md) | Define spacing, grid, and layout rules that produce consistent alignment and rhythm across screens and breakpoints. |
+| [spoken-word-poetry-performance](skills/spoken-word-poetry-performance/SKILL.md) | Perform spoken-word poetry with breath control, pacing, gesture, and audience connection. |
+| [toastmasters-table-topics-practice](skills/toastmasters-table-topics-practice/SKILL.md) | Practice impromptu speaking with table-topics structure: point, reason, example, point. |
+| [toraja-language-greetings](skills/toraja-language-greetings/SKILL.md) | Use Toraja greetings and ceremonial vocabulary respectfully during visits to Tana Toraja. |
+| [touch-target-sizing-audit](skills/touch-target-sizing-audit/SKILL.md) | Audit touch target size and spacing against WCAG and platform guidelines across dense interfaces. |
+| [typography-scale-system](skills/typography-scale-system/SKILL.md) | Create a typography scale with hierarchy, line-height, and responsive rules that keep text readable across devices. |
+| [ux-metrics-sus-umux-scoring](skills/ux-metrics-sus-umux-scoring/SKILL.md) | Measure perceived usability with SUS and UMUX-Lite correctly, including scoring, benchmarking, and honest reporting. |
+| [wcag-contrast-audit-workflow](skills/wcag-contrast-audit-workflow/SKILL.md) | Audit interfaces against WCAG contrast requirements systematically, including text, UI components, and states. |
+
+### Agriculture, farming & rural resilience specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [agroforestry-alley-cropping-design](skills/agroforestry-alley-cropping-design/SKILL.md) | Design alley cropping with hedgerow trees between crop rows for fodder, mulch, and erosion control. |
+| [aquaponics-system-balancing](skills/aquaponics-system-balancing/SKILL.md) | Balance fish, bacteria, and plants in a small aquaponics system so ammonia stays safe and plants stay fed. |
+| [backyard-poultry-layer-care](skills/backyard-poultry-layer-care/SKILL.md) | Keep a small backyard layer flock healthy and laying with sound housing, feed, and egg handling. |
+| [banana-bunch-care-harvest-timing](skills/banana-bunch-care-harvest-timing/SKILL.md) | Care for banana bunches from emergence to harvest for fuller fingers and better market grade. |
+| [beekeeping-hive-inspection-basics](skills/beekeeping-hive-inspection-basics/SKILL.md) | Inspect a managed beehive calmly and read frames for queen status, brood health, stores, and space. |
+| [biochar-production-soil-application](skills/biochar-production-soil-application/SKILL.md) | Produce biochar in a simple kiln and charge it with nutrients before applying to soil. |
+| [black-soldier-fly-waste-to-feed](skills/black-soldier-fly-waste-to-feed/SKILL.md) | Rear black soldier fly larvae on organic waste as a protein feed for poultry and fish. |
+| [cassava-planting-material-selection](skills/cassava-planting-material-selection/SKILL.md) | Select, treat, and store cassava stem cuttings that establish evenly and carry less disease. |
+| [cattle-feed-ration-basics](skills/cattle-feed-ration-basics/SKILL.md) | Balance a basic cattle ration from forage, energy, protein, and minerals for maintenance, growth, or milk. |
+| [chili-pepper-nursery-transplanting](skills/chili-pepper-nursery-transplanting/SKILL.md) | Raise sturdy chili seedlings and transplant them with minimal shock for an even, early-bearing stand. |
+| [climate-smart-planting-calendar](skills/climate-smart-planting-calendar/SKILL.md) | Build a planting calendar that shifts sowing dates and varieties as seasons change. |
+| [community-seed-bank-management](skills/community-seed-bank-management/SKILL.md) | Run a community seed bank that stores, tests, lends, and replenishes local seed varieties fairly. |
+| [compost-tea-brewing-application](skills/compost-tea-brewing-application/SKILL.md) | Brew aerated compost tea safely and apply it as a foliar or soil drench without spreading pathogens. |
+| [cover-crop-rotation-planning](skills/cover-crop-rotation-planning/SKILL.md) | Plan cover crops and rotations that protect soil, fix nitrogen, and break pest cycles between cash crops. |
+| [drip-irrigation-layout-small-plots](skills/drip-irrigation-layout-small-plots/SKILL.md) | Design a low-cost drip layout for a small vegetable plot, from water source to emitter spacing and flushing points. |
+| [drought-resilient-crop-selection](skills/drought-resilient-crop-selection/SKILL.md) | Choose crops and varieties that yield acceptably under unreliable rainfall and limited irrigation. |
+| [duck-rice-paddy-integration](skills/duck-rice-paddy-integration/SKILL.md) | Integrate ducks into rice paddies for pest and weed control without damaging young rice. |
+| [earthquake-safe-grain-storage](skills/earthquake-safe-grain-storage/SKILL.md) | Store household and seed grain so earthquakes, moisture, and pests do not destroy food security. |
+| [farm-chemical-safety-handling](skills/farm-chemical-safety-handling/SKILL.md) | Handle, store, mix, and dispose of farm chemicals to protect applicators, families, water, and buyers. |
+| [farm-pond-water-quality-testing](skills/farm-pond-water-quality-testing/SKILL.md) | Test farm pond water for fish, irrigation, and livestock use with simple field measurements. |
+| [farm-recordkeeping-cost-per-bed](skills/farm-recordkeeping-cost-per-bed/SKILL.md) | Keep simple farm records that reveal true cost and profit per bed, plot, or enterprise. |
+| [farm-to-market-transport-planning](skills/farm-to-market-transport-planning/SKILL.md) | Plan produce transport from farm to market to cut damage, cost, and missed selling windows. |
+| [fermented-plant-juice-fertilizer-making](skills/fermented-plant-juice-fertilizer-making/SKILL.md) | Make fermented plant juice from vigorous local plants as a supplementary foliar and soil input. |
+| [flood-recovery-farm-cleanup](skills/flood-recovery-farm-cleanup/SKILL.md) | Recover a flooded farm safely: sanitation, soil assessment, crop salvage, and replanting decisions. |
+| [freshwater-fish-pond-management](skills/freshwater-fish-pond-management/SKILL.md) | Manage a small freshwater fish pond for tilapia or catfish: stocking, feeding, and water quality basics. |
+| [goat-herd-health-basics](skills/goat-herd-health-basics/SKILL.md) | Run basic preventive health care for a small goat herd: parasites, hooves, minerals, and kidding readiness. |
+| [greenhouse-ventilation-heat-management](skills/greenhouse-ventilation-heat-management/SKILL.md) | Manage greenhouse heat with ventilation, shading, and crop placement to prevent heat stress and disease. |
+| [heatwave-livestock-cooling-plan](skills/heatwave-livestock-cooling-plan/SKILL.md) | Protect livestock during heatwaves with shade, water, feeding shifts, and emergency cooling. |
+| [household-disaster-go-bag-rural](skills/household-disaster-go-bag-rural/SKILL.md) | Pack a household disaster go-bag and family plan suited to rural flood, storm, or earthquake evacuation. |
+| [hydroponic-nutrient-solution-ec-ph-tuning](skills/hydroponic-nutrient-solution-ec-ph-tuning/SKILL.md) | Mix, measure, and adjust hydroponic nutrient solution EC and pH for a specific crop and growth stage. |
+| [integrated-pest-management-vegetables](skills/integrated-pest-management-vegetables/SKILL.md) | Build an IPM plan for vegetables that combines scouting, thresholds, cultural controls, and targeted sprays. |
+| [leafy-greens-hydroponic-harvest-scheduling](skills/leafy-greens-hydroponic-harvest-scheduling/SKILL.md) | Schedule hydroponic leafy greens in staggered batches for continuous weekly harvests. |
+| [mangrove-restoration-community-planting](skills/mangrove-restoration-community-planting/SKILL.md) | Restore mangroves with community planting that matches species to tidal zones and survives beyond planting day. |
+| [mushroom-substrate-cultivation](skills/mushroom-substrate-cultivation/SKILL.md) | Grow oyster or similar mushrooms on pasteurized straw or sawdust substrate in bags, from spawn to harvest flushes. |
+| [organic-certification-readiness-small-farms](skills/organic-certification-readiness-small-farms/SKILL.md) | Prepare a small farm for organic certification: inputs audit, buffer zones, records, and inspection readiness. |
+| [pig-pen-sanitation-waste-handling](skills/pig-pen-sanitation-waste-handling/SKILL.md) | Keep pig pens clean and handle manure to cut disease, flies, and neighbour complaints. |
+| [postharvest-vegetable-handling-storage](skills/postharvest-vegetable-handling-storage/SKILL.md) | Handle harvested vegetables to cut postharvest losses through sorting, cooling, packaging, and storage discipline. |
+| [rabbitry-breeding-record-management](skills/rabbitry-breeding-record-management/SKILL.md) | Manage rabbit breeding with records for kindling dates, litter performance, and doe replacement decisions. |
+| [rainwater-harvesting-farm-ponds](skills/rainwater-harvesting-farm-ponds/SKILL.md) | Size and site a farm pond or tank to capture rainy-season runoff for dry-season irrigation and livestock. |
+| [rural-cooperative-marketing-basics](skills/rural-cooperative-marketing-basics/SKILL.md) | Organize small farmers into a marketing group that aggregates produce and negotiates better prices. |
+| [salinity-management-coastal-farms](skills/salinity-management-coastal-farms/SKILL.md) | Manage salt-affected coastal soils and irrigation water so crops yield despite brackish conditions. |
+| [seed-saving-open-pollinated-crops](skills/seed-saving-open-pollinated-crops/SKILL.md) | Save viable, true-to-type seed from open-pollinated vegetables and grains for next season's planting. |
+| [smallholder-rice-paddy-water-scheduling](skills/smallholder-rice-paddy-water-scheduling/SKILL.md) | Schedule alternate wetting and drying in small rice paddies to save water without stressing the crop. |
+| [soil-erosion-control-contour-bunds](skills/soil-erosion-control-contour-bunds/SKILL.md) | Build contour bunds, grass strips, and terraces that slow runoff and keep topsoil on sloping fields. |
+| [soil-fertility-testing-interpretation](skills/soil-fertility-testing-interpretation/SKILL.md) | Take representative soil samples and turn lab or kit results into a practical fertilizer and lime plan. |
+| [solar-irrigation-pump-sizing](skills/solar-irrigation-pump-sizing/SKILL.md) | Size a solar pump, panels, and storage for a small farm's daily irrigation demand. |
+| [tomato-trellising-pruning-systems](skills/tomato-trellising-pruning-systems/SKILL.md) | Trellis and prune indeterminate tomatoes for airflow, fruit quality, and efficient harvest. |
+| [vermicomposting-worm-bin-management](skills/vermicomposting-worm-bin-management/SKILL.md) | Run a worm bin that turns kitchen and farm scraps into castings without odour, flies, or worm die-offs. |
+| [weather-forecast-farm-decision-making](skills/weather-forecast-farm-decision-making/SKILL.md) | Turn weather forecasts into farm decisions on planting, spraying, irrigation, and harvest timing. |
+| [wildfire-defensible-space-farmstead](skills/wildfire-defensible-space-farmstead/SKILL.md) | Create defensible space around a farmstead so wildfire or field burning does not take house, barns, and stored feed. |
+
+### Game engines, genres & game system specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [achievement-trophy-design-systems](skills/achievement-trophy-design-systems/SKILL.md) | Design achievements that teach, challenge, and commemorate without becoming a grind checklist. |
+| [auto-battler-synergy-balancing](skills/auto-battler-synergy-balancing/SKILL.md) | Balance auto-battler units, traits, and economies so multiple compositions can win. |
+| [battle-royale-zone-shrink-design](skills/battle-royale-zone-shrink-design/SKILL.md) | Design battle royale zone timing and loot distribution that pace matches from drop to final circle. |
+| [city-builder-service-coverage-design](skills/city-builder-service-coverage-design/SKILL.md) | Design city-builder service coverage for fire, health, and education that shapes how players lay out districts. |
+| [colony-sim-needs-mood-systems](skills/colony-sim-needs-mood-systems/SKILL.md) | Design colony-sim needs and mood systems where colonists feel like people, not production units. |
+| [companion-ai-follow-behavior](skills/companion-ai-follow-behavior/SKILL.md) | Design companion AI that follows, helps in combat, and never blocks doors or steals the player's moments. |
+| [cooking-game-recipe-scoring](skills/cooking-game-recipe-scoring/SKILL.md) | Design cooking game recipes and scoring around timing, ingredient quality, and customer orders. |
+| [crafting-recipe-tech-tree-design](skills/crafting-recipe-tech-tree-design/SKILL.md) | Design crafting recipes and tech trees that pace progression and make resources meaningful. |
+| [danmaku-bullet-pattern-choreography](skills/danmaku-bullet-pattern-choreography/SKILL.md) | Choreograph danmaku bullet patterns that look overwhelming but always leave readable escape routes. |
+| [dialogue-bark-system-design](skills/dialogue-bark-system-design/SKILL.md) | Design dialogue barks for NPCs and companions with triggers, cooldowns, and variation that avoid repetition. |
+| [difficulty-assist-mode-design](skills/difficulty-assist-mode-design/SKILL.md) | Design difficulty and assist options that welcome more players without removing challenge for others. |
+| [enemy-ai-state-machine-design](skills/enemy-ai-state-machine-design/SKILL.md) | Design enemy AI state machines for patrol, alert, combat, and retreat that players can read and exploit. |
+| [extraction-shooter-loot-risk-design](skills/extraction-shooter-loot-risk-design/SKILL.md) | Design extraction shooter loot, insurance, and raid pacing around risk-versus-reward decisions. |
+| [fishing-minigame-mechanics-design](skills/fishing-minigame-mechanics-design/SKILL.md) | Design fishing minigames with casting, hooking, and reeling phases that stay relaxing but skill-based. |
+| [fps-weapon-recoil-spread-tuning](skills/fps-weapon-recoil-spread-tuning/SKILL.md) | Tune FPS weapon recoil, spread, and damage falloff so each gun has a range and skill ceiling. |
+| [gacha-pity-rate-transparency](skills/gacha-pity-rate-transparency/SKILL.md) | Design gacha rates, pity systems, and disclosure that players can understand and trust. |
+| [godot-autoload-singleton-patterns](skills/godot-autoload-singleton-patterns/SKILL.md) | Use Godot autoloads for global state and services without turning them into a tangled god object. |
+| [godot-multiplayer-replication-rpc](skills/godot-multiplayer-replication-rpc/SKILL.md) | Build Godot multiplayer with MultiplayerSpawner, synchronizers, and RPCs that resist cheating and lag. |
+| [godot-physics-layers-collision](skills/godot-physics-layers-collision/SKILL.md) | Organize Godot physics layers and masks so bodies, areas, and raycasts interact only as intended. |
+| [godot-shader-language-effects](skills/godot-shader-language-effects/SKILL.md) | Write Godot shaders for water, outlines, dissolve, and hit-flash effects in 2D and 3D. |
+| [godot-ui-theme-styling](skills/godot-ui-theme-styling/SKILL.md) | Style Godot Control UI with themes, styleboxes, and font variations for a consistent interface. |
+| [horror-sanity-system-design](skills/horror-sanity-system-design/SKILL.md) | Design horror sanity systems that distort perception without stealing player control unfairly. |
+| [isometric-tactics-grid-combat](skills/isometric-tactics-grid-combat/SKILL.md) | Design isometric tactics combat with grid movement, height, facing, and turn order that rewards planning. |
+| [metroidvania-ability-gating-map](skills/metroidvania-ability-gating-map/SKILL.md) | Design metroidvania maps where new abilities reopen old areas with shortcuts and secrets. |
+| [minecraft-command-block-adventure-maps](skills/minecraft-command-block-adventure-maps/SKILL.md) | Build Minecraft adventure maps with command blocks, scoreboards, and tellraw for guided experiences. |
+| [minecraft-redstone-circuit-design](skills/minecraft-redstone-circuit-design/SKILL.md) | Design Minecraft redstone circuits with clocks, logic gates, and piston mechanisms that stay reliable. |
+| [minecraft-resource-pack-texturing](skills/minecraft-resource-pack-texturing/SKILL.md) | Create Minecraft resource packs with consistent textures, models, and sounds that load without errors. |
+| [minecraft-structure-template-builds](skills/minecraft-structure-template-builds/SKILL.md) | Save and reuse Minecraft builds with structure blocks, templates, and data pack placement. |
+| [new-game-plus-design](skills/new-game-plus-design/SKILL.md) | Design new game plus modes that remix encounters and carry progress without trivializing the replay. |
+| [parry-dodge-timing-windows](skills/parry-dodge-timing-windows/SKILL.md) | Tune parry and dodge timing windows, i-frames, and input buffering for responsive defensive combat. |
+| [roguelite-meta-progression-design](skills/roguelite-meta-progression-design/SKILL.md) | Design roguelite meta-progression that rewards runs without making early attempts feel hopeless. |
+| [rts-unit-counter-design](skills/rts-unit-counter-design/SKILL.md) | Design RTS unit counters and economy so armies diversify instead of massing one unit. |
+| [seasonal-pass-reward-track-design](skills/seasonal-pass-reward-track-design/SKILL.md) | Design seasonal pass reward tracks with pacing, free tiers, and catch-up that respect player time. |
+| [shopkeeping-game-pricing-customers](skills/shopkeeping-game-pricing-customers/SKILL.md) | Design shopkeeping games around pricing, stock, and customer personalities that create daily decisions. |
+| [soulslike-stamina-combat-tuning](skills/soulslike-stamina-combat-tuning/SKILL.md) | Tune soulslike stamina, poise, and recovery frames so combat feels deliberate and fair. |
+| [speedrunning-route-skip-design](skills/speedrunning-route-skip-design/SKILL.md) | Design levels and movement with speedrunning routes, skips, and time trials in mind. |
+| [stealth-light-shadow-visibility](skills/stealth-light-shadow-visibility/SKILL.md) | Design stealth visibility from light, posture, and movement so players can read how hidden they are. |
+| [twin-stick-shooter-arena-design](skills/twin-stick-shooter-arena-design/SKILL.md) | Design twin-stick shooter arenas and enemy mixes that keep movement and aiming constantly interesting. |
+| [unity-audio-mixer-snapshots](skills/unity-audio-mixer-snapshots/SKILL.md) | Use Unity Audio Mixer groups and snapshots for ducking, menus, and underwater or pause states. |
+| [unity-navmesh-agent-tuning](skills/unity-navmesh-agent-tuning/SKILL.md) | Tune Unity NavMeshAgents so NPCs navigate crowds and doorways without jitter or stacking. |
+| [unity-object-pooling-patterns](skills/unity-object-pooling-patterns/SKILL.md) | Reuse Unity GameObjects from pools to eliminate Instantiate and Destroy spikes in gameplay. |
+| [unity-particle-system-vfx](skills/unity-particle-system-vfx/SKILL.md) | Build readable, performant Unity Particle System effects for hits, spells, and environment ambience. |
+| [unity-terrain-sculpting-texturing](skills/unity-terrain-sculpting-texturing/SKILL.md) | Sculpt and texture Unity Terrain with heightmaps, splat layers, and detail scatter that performs well. |
+| [unreal-control-rig-animation](skills/unreal-control-rig-animation/SKILL.md) | Animate procedural motion in Unreal with Control Rig for IK, aiming, and secondary motion. |
+| [unreal-gameplay-tags-queries](skills/unreal-gameplay-tags-queries/SKILL.md) | Organize Unreal state and abilities with Gameplay Tags and tag queries instead of booleans and enums. |
+| [unreal-landscape-foliage-workflow](skills/unreal-landscape-foliage-workflow/SKILL.md) | Sculpt Unreal landscapes and paint foliage with layers, grass types, and performance budgets. |
+| [unreal-lumen-nanite-performance](skills/unreal-lumen-nanite-performance/SKILL.md) | Use Unreal Lumen global illumination and Nanite geometry within a realistic performance budget. |
+| [unreal-save-game-slot-system](skills/unreal-save-game-slot-system/SKILL.md) | Implement Unreal SaveGame slots with versioning, settings separation, and corruption recovery. |
+| [visual-novel-choice-flag-tracking](skills/visual-novel-choice-flag-tracking/SKILL.md) | Track visual novel choices with flags and variables so branches remember what the player did. |
+| [wave-function-collapse-tiles](skills/wave-function-collapse-tiles/SKILL.md) | Generate tile maps with wave function collapse using adjacency rules and constraint propagation. |
+
+### Roblox advanced systems & performance specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [roblox-ability-cooldown-server-clock](skills/roblox-ability-cooldown-server-clock/SKILL.md) | Implement ability cooldowns measured on the server clock so clients cannot reset or shorten them. |
+| [roblox-animation-event-marker-sync](skills/roblox-animation-event-marker-sync/SKILL.md) | Sync gameplay events to animation markers so hits, sounds, and effects land on the right frame. |
+| [roblox-anti-duplication-transaction-audit](skills/roblox-anti-duplication-transaction-audit/SKILL.md) | Audit item and currency transactions to detect and reverse duplication exploits. |
+| [roblox-astar-grid-pathfinding-custom](skills/roblox-astar-grid-pathfinding-custom/SKILL.md) | Implement custom A* grid pathfinding in Luau for cases PathfindingService cannot handle. |
+| [roblox-behavior-tree-npc-design](skills/roblox-behavior-tree-npc-design/SKILL.md) | Design NPC behavior trees in Luau with selector, sequence, and decorator nodes. |
+| [roblox-boat-buoyancy-water-physics](skills/roblox-boat-buoyancy-water-physics/SKILL.md) | Implement boat buoyancy with sample points, drag, and wave response. |
+| [roblox-boss-encounter-phase-scripting](skills/roblox-boss-encounter-phase-scripting/SKILL.md) | Script multi-phase boss encounters with health thresholds, adds, and arena mechanics. |
+| [roblox-buff-debuff-dispel-rules](skills/roblox-buff-debuff-dispel-rules/SKILL.md) | Design buff and debuff stacking, refresh, and dispel rules that stay predictable. |
+| [roblox-camera-lockon-target-switching](skills/roblox-camera-lockon-target-switching/SKILL.md) | Implement lock-on targeting with target switching, range checks, and camera smoothing. |
+| [roblox-client-prediction-reconciliation](skills/roblox-client-prediction-reconciliation/SKILL.md) | Predict movement and actions on the client, then reconcile with server authority. |
+| [roblox-crafting-recipe-dependency-graph](skills/roblox-crafting-recipe-dependency-graph/SKILL.md) | Model crafting recipes as a dependency graph to compute costs, unlocks, and cycles. |
+| [roblox-cross-server-party-matchmaking](skills/roblox-cross-server-party-matchmaking/SKILL.md) | Matchmake parties across servers using MessagingService and reserved servers. |
+| [roblox-cutscene-timeline-skipping](skills/roblox-cutscene-timeline-skipping/SKILL.md) | Build cutscenes on a timeline that supports skipping, multiplayer sync, and clean cleanup. |
+| [roblox-datastore-backup-version-recovery](skills/roblox-datastore-backup-version-recovery/SKILL.md) | Keep rolling DataStore backups per player so corruption or bad updates can be rolled back. |
+| [roblox-dialogue-tree-conditional-nodes](skills/roblox-dialogue-tree-conditional-nodes/SKILL.md) | Build dialogue trees with conditional nodes, variables, and server-validated choices. |
+| [roblox-economy-sink-source-balancing](skills/roblox-economy-sink-source-balancing/SKILL.md) | Balance a Roblox game economy by measuring currency sources and sinks per player hour. |
+| [roblox-ecs-entity-component-architecture](skills/roblox-ecs-entity-component-architecture/SKILL.md) | Structure large Luau simulations with entities, components, and systems instead of per-object scripts. |
+| [roblox-error-telemetry-crash-reporting](skills/roblox-error-telemetry-crash-reporting/SKILL.md) | Collect Luau errors and telemetry to find live bugs players never report. |
+| [roblox-grapple-swing-rope-mechanics](skills/roblox-grapple-swing-rope-mechanics/SKILL.md) | Build grapple and swing mechanics with rope constraints and momentum preservation. |
+| [roblox-hitstun-knockback-physics](skills/roblox-hitstun-knockback-physics/SKILL.md) | Tune hitstun, knockback, and launch physics so combat feels weighty and stays server-consistent. |
+| [roblox-input-buffer-combo-queue](skills/roblox-input-buffer-combo-queue/SKILL.md) | Buffer player inputs so combos and actions feel responsive without executing early. |
+| [roblox-inventory-stack-transaction-logic](skills/roblox-inventory-stack-transaction-logic/SKILL.md) | Implement stackable inventory add, remove, split, and merge operations as atomic server transactions. |
+| [roblox-lag-compensation-hit-registration](skills/roblox-lag-compensation-hit-registration/SKILL.md) | Compensate for latency in hit registration while keeping victims' cover meaningful. |
+| [roblox-lighting-performance-shadow-budget](skills/roblox-lighting-performance-shadow-budget/SKILL.md) | Balance lighting quality and shadow cost across desktop and mobile devices. |
+| [roblox-loot-table-weighted-rolls](skills/roblox-loot-table-weighted-rolls/SKILL.md) | Build weighted loot tables with pity timers and server-side rolls players can trust. |
+| [roblox-luau-coroutine-task-library-patterns](skills/roblox-luau-coroutine-task-library-patterns/SKILL.md) | Use Luau task library and coroutines correctly for delays, cancellation, and cleanup. |
+| [roblox-luau-table-serialization-safety](skills/roblox-luau-table-serialization-safety/SKILL.md) | Design safe, versioned serialization for nested Luau tables sent to DataStores and remotes. |
+| [roblox-luau-unit-testing-mocks](skills/roblox-luau-unit-testing-mocks/SKILL.md) | Unit test Luau game logic with mocks for DataStores, players, and time. |
+| [roblox-melee-swing-timing-windows](skills/roblox-melee-swing-timing-windows/SKILL.md) | Design melee swing timing with startup, active, and recovery frames validated on the server. |
+| [roblox-memory-store-sorted-map-leaderboard](skills/roblox-memory-store-sorted-map-leaderboard/SKILL.md) | Build live cross-server leaderboards with MemoryStore sorted maps and expiry. |
+| [roblox-module-dependency-circular-breaks](skills/roblox-module-dependency-circular-breaks/SKILL.md) | Break circular ModuleScript dependencies with interfaces, events, and lazy loading. |
+| [roblox-object-pooling-instance-reuse](skills/roblox-object-pooling-instance-reuse/SKILL.md) | Pool frequently spawned Instances like projectiles and effects to avoid allocation hitches. |
+| [roblox-particle-emitter-budgeting-mobile](skills/roblox-particle-emitter-budgeting-mobile/SKILL.md) | Budget particle emitters so effects look rich on desktop and survive on low-end mobile. |
+| [roblox-perception-sight-hearing-ai](skills/roblox-perception-sight-hearing-ai/SKILL.md) | Build NPC perception with view cones, line-of-sight checks, and noise events. |
+| [roblox-player-data-merge-conflict-resolution](skills/roblox-player-data-merge-conflict-resolution/SKILL.md) | Resolve player data conflicts when sessions overlap across servers or devices. |
+| [roblox-procedural-animation-foot-ik](skills/roblox-procedural-animation-foot-ik/SKILL.md) | Add procedural foot IK and body leaning so characters ground naturally on uneven terrain. |
+| [roblox-procedural-dungeon-room-graph](skills/roblox-procedural-dungeon-room-graph/SKILL.md) | Generate dungeons from a room graph so layouts are varied but always completable. |
+| [roblox-projectile-server-rewind-validation](skills/roblox-projectile-server-rewind-validation/SKILL.md) | Validate projectile hits on the server with position history rewind for fair hit registration. |
+| [roblox-quest-state-branching-logic](skills/roblox-quest-state-branching-logic/SKILL.md) | Implement branching quest state with objectives, choices, and server-tracked completion. |
+| [roblox-ragdoll-death-physics-tuning](skills/roblox-ragdoll-death-physics-tuning/SKILL.md) | Tune ragdoll death physics with joint limits, collision groups, and respawn cleanup. |
+| [roblox-remote-function-timeout-handling](skills/roblox-remote-function-timeout-handling/SKILL.md) | Handle RemoteFunction timeouts and errors so clients never hang waiting on the server. |
+| [roblox-reserved-server-instance-lifecycle](skills/roblox-reserved-server-instance-lifecycle/SKILL.md) | Manage reserved server lifecycles: creation, population, shutdown, and cleanup. |
+| [roblox-sound-spatialization-mixing-groups](skills/roblox-sound-spatialization-mixing-groups/SKILL.md) | Organize game audio with SoundGroups, 3D falloff, and priority-based voice limits. |
+| [roblox-spatial-hash-neighbor-queries](skills/roblox-spatial-hash-neighbor-queries/SKILL.md) | Use spatial hashing for fast neighbor queries among many moving entities. |
+| [roblox-state-machine-character-controller](skills/roblox-state-machine-character-controller/SKILL.md) | Build a finite state machine for character movement states with clean transitions and server checks. |
+| [roblox-streaming-target-radius-tuning](skills/roblox-streaming-target-radius-tuning/SKILL.md) | Tune StreamingEnabled radius and target positions for large maps without pop-in or hitches. |
+| [roblox-task-scheduler-frame-budgeting](skills/roblox-task-scheduler-frame-budgeting/SKILL.md) | Budget per-frame work in Luau so heavy systems spread across frames instead of spiking. |
+| [roblox-teleport-data-handoff-validation](skills/roblox-teleport-data-handoff-validation/SKILL.md) | Validate teleport data on arrival so players cannot forge mode, rewards, or party state. |
+| [roblox-vehicle-chassis-suspension-tuning](skills/roblox-vehicle-chassis-suspension-tuning/SKILL.md) | Tune vehicle chassis, suspension, and steering for stable driving in Roblox physics. |
+| [roblox-wallrun-climb-movement-states](skills/roblox-wallrun-climb-movement-states/SKILL.md) | Implement wall-running and climbing as movement states with stamina and surface rules. |
+
+### Marketplace, SEO, ads & marketing growth specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [ad-fatigue-detection-refresh](skills/ad-fatigue-detection-refresh/SKILL.md) | Detect creative fatigue in paid social before costs spike, using frequency, CTR decay, and comment sentiment as early signals. |
+| [cart-abandonment-reason-research](skills/cart-abandonment-reason-research/SKILL.md) | Research why shoppers abandon carts using exit surveys, session patterns, and checkout data before assuming discounts are the fix. |
+| [creator-whitelisting-ads-setup](skills/creator-whitelisting-ads-setup/SKILL.md) | Set up creator whitelisting so ads run from the creator's handle with proper permissions, disclosure, and performance access. |
+| [ecommerce-cohort-ltv-analysis](skills/ecommerce-cohort-ltv-analysis/SKILL.md) | Analyse ecommerce customer cohorts by acquisition month and channel to see which buyers return and what lifetime value really is. |
+| [email-deliverability-reputation-repair](skills/email-deliverability-reputation-repair/SKILL.md) | Repair email sender reputation after spam complaints or bounces by cleaning lists, fixing authentication, and ramping volume gradually. |
+| [email-post-purchase-cross-sell](skills/email-post-purchase-cross-sell/SKILL.md) | Build post-purchase emails that help buyers succeed with what they bought and suggest genuinely compatible next items. |
+| [email-winback-sequence-design](skills/email-winback-sequence-design/SKILL.md) | Design an email winback sequence for lapsed customers that earns a second chance with relevance before resorting to discounts. |
+| [google-ads-negative-keyword-mining](skills/google-ads-negative-keyword-mining/SKILL.md) | Mine Google Ads search terms systematically to add negative keywords that stop irrelevant spend without blocking buyers. |
+| [google-ads-performance-max-asset-groups](skills/google-ads-performance-max-asset-groups/SKILL.md) | Build Google Performance Max asset groups around product themes with audience signals and assets that match each landing page. |
+| [influencer-seeding-no-strings](skills/influencer-seeding-no-strings/SKILL.md) | Seed products to creators with no posting obligation, tracking genuine interest and converting warm creators into disclosed partnerships. |
+| [lead-gen-form-friction-tuning](skills/lead-gen-form-friction-tuning/SKILL.md) | Tune lead-generation forms so qualification improves without killing completion, using field order and intent-matched questions. |
+| [lead-magnet-to-tripwire-funnel](skills/lead-magnet-to-tripwire-funnel/SKILL.md) | Connect a free lead magnet to a low-priced tripwire offer so new subscribers become buyers through genuine value, not pressure. |
+| [loyalty-points-liability-modeling](skills/loyalty-points-liability-modeling/SKILL.md) | Model loyalty points as a financial liability so earn rates, expiry, and redemption rewards stay generous but sustainable. |
+| [marketing-mix-budget-allocation-small](skills/marketing-mix-budget-allocation-small/SKILL.md) | Allocate a small marketing budget across channels using marginal returns and test budgets instead of copying big-brand media mixes. |
+| [marketplace-affiliate-commission-design](skills/marketplace-affiliate-commission-design/SKILL.md) | Design marketplace affiliate commissions that attract genuine promoters while protecting margin and disclosure standards. |
+| [marketplace-bundle-pricing-architecture](skills/marketplace-bundle-pricing-architecture/SKILL.md) | Design marketplace bundles that raise basket size with clear per-item value instead of confusing variant tricks. |
+| [marketplace-chat-response-sla-system](skills/marketplace-chat-response-sla-system/SKILL.md) | Build a marketplace chat response system with templates and escalation rules that lifts response rate without robotic, misleading replies. |
+| [marketplace-dead-stock-clearance-honest](skills/marketplace-dead-stock-clearance-honest/SKILL.md) | Clear dead marketplace stock with honest clearance positioning, staged markdowns, and bundle routes that recover cash. |
+| [marketplace-live-flash-deal-runbook](skills/marketplace-live-flash-deal-runbook/SKILL.md) | Run a timed marketplace live-selling flash deal with stock, pricing, and host cues prepared so the drop sells without overselling. |
+| [marketplace-new-seller-30day-ramp](skills/marketplace-new-seller-30day-ramp/SKILL.md) | Plan a new marketplace seller's first 30 days around listing quality, first reviews earned honestly, and fulfilment reliability. |
+| [marketplace-penalty-points-recovery-plan](skills/marketplace-penalty-points-recovery-plan/SKILL.md) | Recover from marketplace penalty points by fixing root causes in fulfilment, listings, and chat before the next review cycle. |
+| [marketplace-preorder-promise-management](skills/marketplace-preorder-promise-management/SKILL.md) | Manage marketplace preorders with honest ship dates, capacity caps, and buyer updates that prevent cancellations and penalties. |
+| [marketplace-search-ads-budget-pacing](skills/marketplace-search-ads-budget-pacing/SKILL.md) | Pace marketplace keyword ads through the day and month so budget lasts for peak buying hours instead of burning out early. |
+| [marketplace-voucher-margin-guardrails](skills/marketplace-voucher-margin-guardrails/SKILL.md) | Set voucher and discount caps on marketplaces so promotions grow orders without quietly erasing product margin. |
+| [meta-ads-advantage-plus-structure](skills/meta-ads-advantage-plus-structure/SKILL.md) | Structure Meta Advantage+ sales campaigns with clean product sets, creative variety, and budget rules that keep learning stable. |
+| [offline-conversion-import-hygiene](skills/offline-conversion-import-hygiene/SKILL.md) | Import offline conversions from CRM or point-of-sale into ad platforms cleanly so bidding optimises toward real revenue. |
+| [paid-search-landing-page-message-match](skills/paid-search-landing-page-message-match/SKILL.md) | Align paid-search ads and landing pages so the headline, offer, and proof a click promised are the first things a visitor sees. |
+| [pricing-page-anchoring-experiments](skills/pricing-page-anchoring-experiments/SKILL.md) | Test pricing-page plan presentation and anchoring so visitors understand tiers and choose fitting plans without deceptive decoys. |
+| [product-feed-title-optimization](skills/product-feed-title-optimization/SKILL.md) | Optimise product feed titles for shopping ads and marketplaces with structured attributes buyers actually search for. |
+| [push-notification-frequency-capping](skills/push-notification-frequency-capping/SKILL.md) | Cap and schedule web or app push notifications by user value so alerts stay welcome instead of triggering opt-outs. |
+| [referral-program-fraud-controls](skills/referral-program-fraud-controls/SKILL.md) | Run a customer referral programme with fraud controls that reward genuine recommendations without paying for self-referrals and fake accounts. |
+| [retargeting-audience-window-design](skills/retargeting-audience-window-design/SKILL.md) | Design retargeting audience windows by intent depth so visitors see relevant reminders without being stalked for months. |
+| [review-solicitation-compliant-system](skills/review-solicitation-compliant-system/SKILL.md) | Ask for customer reviews compliantly with neutral timing and wording that earns honest ratings without gating or incentives for positivity. |
+| [seo-cannibalization-diagnosis](skills/seo-cannibalization-diagnosis/SKILL.md) | Diagnose keyword cannibalization where multiple pages compete for one query and consolidate signals without losing traffic. |
+| [seo-content-pruning-decision](skills/seo-content-pruning-decision/SKILL.md) | Decide which underperforming content to improve, merge, or remove using traffic, revenue, and topical value instead of gut feeling. |
+| [seo-ecommerce-faceted-navigation](skills/seo-ecommerce-faceted-navigation/SKILL.md) | Decide which ecommerce filter combinations deserve indexable landing pages and which should stay crawl-controlled parameters. |
+| [seo-image-search-optimization](skills/seo-image-search-optimization/SKILL.md) | Optimise product and editorial images for image search with descriptive filenames, alt text, and surrounding context that matches the picture. |
+| [seo-log-file-crawl-waste-audit](skills/seo-log-file-crawl-waste-audit/SKILL.md) | Audit server logs to find crawl waste on parameter, faceted, and dead URLs so search engines spend budget on pages that matter. |
+| [seo-multilingual-hreflang-audit](skills/seo-multilingual-hreflang-audit/SKILL.md) | Audit hreflang tags across language and region versions so search engines serve the right locale without duplicate-content confusion. |
+| [seo-programmatic-page-quality-gate](skills/seo-programmatic-page-quality-gate/SKILL.md) | Set quality gates for programmatic SEO pages so location or comparison pages launch only where they offer unique, accurate value. |
+| [seo-redirect-chain-cleanup](skills/seo-redirect-chain-cleanup/SKILL.md) | Clean up redirect chains and loops from site migrations so link equity and users reach final URLs in one hop. |
+| [seo-schema-markup-validation](skills/seo-schema-markup-validation/SKILL.md) | Add and validate structured data for products, FAQs, and local business pages so rich results reflect what is visibly on the page. |
+| [seo-search-console-query-mining](skills/seo-search-console-query-mining/SKILL.md) | Mine Search Console queries for content and product opportunities hidden in impressions you already earn but do not yet win. |
+| [sms-whatsapp-marketing-consent-flow](skills/sms-whatsapp-marketing-consent-flow/SKILL.md) | Set up SMS and WhatsApp marketing with explicit opt-in, clear frequency promises, and easy opt-out that keeps numbers unblocked. |
+| [subscription-churn-save-offers](skills/subscription-churn-save-offers/SKILL.md) | Design subscription cancellation save flows that offer genuine alternatives like pause or plan change without dark patterns. |
+| [tiktok-ads-creative-hook-testing](skills/tiktok-ads-creative-hook-testing/SKILL.md) | Test TikTok ad hooks systematically with native short videos so winning openings are found from data, not opinions. |
+| [ugc-licensing-for-ads-workflow](skills/ugc-licensing-for-ads-workflow/SKILL.md) | License customer and creator content for ad use with written permission, usage scope, and expiry tracked before campaigns launch. |
+| [utm-taxonomy-governance](skills/utm-taxonomy-governance/SKILL.md) | Govern UTM parameters with a naming taxonomy and builder template so campaign reporting stays comparable across channels and teams. |
+| [webinar-funnel-show-up-rate](skills/webinar-funnel-show-up-rate/SKILL.md) | Raise webinar registration-to-attendance rates with reminders, calendar holds, and a session structure that rewards showing up live. |
+| [youtube-title-curiosity-gap-audit](skills/youtube-title-curiosity-gap-audit/SKILL.md) | Audit YouTube titles for an honest curiosity gap that matches the video payoff without clickbait mismatch. |
+
+### YouTube, livestream, art & craft specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [acrylic-pour-cell-control](skills/acrylic-pour-cell-control/SKILL.md) | Control cells, lacing, and muddiness in acrylic pour painting through paint density, silicone, and tilt technique. |
+| [alcohol-marker-blending-technique](skills/alcohol-marker-blending-technique/SKILL.md) | Blend alcohol markers smoothly with layering order, paper choice, and controlled bleed. |
+| [bead-weaving-loom-bracelets](skills/bead-weaving-loom-bracelets/SKILL.md) | Plan and weave loom bead bracelets with graphed patterns, even tension, and secure warp finishing. |
+| [botanical-illustration-observation](skills/botanical-illustration-observation/SKILL.md) | Illustrate plants accurately from life with measured proportions, vein structure, and colour notes. |
+| [ceramic-glaze-test-tiles](skills/ceramic-glaze-test-tiles/SKILL.md) | Run systematic glaze test tiles so colour, melt, and fit are known before glazing finished pottery. |
+| [charcoal-portrait-value-study](skills/charcoal-portrait-value-study/SKILL.md) | Build a charcoal portrait from a five-value scale before chasing likeness or detail. |
+| [checkout-one-click-wallet-adoption](skills/checkout-one-click-wallet-adoption/SKILL.md) | Increase checkout completion by offering trusted one-click wallets and measuring adoption without forcing account creation. |
+| [colored-pencil-burnishing-portraits](skills/colored-pencil-burnishing-portraits/SKILL.md) | Layer and burnish coloured pencil portraits for smooth skin tones without waxy bloom or muddy shadows. |
+| [cyanotype-sun-printing](skills/cyanotype-sun-printing/SKILL.md) | Make cyanotype blueprints with iron-salt chemistry, UV exposure tests, and thorough washing. |
+| [fused-glass-kiln-schedules](skills/fused-glass-kiln-schedules/SKILL.md) | Plan fused glass kiln schedules with controlled ramp, soak, and annealing for crack-free pieces. |
+| [gesture-drawing-timed-poses](skills/gesture-drawing-timed-poses/SKILL.md) | Use timed gesture drawing to capture pose energy, weight, and rhythm before anatomy detail. |
+| [gouache-flat-color-illustration](skills/gouache-flat-color-illustration/SKILL.md) | Paint opaque, matte gouache illustrations with flat shapes, controlled rewetting, and clean edges. |
+| [hand-built-pottery-coil-pinch](skills/hand-built-pottery-coil-pinch/SKILL.md) | Hand-build sturdy pottery with pinch and coil methods, even walls, and safe drying before firing. |
+| [ink-wash-landscape-layering](skills/ink-wash-landscape-layering/SKILL.md) | Create layered ink-wash landscapes using graded dilutions, reserved whites, and timed wet-into-wet edges. |
+| [leather-saddle-stitching-seam](skills/leather-saddle-stitching-seam/SKILL.md) | Sew strong leather seams by hand with saddle stitch, pricking irons, and waxed thread. |
+| [leather-tooling-carving-basics](skills/leather-tooling-carving-basics/SKILL.md) | Carve and tool vegetable-tanned leather with cased moisture, swivel knife control, and bevelled depth. |
+| [livestream-backup-encoder-failover](skills/livestream-backup-encoder-failover/SKILL.md) | Set up a backup encoder path so a hardware or software failure does not end the stream. |
+| [livestream-bonded-cellular-uplink-testing](skills/livestream-bonded-cellular-uplink-testing/SKILL.md) | Test bonded cellular uplinks before a mobile livestream so bitrate choices match real coverage. |
+| [livestream-call-in-screening-workflow](skills/livestream-call-in-screening-workflow/SKILL.md) | Screen live call-ins so viewer voices add energy without derailing or endangering the show. |
+| [livestream-multistream-chat-unification](skills/livestream-multistream-chat-unification/SKILL.md) | Unify chat from multiple platforms so the host can follow one conversation while streaming everywhere. |
+| [livestream-remote-guest-return-feed](skills/livestream-remote-guest-return-feed/SKILL.md) | Give remote livestream guests a clean return feed and talkback so they can perform naturally. |
+| [mosaic-tile-grouting-design](skills/mosaic-tile-grouting-design/SKILL.md) | Design and grout mosaic panels with planned andamento, consistent gaps, and colour-fast materials. |
+| [oil-painting-fat-over-lean](skills/oil-painting-fat-over-lean/SKILL.md) | Layer oil paintings fat over lean so each layer dries soundly without cracking, sinking, or wrinkling. |
+| [paper-marbling-ebru-technique](skills/paper-marbling-ebru-technique/SKILL.md) | Float pigments on a marbling bath to create ebru-style patterned papers for covers and cards. |
+| [perspective-drawing-vanishing-points](skills/perspective-drawing-vanishing-points/SKILL.md) | Construct believable rooms, streets, and objects with one- and two-point perspective and consistent eye level. |
+| [plein-air-sketching-kit](skills/plein-air-sketching-kit/SKILL.md) | Assemble a light plein air kit and run a 60-minute outdoor painting session that finishes before the light changes. |
+| [pyrography-wood-burning-shading](skills/pyrography-wood-burning-shading/SKILL.md) | Shade pyrography designs with temperature control, tip choice, and grain-aware strokes on prepared wood. |
+| [resin-jewelry-bubble-removal](skills/resin-jewelry-bubble-removal/SKILL.md) | Cast clear resin jewellery with minimal bubbles, correct ratios, and skin-safe curing. |
+| [scratchboard-art-technique](skills/scratchboard-art-technique/SKILL.md) | Create high-contrast scratchboard art by incising white lines into a black inked surface with controlled tools. |
+| [screen-printing-home-setup](skills/screen-printing-home-setup/SKILL.md) | Set up home screen printing with photo emulsion, registration, and water-based inks for fabric or paper. |
+| [silversmithing-soldering-basics](skills/silversmithing-soldering-basics/SKILL.md) | Solder sterling silver jewellery with correct flux, solder grades, and pickle safety for clean joins. |
+| [soft-pastel-portrait-blending](skills/soft-pastel-portrait-blending/SKILL.md) | Blend soft pastel portraits with layered strokes, limited finger blending, and dust-safe studio habits. |
+| [stained-glass-copper-foil](skills/stained-glass-copper-foil/SKILL.md) | Build copper-foil stained glass panels with accurate cutting, even foil, and clean solder lines. |
+| [urban-sketching-street-scenes](skills/urban-sketching-street-scenes/SKILL.md) | Sketch busy street scenes on location with fast framing, moving people, and limited palettes. |
+| [wire-wrapped-pendant-making](skills/wire-wrapped-pendant-making/SKILL.md) | Wrap stones into secure pendants with measured wire gauges, tidy bails, and no sharp ends. |
+| [youtube-cards-click-timing-strategy](skills/youtube-cards-click-timing-strategy/SKILL.md) | Time YouTube info cards to moments of peak curiosity so they help viewers instead of interrupting them. |
+| [youtube-description-first-200-characters](skills/youtube-description-first-200-characters/SKILL.md) | Write the opening of a YouTube description so search snippets and the collapsed view sell the video accurately. |
+| [youtube-dubbing-voice-casting-brief](skills/youtube-dubbing-voice-casting-brief/SKILL.md) | Write a casting and direction brief for dubbing voices that match the original performance energy. |
+| [youtube-end-screen-element-timing](skills/youtube-end-screen-element-timing/SKILL.md) | Place end screen elements so they appear when the viewer is satisfied, not while the payoff is still landing. |
+| [youtube-homepage-browse-packaging](skills/youtube-homepage-browse-packaging/SKILL.md) | Package videos for the home feed, where viewers choose on curiosity rather than a typed query. |
+| [youtube-intro-30-second-promise-delivery](skills/youtube-intro-30-second-promise-delivery/SKILL.md) | Structure the first 30 seconds to confirm the click, preview the payoff, and start delivering immediately. |
+| [youtube-live-poll-question-design](skills/youtube-live-poll-question-design/SKILL.md) | Design live poll questions that produce useful audience insight and on-air discussion. |
+| [youtube-live-vertical-format-planning](skills/youtube-live-vertical-format-planning/SKILL.md) | Plan a vertical livestream that reads well on phones without alienating desktop viewers. |
+| [youtube-localized-thumbnail-text](skills/youtube-localized-thumbnail-text/SKILL.md) | Adapt thumbnail text for other languages without losing punch or readability. |
+| [youtube-midroll-ad-break-placement](skills/youtube-midroll-ad-break-placement/SKILL.md) | Place mid-roll ad breaks at natural act breaks so monetization does not cost retention. |
+| [youtube-multilingual-audio-track-planning](skills/youtube-multilingual-audio-track-planning/SKILL.md) | Plan multi-language audio tracks so a proven video can reach new language audiences without a reshoot. |
+| [youtube-pinned-comment-discussion-design](skills/youtube-pinned-comment-discussion-design/SKILL.md) | Design a pinned comment that starts a genuine, on-topic discussion viewers want to join. |
+| [youtube-search-intent-keyword-mapping](skills/youtube-search-intent-keyword-mapping/SKILL.md) | Map viewer search intent to video topics so each upload targets one clear query type. |
+| [youtube-sponsor-read-retention-bridge](skills/youtube-sponsor-read-retention-bridge/SKILL.md) | Write sponsor segments that viewers watch through instead of skipping, without misleading them. |
+| [youtube-suggested-video-cluster-planning](skills/youtube-suggested-video-cluster-planning/SKILL.md) | Plan a cluster of related videos that recommend each other through suggested traffic. |
+
+### Crafts, livestream & long-form video specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [applique-fabric-layering](skills/applique-fabric-layering/SKILL.md) | Layer applique shapes onto fabric with turned edges, fusible web, or raw-edge stitching that survives washing. |
+| [basket-weaving-rattan-reed](skills/basket-weaving-rattan-reed/SKILL.md) | Weave baskets from rattan reed with soaked stakes, even tension, and a secure rim. |
+| [beeswax-food-wrap-making](skills/beeswax-food-wrap-making/SKILL.md) | Make reusable beeswax food wraps with even wax coating, resin tack, and honest care limits. |
+| [block-printing-fabric-repeat](skills/block-printing-fabric-repeat/SKILL.md) | Carve linoleum blocks and print repeating fabric patterns with registration guides and fabric ink. |
+| [cold-process-soap-safety](skills/cold-process-soap-safety/SKILL.md) | Make cold-process soap with lye safety, accurate formulation, and full cure before use or sale. |
+| [craft-fair-booth-display](skills/craft-fair-booth-display/SKILL.md) | Design a craft fair booth that shows prices clearly, survives weather, and lets shoppers browse without pressure. |
+| [drop-spindle-yarn-spinning](skills/drop-spindle-yarn-spinning/SKILL.md) | Spin consistent yarn on a drop spindle with drafted fibre, controlled twist, and balanced plying. |
+| [eco-printing-leaf-contact](skills/eco-printing-leaf-contact/SKILL.md) | Eco-print leaves onto fabric or paper with mordants, tight bundling, and steam for contact prints. |
+| [frame-loom-tapestry-weaving](skills/frame-loom-tapestry-weaving/SKILL.md) | Weave tapestry wall hangings on a frame loom with even warp tension and clean colour joins. |
+| [friendship-bracelet-knot-patterns](skills/friendship-bracelet-knot-patterns/SKILL.md) | Design knotted friendship bracelets with forward and backward knots, graphed patterns, and tidy closures. |
+| [handmade-listing-photography-honest](skills/handmade-listing-photography-honest/SKILL.md) | Photograph handmade listings accurately with true colour, scale references, and flaw disclosure. |
+| [handmade-pricing-honest-costing](skills/handmade-pricing-honest-costing/SKILL.md) | Price handmade goods from materials, time, fees, and overhead without underpaying yourself or misleading buyers. |
+| [knitting-fair-isle-colorwork](skills/knitting-fair-isle-colorwork/SKILL.md) | Knit Fair Isle stranded colourwork with managed floats, consistent tension, and steek-free planning. |
+| [livestream-brb-screen-information-design](skills/livestream-brb-screen-information-design/SKILL.md) | Design a be-right-back screen that holds viewers during breaks instead of losing them. |
+| [livestream-charity-fundraiser-compliance-checklist](skills/livestream-charity-fundraiser-compliance-checklist/SKILL.md) | Run a charity fundraiser livestream with donation handling that is transparent and rule-compliant. |
+| [livestream-countdown-scene-audio-bed](skills/livestream-countdown-scene-audio-bed/SKILL.md) | Build a countdown scene whose audio bed sets tone without triggering copyright claims. |
+| [livestream-product-launch-demo-runbook](skills/livestream-product-launch-demo-runbook/SKILL.md) | Run a product launch livestream demo from a rehearsed runbook with failure fallbacks. |
+| [livestream-q-and-a-queue-triage](skills/livestream-q-and-a-queue-triage/SKILL.md) | Triage live Q&A questions so the best ones get answered and repeat askers do not dominate. |
+| [livestream-replay-chapter-marking-live](skills/livestream-replay-chapter-marking-live/SKILL.md) | Mark chapters during a livestream so the replay is navigable the moment the show ends. |
+| [livestream-screen-share-privacy-sweep](skills/livestream-screen-share-privacy-sweep/SKILL.md) | Sweep your screen and notifications before sharing so private information never reaches the stream. |
+| [livestream-tech-check-run-of-show](skills/livestream-tech-check-run-of-show/SKILL.md) | Run a pre-stream tech check against a written run-of-show so problems surface before viewers arrive. |
+| [livestream-vod-trim-and-republish](skills/livestream-vod-trim-and-republish/SKILL.md) | Turn a raw livestream replay into a clean, discoverable VOD without reshooting anything. |
+| [longform-video-act-structure-pacing](skills/longform-video-act-structure-pacing/SKILL.md) | Pace a long-form video in acts so energy rises and falls deliberately instead of flattening. |
+| [longform-video-archival-footage-rights-log](skills/longform-video-archival-footage-rights-log/SKILL.md) | Log rights for archival and third-party footage so long-form videos stay monetizable and defensible. |
+| [longform-video-case-study-narrative-arc](skills/longform-video-case-study-narrative-arc/SKILL.md) | Structure a case-study video as a story with stakes, setbacks, and verifiable results. |
+| [longform-video-cold-open-scene](skills/longform-video-cold-open-scene/SKILL.md) | Open a long-form video with a cold scene that dramatizes the problem before any explanation. |
+| [longform-video-data-chart-reveal-sequence](skills/longform-video-data-chart-reveal-sequence/SKILL.md) | Reveal data charts step by step so viewers grasp the story before the full complexity lands. |
+| [longform-video-finale-callback-payoff](skills/longform-video-finale-callback-payoff/SKILL.md) | Design finale callbacks that reward long-time viewers by paying off early details. |
+| [longform-video-objection-segment-placement](skills/longform-video-objection-segment-placement/SKILL.md) | Place objection-handling segments where skeptical viewers actually raise them, not at the end. |
+| [longform-video-on-screen-source-citations](skills/longform-video-on-screen-source-citations/SKILL.md) | Cite sources on screen in long-form videos so claims are checkable without breaking flow. |
+| [longform-video-open-loop-tracking](skills/longform-video-open-loop-tracking/SKILL.md) | Track open loops in a script so every question raised is answered at the right time. |
+| [longform-video-pattern-interrupt-placement](skills/longform-video-pattern-interrupt-placement/SKILL.md) | Place pattern interrupts to reset attention before retention decays, without turning the video frantic. |
+| [longform-video-payoff-ladder-design](skills/longform-video-payoff-ladder-design/SKILL.md) | Design a ladder of escalating payoffs so a long video rewards viewers at every stage. |
+| [longform-video-screen-recording-zoom-pan](skills/longform-video-screen-recording-zoom-pan/SKILL.md) | Direct screen recordings with zooms and pans so viewers can follow software actions on any screen. |
+| [longform-video-series-recap-bridge](skills/longform-video-series-recap-bridge/SKILL.md) | Write recap bridges that onboard new viewers to a series without boring returning fans. |
+| [longform-video-teleprompter-eyeline](skills/longform-video-teleprompter-eyeline/SKILL.md) | Use a teleprompter without looking like you are reading, by managing eyeline, pace, and script style. |
+| [longform-video-tutorial-error-recovery-segment](skills/longform-video-tutorial-error-recovery-segment/SKILL.md) | Build error-recovery segments into tutorials so viewers who hit problems stay instead of quitting. |
+| [longform-video-two-camera-interview-cutting](skills/longform-video-two-camera-interview-cutting/SKILL.md) | Cut a two-camera interview so coverage hides edits and reactions carry the story. |
+| [longform-video-voiceover-punch-in-recording](skills/longform-video-voiceover-punch-in-recording/SKILL.md) | Record voiceover punch-ins that match the original take so fixes are invisible. |
+| [natural-dye-plant-fibers](skills/natural-dye-plant-fibers/SKILL.md) | Dye wool and cotton with plant materials using mordants, test skeins, and lightfastness checks. |
+| [needle-felting-sculpture](skills/needle-felting-sculpture/SKILL.md) | Sculpt wool figures by needle felting with barbed needles, core wool, and firm, even compaction. |
+| [quilting-patchwork-precision-seams](skills/quilting-patchwork-precision-seams/SKILL.md) | Sew patchwork quilts with accurate quarter-inch seams, pressed allowances, and squared blocks. |
+| [sashiko-visible-mending](skills/sashiko-visible-mending/SKILL.md) | Repair garments visibly with sashiko running stitch, reinforcing weak cloth while creating pattern. |
+| [tie-dye-color-fastness](skills/tie-dye-color-fastness/SKILL.md) | Tie-dye cotton garments with soda ash preparation and fibre-reactive dyes for wash-fast colour. |
+| [tunisian-crochet-texture](skills/tunisian-crochet-texture/SKILL.md) | Crochet Tunisian fabric with forward and return passes for woven-look texture without curling edges. |
+| [wet-felting-soap-water](skills/wet-felting-soap-water/SKILL.md) | Wet-felt wool into fabric, vessels, or scarves using soap, water, agitation, and controlled shrinkage. |
+| [woodcarving-whittling-grain](skills/woodcarving-whittling-grain/SKILL.md) | Whittle small wooden objects reading grain direction, with sharp knives and safe cutting grips. |
+| [youtube-analytics-impression-source-segmentation](skills/youtube-analytics-impression-source-segmentation/SKILL.md) | Segment YouTube analytics by impression source before deciding what to fix. |
+| [youtube-comment-topic-mining](skills/youtube-comment-topic-mining/SKILL.md) | Mine your own comments for video topics, objections, and language viewers actually use. |
+| [youtube-returning-vs-new-viewer-packaging](skills/youtube-returning-vs-new-viewer-packaging/SKILL.md) | Package and open videos differently for returning subscribers versus new viewers, without splitting the video. |
+
+### Android, Flutter, React Native & desktop app specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [android-accessibility-talkback-testing](skills/android-accessibility-talkback-testing/SKILL.md) | Test Android screens with TalkBack, switch access, and large fonts so every flow works without sight or precise touch. |
+| [android-app-links-deep-linking](skills/android-app-links-deep-linking/SKILL.md) | Verify Android App Links so HTTPS URLs open the right app screen, with a web fallback when the app is absent. |
+| [android-biometric-auth-prompt](skills/android-biometric-auth-prompt/SKILL.md) | Gate sensitive Android actions with BiometricPrompt, strong authenticators, and a safe PIN or password fallback. |
+| [android-bluetooth-le-scanning](skills/android-bluetooth-le-scanning/SKILL.md) | Scan, connect, and exchange data with Bluetooth Low Energy peripherals on Android with correct permissions per API level. |
+| [android-camera2-capture-pipeline](skills/android-camera2-capture-pipeline/SKILL.md) | Build an Android Camera2 capture flow with preview, still capture, orientation handling, and permission recovery. |
+| [android-foreground-service-media](skills/android-foreground-service-media/SKILL.md) | Run Android foreground services for media playback, recording, and transfers with correct types and user-visible notifications. |
+| [android-gradle-build-variants-flavors](skills/android-gradle-build-variants-flavors/SKILL.md) | Configure Android Gradle product flavors and build types for free/paid, staging/production, and white-label variants. |
+| [android-instrumented-ui-testing-espresso](skills/android-instrumented-ui-testing-espresso/SKILL.md) | Write Android instrumented UI tests with Espresso, idling resources, and hermetic test data. |
+| [android-navigation-component-graphs](skills/android-navigation-component-graphs/SKILL.md) | Structure Android screen flow with the Navigation Component, safe arguments, nested graphs, and deep links. |
+| [android-notification-channels-actions](skills/android-notification-channels-actions/SKILL.md) | Build Android notifications with channels, actions, reply input, and permission handling that respect user control. |
+| [android-play-store-release-track](skills/android-play-store-release-track/SKILL.md) | Ship Android releases through Play Console tracks with staged rollout, pre-launch reports, and halt criteria. |
+| [android-proguard-r8-shrink-rules](skills/android-proguard-r8-shrink-rules/SKILL.md) | Shrink and obfuscate Android release builds with R8 while keeping reflection, serialization, and JNI entry points intact. |
+| [android-room-database-migrations](skills/android-room-database-migrations/SKILL.md) | Evolve an Android Room database schema safely with explicit migrations, schema export, and migration tests. |
+| [android-widget-glance-home-screen](skills/android-widget-glance-home-screen/SKILL.md) | Build Android home-screen widgets with Jetpack Glance, responsive sizes, and efficient update strategies. |
+| [android-workmanager-background-sync](skills/android-workmanager-background-sync/SKILL.md) | Schedule reliable deferrable Android background work with WorkManager constraints, backoff, and unique work policies. |
+| [compose-lazy-list-state-restoration](skills/compose-lazy-list-state-restoration/SKILL.md) | Preserve Jetpack Compose lazy list scroll position and item state across navigation, rotation, and process death. |
+| [compose-material3-theming-dynamic-color](skills/compose-material3-theming-dynamic-color/SKILL.md) | Theme a Jetpack Compose app with Material 3 colour schemes, dynamic colour, typography, and dark-mode support. |
+| [compose-navigation-type-safe-routes](skills/compose-navigation-type-safe-routes/SKILL.md) | Define type-safe Jetpack Compose navigation routes with serializable destinations and validated arguments. |
+| [desktop-global-shortcuts-hotkeys](skills/desktop-global-shortcuts-hotkeys/SKILL.md) | Register desktop global shortcuts that work system-wide without stealing keys other apps and users depend on. |
+| [desktop-system-tray-menus](skills/desktop-system-tray-menus/SKILL.md) | Add system tray or menu-bar presence to desktop apps with status icons, context menus, and background behaviour users control. |
+| [discord-bot-slash-commands](skills/discord-bot-slash-commands/SKILL.md) | Build a Discord bot with slash commands, permissions checks, and interaction responses within Discord's developer terms. |
+| [electron-auto-update-code-signing](skills/electron-auto-update-code-signing/SKILL.md) | Ship Electron desktop apps with code signing, notarization, and auto-updates users can trust. |
+| [flutter-accessibility-semantics-audit](skills/flutter-accessibility-semantics-audit/SKILL.md) | Audit Flutter screens for semantics labels, focus order, contrast, and tap targets with TalkBack and VoiceOver. |
+| [flutter-animations-implicit-explicit](skills/flutter-animations-implicit-explicit/SKILL.md) | Choose between Flutter implicit and explicit animations, with controllers, curves, and reduced-motion support. |
+| [flutter-app-size-optimization](skills/flutter-app-size-optimization/SKILL.md) | Measure and reduce Flutter app download size with deferred components, asset hygiene, and build analysis. |
+| [flutter-custom-painter-canvas](skills/flutter-custom-painter-canvas/SKILL.md) | Draw charts, gauges, and custom visuals in Flutter with CustomPainter, efficient repaint logic, and accessibility semantics. |
+| [flutter-flavor-environment-config](skills/flutter-flavor-environment-config/SKILL.md) | Configure Flutter flavors for development, staging, and production with separate endpoints, icons, and app identities. |
+| [flutter-golden-tests-visual-regression](skills/flutter-golden-tests-visual-regression/SKILL.md) | Catch Flutter UI regressions with golden tests across themes, sizes, and text scales. |
+| [flutter-offline-first-drift-cache](skills/flutter-offline-first-drift-cache/SKILL.md) | Build offline-first Flutter data with Drift SQLite storage, sync queues, and conflict handling. |
+| [flutter-platform-channels-native](skills/flutter-platform-channels-native/SKILL.md) | Call Android and iOS native APIs from Flutter through MethodChannel and EventChannel with typed, tested contracts. |
+| [kotlin-coroutines-flow-patterns](skills/kotlin-coroutines-flow-patterns/SKILL.md) | Model asynchronous Kotlin streams with Flow, StateFlow, and SharedFlow, choosing the right operator and sharing strategy. |
+| [kotlin-multiplatform-expect-actual](skills/kotlin-multiplatform-expect-actual/SKILL.md) | Share Kotlin code across Android and iOS with expect/actual declarations kept small and platform behaviour isolated. |
+| [kotlin-sealed-result-error-handling](skills/kotlin-sealed-result-error-handling/SKILL.md) | Represent Kotlin success and failure with sealed result types instead of exceptions crossing layer boundaries. |
+| [kotlin-serialization-json-models](skills/kotlin-serialization-json-models/SKILL.md) | Define Kotlin JSON models with kotlinx.serialization, tolerant parsing, and explicit handling of unknown or missing fields. |
+| [mobile-crash-reporting-sentry-setup](skills/mobile-crash-reporting-sentry-setup/SKILL.md) | Add mobile crash and error reporting with Sentry, symbolication, release tracking, and privacy-conscious data scrubbing. |
+| [react-native-detox-e2e-testing](skills/react-native-detox-e2e-testing/SKILL.md) | Test React Native flows end to end with Detox on real simulators and emulators, synchronised without sleeps. |
+| [react-native-eas-build-submit](skills/react-native-eas-build-submit/SKILL.md) | Build and submit React Native apps with Expo EAS Build profiles, credentials, and store submission automation. |
+| [react-native-list-performance-flashlist](skills/react-native-list-performance-flashlist/SKILL.md) | Fix React Native list jank with FlashList, memoised rows, stable keys, and measured item sizes. |
+| [react-native-native-module-bridging](skills/react-native-native-module-bridging/SKILL.md) | Expose native Android and iOS functionality to React Native as a typed module with events and error handling. |
+| [react-native-new-architecture-migration](skills/react-native-new-architecture-migration/SKILL.md) | Migrate a React Native app to the New Architecture with Fabric, TurboModules, and bridgeless mode checks. |
+| [react-native-offline-storage-mmkv](skills/react-native-offline-storage-mmkv/SKILL.md) | Persist React Native state fast with MMKV, encryption, and a clear boundary between cache and source of truth. |
+| [react-native-push-notifications-setup](skills/react-native-push-notifications-setup/SKILL.md) | Set up React Native push notifications with FCM and APNs, permission timing, token lifecycle, and deep-link handling. |
+| [react-native-reanimated-gestures](skills/react-native-reanimated-gestures/SKILL.md) | Build 60fps React Native gestures and animations with Reanimated worklets and Gesture Handler. |
+| [tauri-rust-commands-ipc](skills/tauri-rust-commands-ipc/SKILL.md) | Build Tauri desktop apps with Rust commands, typed IPC, and a least-privilege capability model. |
+| [telegram-bot-webhook-deployment](skills/telegram-bot-webhook-deployment/SKILL.md) | Deploy a Telegram bot with webhooks or long polling, secret tokens, and graceful handling of updates and rate limits. |
+| [termux-api-device-automation](skills/termux-api-device-automation/SKILL.md) | Automate Android device tasks from Termux with Termux:API for notifications, clipboard, sensors, and battery checks. |
+| [termux-cron-scheduled-scripts](skills/termux-cron-scheduled-scripts/SKILL.md) | Schedule recurring Termux scripts with cronie or termux-job-scheduler, handling wake locks and Android background limits. |
+| [termux-python-bot-hosting](skills/termux-python-bot-hosting/SKILL.md) | Run a small personal Python bot or script service in Termux with process supervision, logging, and restart behaviour. |
+| [termux-ssh-remote-dev-setup](skills/termux-ssh-remote-dev-setup/SKILL.md) | Set up SSH access to and from Termux for remote development, file transfer, and port forwarding on your own devices. |
+| [whatsapp-business-api-bot-rules](skills/whatsapp-business-api-bot-rules/SKILL.md) | Design WhatsApp customer messaging with the official Business Platform: templates, 24-hour windows, and opt-in consent. |
+
+### Music production, podcasting & cooking specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [acoustic-guitar-stereo-miking](skills/acoustic-guitar-stereo-miking/SKILL.md) | Capture acoustic guitar in stereo with spaced-pair or XY placement that balances body, string detail, and phase coherence. |
+| [air-fryer-crisping-science](skills/air-fryer-crisping-science/SKILL.md) | Crisp food reliably in an air fryer by managing moisture, spacing, coating, and shake timing. |
+| [ambient-pad-drone-textures](skills/ambient-pad-drone-textures/SKILL.md) | Design evolving ambient pads and drones with slow modulation, layered harmonics, and space that supports without demanding attention. |
+| [bass-guitar-di-amp-blending](skills/bass-guitar-di-amp-blending/SKILL.md) | Blend bass guitar DI and amplifier signals for low-end solidity, midrange character, and phase-coherent punch. |
+| [brass-horn-section-miking](skills/brass-horn-section-miking/SKILL.md) | Mic trumpets, trombones, and saxophones for punch and blend while handling extreme SPL and directional bell radiation. |
+| [breath-noise-vocal-editing](skills/breath-noise-vocal-editing/SKILL.md) | Edit breaths, mouth clicks, and lip smacks in vocals and voiceover so they support intimacy without distracting. |
+| [cast-iron-seasoning-restoration](skills/cast-iron-seasoning-restoration/SKILL.md) | Strip, reseason, and maintain cast-iron cookware so the coating is thin, hard, and nonstick without sticky buildup. |
+| [choir-ensemble-recording-blend](skills/choir-ensemble-recording-blend/SKILL.md) | Record a choir for unified blend and intelligible diction, balancing section balance, room, and soloist features. |
+| [chorus-flanger-modulation-design](skills/chorus-flanger-modulation-design/SKILL.md) | Design chorus, flanger, and phaser modulation with rate, depth, and feedback tuned to source and tempo. |
+| [cinematic-impact-hit-design](skills/cinematic-impact-hit-design/SKILL.md) | Design trailer and cinematic impact hits from layered booms, metals, and reverse elements with controlled sub weight. |
+| [creative-autotune-effect-styling](skills/creative-autotune-effect-styling/SKILL.md) | Style hard-tuned vocals as a deliberate effect with scale settings, retune speed, and formant choices per genre. |
+| [de-essing-sibilance-control](skills/de-essing-sibilance-control/SKILL.md) | Tame harsh s, sh, and t sounds with split-band or dynamic de-essing that keeps vocals bright and intelligible. |
+| [delay-throw-vocal-effects](skills/delay-throw-vocal-effects/SKILL.md) | Use delay throws, ping-pong echoes, and rhythmic repeats as vocal effects that fill gaps without cluttering lines. |
+| [distortion-saturation-harmonic-color](skills/distortion-saturation-harmonic-color/SKILL.md) | Apply saturation and distortion by harmonic type and gain staging to add warmth, aggression, or presence without fizz. |
+| [drum-kit-overhead-phase-alignment](skills/drum-kit-overhead-phase-alignment/SKILL.md) | Position and time-align overhead microphones so cymbals, snare, and toms image coherently without comb filtering. |
+| [drum-programming-swing-pocket](skills/drum-programming-swing-pocket/SKILL.md) | Program drums with swing, shuffle, and laid-back pocket placement that match genre and tempo. |
+| [edm-drop-arrangement-energy](skills/edm-drop-arrangement-energy/SKILL.md) | Arrange EDM builds and drops with tension, impact, and energy curves that work on club systems and streaming alike. |
+| [electric-guitar-reamping-workflow](skills/electric-guitar-reamping-workflow/SKILL.md) | Record a clean DI guitar performance and re-amp it through real amplifiers or modelers later without losing feel or tone options. |
+| [freezer-burn-prevention-system](skills/freezer-burn-prevention-system/SKILL.md) | Package, label, and rotate frozen food to prevent ice crystals, oxidation, and mystery packages. |
+| [house-bassline-groove-design](skills/house-bassline-groove-design/SKILL.md) | Design house basslines with offbeat placement, octave bounce, and kick interplay that keep a dancefloor moving. |
+| [kick-drum-layering-design](skills/kick-drum-layering-design/SKILL.md) | Layer kick drum samples and recordings by assigning click, body, and sub roles to separate sources that sum coherently. |
+| [leftover-rice-revival-dishes](skills/leftover-rice-revival-dishes/SKILL.md) | Turn safely stored leftover rice into fried rice, congee, rice cakes, and soups with correct reheating and texture control. |
+| [lofi-sample-chop-production](skills/lofi-sample-chop-production/SKILL.md) | Chop, pitch, and texture samples into lo-fi hip-hop beats with swing, vinyl character, and melodic loops that hold together. |
+| [midi-groove-humanization](skills/midi-groove-humanization/SKILL.md) | Humanize MIDI performances with controlled timing, velocity, and duration variation that feels played, not random. |
+| [parallel-drum-bus-compression](skills/parallel-drum-bus-compression/SKILL.md) | Blend a heavily compressed copy of the drum bus under the dry kit for punch and sustain without losing transients. |
+| [pickle-brine-fermentation-safety](skills/pickle-brine-fermentation-safety/SKILL.md) | Make crisp, safe fermented and vinegar pickles by controlling salt, acidity, submersion, and storage temperature. |
+| [podcast-dynamic-ad-insertion-planning](skills/podcast-dynamic-ad-insertion-planning/SKILL.md) | Plan dynamic ad insertion for podcasts with marker placement, campaign rules, and listener-experience guardrails. |
+| [podcast-guest-prep-briefing-pack](skills/podcast-guest-prep-briefing-pack/SKILL.md) | Prepare podcast guests with a briefing pack covering topic, tech check, timing, and release expectations. |
+| [podcast-listener-qa-episode-format](skills/podcast-listener-qa-episode-format/SKILL.md) | Produce listener Q&A podcast episodes by collecting, curating, and answering questions with pacing and community payoff. |
+| [podcast-solo-episode-outline](skills/podcast-solo-episode-outline/SKILL.md) | Outline solo podcast episodes with a hook, structured segments, and a closing call to action that holds attention. |
+| [podcast-trailer-teaser-production](skills/podcast-trailer-teaser-production/SKILL.md) | Produce podcast trailers and season teasers that hook new listeners in under two minutes with clips and clear positioning. |
+| [podcast-true-crime-research-ethics](skills/podcast-true-crime-research-ethics/SKILL.md) | Research true-crime podcast episodes with source verification, victim-centered ethics, and legal risk awareness. |
+| [pressure-cooker-release-timing](skills/pressure-cooker-release-timing/SKILL.md) | Choose natural, quick, or hybrid pressure release by food type to protect texture and prevent foaming or splatter. |
+| [reverb-tail-eq-decay-shaping](skills/reverb-tail-eq-decay-shaping/SKILL.md) | Shape reverb tails with EQ, decay time, and pre-delay so space supports the source instead of washing it out. |
+| [riser-downlifter-transition-design](skills/riser-downlifter-transition-design/SKILL.md) | Build risers, downlifters, and whoosh transitions that signal section changes without stealing the moment they introduce. |
+| [sidechain-compression-pumping-control](skills/sidechain-compression-pumping-control/SKILL.md) | Use sidechain compression to create space and rhythmic pumping without swallowing the trigger or the ducked signal. |
+| [slow-cooker-protein-tenderness](skills/slow-cooker-protein-tenderness/SKILL.md) | Get tender, safe slow-cooker meats by choosing cuts, liquid levels, and timing that avoid dry, stringy results. |
+| [snare-drum-tuning-recording](skills/snare-drum-tuning-recording/SKILL.md) | Tune, dampen, and mic a snare drum for the crack, body, and ring the song needs before reaching for samples. |
+| [sourdough-starter-rescue](skills/sourdough-starter-rescue/SKILL.md) | Revive a sluggish, acidic, or hooch-covered sourdough starter with measured feedings and rise tests before baking. |
+| [spice-blend-balancing-home](skills/spice-blend-balancing-home/SKILL.md) | Build balanced homemade spice blends by layering base, heat, brightness, and aroma instead of copying random ratios. |
+| [stereo-widening-mono-safety](skills/stereo-widening-mono-safety/SKILL.md) | Widen stereo image with mid-side, delay, and doubling techniques that survive mono fold-down without hollowing out. |
+| [string-section-recording-balance](skills/string-section-recording-balance/SKILL.md) | Record violins, violas, and cellos so section blend, bow noise, and room reverb balance like an ensemble, not soloists. |
+| [sub-bass-mono-compatibility-check](skills/sub-bass-mono-compatibility-check/SKILL.md) | Verify sub-bass stays powerful and centered in mono for clubs, phones, and single-speaker playback. |
+| [techno-rumble-bass-design](skills/techno-rumble-bass-design/SKILL.md) | Create techno rumble bass from reverberated, distorted kick tails that fill the low end between hits. |
+| [trap-hihat-pattern-programming](skills/trap-hihat-pattern-programming/SKILL.md) | Program trap hi-hats with rolls, triplets, velocity shaping, and pitch variation that drive energy without clutter. |
+| [upright-piano-home-recording](skills/upright-piano-home-recording/SKILL.md) | Record an upright piano at home by managing wall reflections, pedal noise, and the instrument's uneven register balance. |
+| [vocal-comping-take-selection](skills/vocal-comping-take-selection/SKILL.md) | Comp a lead vocal from multiple takes by phrase, balancing pitch, emotion, timing, and tone into one believable performance. |
+| [vocal-harmony-arrangement-recording](skills/vocal-harmony-arrangement-recording/SKILL.md) | Arrange and record vocal harmonies that support the lead, with voicing, doubling, and panning choices per section. |
+| [vocoder-talkbox-vocal-design](skills/vocoder-talkbox-vocal-design/SKILL.md) | Create vocoder and talkbox vocals by balancing carrier synth, modulator voice, and intelligibility settings. |
+| [wok-hei-home-stove-technique](skills/wok-hei-home-stove-technique/SKILL.md) | Approximate restaurant wok hei on a home burner through preheating, dry ingredients, small batches, and sauce timing. |
+
+### Home, family, kitchen & photography specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [allowance-jar-budgeting-kids](skills/allowance-jar-budgeting-kids/SKILL.md) | Teach children money skills with spend, save, and give jars tied to goals, choices, and natural consequences. |
+| [appliance-filter-replacement-calendar](skills/appliance-filter-replacement-calendar/SKILL.md) | Track and replace home appliance filters on schedule to protect air quality, water taste, and machine efficiency. |
+| [baby-led-weaning-texture-progression](skills/baby-led-weaning-texture-progression/SKILL.md) | Introduce finger foods safely by progressing textures, shapes, and allergens while distinguishing gagging from choking. |
+| [backlit-silhouette-photography](skills/backlit-silhouette-photography/SKILL.md) | Create clean silhouettes by exposing for a bright background and shaping the subject's outline. |
+| [balcony-herb-pest-identification](skills/balcony-herb-pest-identification/SKILL.md) | Identify and treat common balcony herb pests such as aphids, whiteflies, and spider mites without harsh chemicals. |
+| [bathroom-mold-remediation-safe](skills/bathroom-mold-remediation-safe/SKILL.md) | Remove small bathroom mold safely, fix the moisture source, and prevent regrowth on grout, ceilings, and seals. |
+| [blue-hour-cityscapes](skills/blue-hour-cityscapes/SKILL.md) | Capture city scenes in the blue-hour window when sky, streetlights and windows balance in one exposure. |
+| [bulk-buying-perishable-math](skills/bulk-buying-perishable-math/SKILL.md) | Decide whether bulk packs truly save money by calculating usable cost after spoilage, storage, and appetite. |
+| [capsule-wardrobe-closet-rotation](skills/capsule-wardrobe-closet-rotation/SKILL.md) | Build a rotating capsule wardrobe that fits storage, climate, and real life while ending daily outfit indecision. |
+| [compost-odor-troubleshooting](skills/compost-odor-troubleshooting/SKILL.md) | Diagnose and fix smelly home compost by balancing greens and browns, moisture, and airflow. |
+| [cutting-board-sanitation-rotation](skills/cutting-board-sanitation-rotation/SKILL.md) | Prevent cross-contamination at home with board rotation, cleaning, and storage that keeps raw and ready foods apart. |
+| [drain-clog-prevention-kitchen-bath](skills/drain-clog-prevention-kitchen-bath/SKILL.md) | Prevent kitchen and bathroom drain clogs with grease discipline, hair capture, and enzyme maintenance instead of harsh chemicals. |
+| [elderly-parent-fall-proofing-home](skills/elderly-parent-fall-proofing-home/SKILL.md) | Reduce fall risk for an aging parent by fixing lighting, cords, rugs, bathroom supports, and daily pathways. |
+| [entryway-drop-zone-design](skills/entryway-drop-zone-design/SKILL.md) | Design an entryway drop zone that captures keys, bags, shoes, and mail so clutter stops spreading through the home. |
+| [family-meeting-agenda-facilitation](skills/family-meeting-agenda-facilitation/SKILL.md) | Run short, calm family meetings with an agenda, speaking turns, and decisions children can actually follow. |
+| [flash-bounce-indoor-portraits](skills/flash-bounce-indoor-portraits/SKILL.md) | Use bounced on-camera flash indoors for soft, natural light without a studio setup. |
+| [fridge-temperature-zone-mapping](skills/fridge-temperature-zone-mapping/SKILL.md) | Organize refrigerator zones by actual temperature and contamination risk so food stays safe and visible. |
+| [golden-hour-portrait-session](skills/golden-hour-portrait-session/SKILL.md) | Plan and shoot warm, flattering portraits in the last hour before sunset without losing focus or skin tone. |
+| [grocery-list-aisle-routing](skills/grocery-list-aisle-routing/SKILL.md) | Build grocery lists ordered by store layout and meal plan to cut forgotten items, impulse buys, and repeat trips. |
+| [guest-room-turnover-checklist](skills/guest-room-turnover-checklist/SKILL.md) | Reset a guest room between visitors with fresh linens, surfaces, supplies, and small comforts in under an hour. |
+| [hardwood-floor-scratch-repair](skills/hardwood-floor-scratch-repair/SKILL.md) | Repair scratches, dents, and worn patches in hardwood floors with methods matched to finish type and damage depth. |
+| [harsh-sun-portrait-rescue](skills/harsh-sun-portrait-rescue/SKILL.md) | Salvage midday portraits under hard overhead sun with shade, fill and exposure discipline. |
+| [holiday-meal-backward-timeline](skills/holiday-meal-backward-timeline/SKILL.md) | Plan a large holiday meal backward from serving time so oven space, resting, and side dishes finish together calmly. |
+| [home-inventory-insurance-photos](skills/home-inventory-insurance-photos/SKILL.md) | Document household possessions with photos and records so insurance claims after theft, fire, or flood are provable. |
+| [homemade-yogurt-incubation-control](skills/homemade-yogurt-incubation-control/SKILL.md) | Make consistent homemade yogurt by controlling milk temperature, starter ratio, and incubation warmth and time. |
+| [houseplant-vacation-watering-plan](skills/houseplant-vacation-watering-plan/SKILL.md) | Keep houseplants alive during travel with pre-watering, grouping, wicks, and realistic expectations per plant type. |
+| [kids-bedtime-routine-sleep-hygiene](skills/kids-bedtime-routine-sleep-hygiene/SKILL.md) | Build a bedtime routine that helps children fall asleep independently with consistent timing, light, and wind-down cues. |
+| [mattress-dust-mite-reduction](skills/mattress-dust-mite-reduction/SKILL.md) | Cut dust mite exposure in bedding through encasements, hot washing, humidity control, and vacuuming routines. |
+| [moving-day-family-survival-kit](skills/moving-day-family-survival-kit/SKILL.md) | Pack a moving-day kit so a family can eat, sleep, wash, and find documents during the first 24 hours in a new home. |
+| [multigenerational-household-boundaries](skills/multigenerational-household-boundaries/SKILL.md) | Set workable boundaries when grandparents, adult children, and grandchildren share one home, covering space, chores, and parenting roles. |
+| [off-camera-flash-basics](skills/off-camera-flash-basics/SKILL.md) | Set up a single off-camera flash with a modifier for controlled portrait and product light anywhere. |
+| [pantry-moth-eradication-plan](skills/pantry-moth-eradication-plan/SKILL.md) | Eliminate pantry moths by finding infested goods, deep cleaning, and sealing dry foods against reinfestation. |
+| [power-outage-food-safety-timeline](skills/power-outage-food-safety-timeline/SKILL.md) | Decide what food stays safe during and after a power outage using temperature thresholds and elapsed time. |
+| [product-flat-lay-styling](skills/product-flat-lay-styling/SKILL.md) | Style and shoot overhead flat-lay product photos that read clearly in a shop grid. |
+| [rain-barrel-mosquito-prevention](skills/rain-barrel-mosquito-prevention/SKILL.md) | Store rainwater for the garden without breeding mosquitoes, using screens, sealed lids, and overflow management. |
+| [reflective-product-photography](skills/reflective-product-photography/SKILL.md) | Photograph chrome, glass and glossy products without ugly reflections of room and camera. |
+| [reflector-diffusion-outdoors](skills/reflector-diffusion-outdoors/SKILL.md) | Control outdoor portrait light with reflectors and diffusers instead of powered lights. |
+| [school-lunchbox-thermal-safety](skills/school-lunchbox-thermal-safety/SKILL.md) | Pack school lunches that stay cold or hot safely until eating time with insulation, ice packs, and food choices. |
+| [screen-time-transition-scripts](skills/screen-time-transition-scripts/SKILL.md) | End screen sessions without meltdowns using warnings, timers, and replacement activities children help choose. |
+| [sewing-button-and-hemming-repairs](skills/sewing-button-and-hemming-repairs/SKILL.md) | Handle common clothing repairs at home: sewing buttons that stay on and hemming trousers or skirts invisibly. |
+| [shirt-ironing-collar-technique](skills/shirt-ironing-collar-technique/SKILL.md) | Iron dress shirts efficiently with a sequence for collar, cuffs, yoke, and body that avoids new creases and shine. |
+| [sibling-rivalry-deescalation-home](skills/sibling-rivalry-deescalation-home/SKILL.md) | Reduce sibling conflict by separating safety from fairness, coaching negotiation, and avoiding referee traps. |
+| [small-apartment-vertical-storage](skills/small-apartment-vertical-storage/SKILL.md) | Use vertical space in a small apartment with tall shelving, door storage, and wall systems that keep floors clear. |
+| [stain-removal-fabric-matrix](skills/stain-removal-fabric-matrix/SKILL.md) | Match stain type to fabric and treatment sequence so food, ink, grease, and dye stains lift without setting or spreading. |
+| [teen-laundry-independence-training](skills/teen-laundry-independence-training/SKILL.md) | Teach teenagers to run their own laundry end to end, from sorting and stain checks to folding and machine care. |
+| [toddler-picky-eater-exposure](skills/toddler-picky-eater-exposure/SKILL.md) | Expand a toddler palate through repeated low-pressure exposure, predictable meals, and safe textures without food battles. |
+| [water-heater-flush-maintenance](skills/water-heater-flush-maintenance/SKILL.md) | Flush sediment from a tank water heater safely to restore efficiency, reduce rumbling, and extend tank life. |
+| [whetstone-knife-sharpening-angles](skills/whetstone-knife-sharpening-angles/SKILL.md) | Sharpen kitchen knives on a whetstone by holding a consistent angle, raising a burr, and refining the edge safely. |
+| [window-condensation-mold-prevention](skills/window-condensation-mold-prevention/SKILL.md) | Stop window condensation from feeding mold by managing indoor humidity, airflow, and cold glass surfaces. |
+| [window-light-portraits](skills/window-light-portraits/SKILL.md) | Make soft, directional portraits using a single window as a large, free softbox. |
+
+### Photography & Blender 3D specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [batch-color-grading-presets](skills/batch-color-grading-presets/SKILL.md) | Build and apply consistent colour grades across a photo series without flattening each image. |
+| [blender-compositor-color-management](skills/blender-compositor-color-management/SKILL.md) | Grade renders in the Blender compositor with AgX, denoising, and layered passes. |
+| [blender-geometry-nodes-scatter](skills/blender-geometry-nodes-scatter/SKILL.md) | Scatter instanced props, foliage, or debris procedurally with Geometry Nodes density, masks, and random transforms. |
+| [blender-grease-pencil-2d-animation](skills/blender-grease-pencil-2d-animation/SKILL.md) | Animate hand-drawn 2D in Blender Grease Pencil with layers, onion skinning, and modifiers. |
+| [blender-hard-surface-bevel-workflow](skills/blender-hard-surface-bevel-workflow/SKILL.md) | Model crisp hard-surface props with bevel weights, weighted normals, and non-destructive modifier stacks. |
+| [blender-nla-editor-action-strips](skills/blender-nla-editor-action-strips/SKILL.md) | Layer and blend animation actions in the NLA editor to build cycles, idles, and layered performances. |
+| [blender-retopology-for-animation](skills/blender-retopology-for-animation/SKILL.md) | Rebuild clean quad topology over a sculpt so it deforms well at joints and subdivides predictably. |
+| [blender-rigging-ik-fk-switch](skills/blender-rigging-ik-fk-switch/SKILL.md) | Build an IK/FK switchable limb rig with pole targets, stretch, and seamless pose matching. |
+| [blender-sculpting-multires-detail](skills/blender-sculpting-multires-detail/SKILL.md) | Sculpt primary, secondary, and tertiary detail across Multiresolution levels without destroying lower-level forms. |
+| [blender-shape-keys-facial-expressions](skills/blender-shape-keys-facial-expressions/SKILL.md) | Sculpt facial expression shape keys and drive them with bones or sliders for believable performance. |
+| [blender-uv-unwrapping-seams](skills/blender-uv-unwrapping-seams/SKILL.md) | Plan UV seams and pack islands so textures paint cleanly with even texel density and minimal stretching. |
+| [bright-airy-food-photography](skills/bright-airy-food-photography/SKILL.md) | Shoot clean, bright food photos with soft shadows and fresh colour for menus and feeds. |
+| [candid-children-photography](skills/candid-children-photography/SKILL.md) | Photograph children candidly at play with sharp focus and genuine expression. |
+| [clothing-ghost-mannequin-photos](skills/clothing-ghost-mannequin-photos/SKILL.md) | Create invisible-mannequin clothing photos showing fit and shape without a model. |
+| [color-gel-portrait-lighting](skills/color-gel-portrait-lighting/SKILL.md) | Add coloured gels to portrait lights for creative, cinematic colour contrast. |
+| [corporate-team-headshots](skills/corporate-team-headshots/SKILL.md) | Photograph a whole team consistently across people, days and locations for a company website. |
+| [couple-engagement-session](skills/couple-engagement-session/SKILL.md) | Plan an engagement session showing a couple's connection in a meaningful location. |
+| [dark-moody-food-photography](skills/dark-moody-food-photography/SKILL.md) | Create low-key, painterly food images with deep shadows and single directional light. |
+| [dodge-burn-portrait-editing](skills/dodge-burn-portrait-editing/SKILL.md) | Shape portraits with dodge and burn guiding light, contour and attention in editing. |
+| [environmental-portrait-storytelling](skills/environmental-portrait-storytelling/SKILL.md) | Make portraits where place, tools and light reveal who the subject is and what they do. |
+| [focus-stacking-macro](skills/focus-stacking-macro/SKILL.md) | Stack multiple focus slices for macro and product shots needing deep sharpness. |
+| [food-overhead-table-scenes](skills/food-overhead-table-scenes/SKILL.md) | Compose overhead food table scenes that tell a meal story without looking staged or messy. |
+| [freeze-action-splash-photography](skills/freeze-action-splash-photography/SKILL.md) | Freeze splashes, droplets and impacts with fast shutter or short flash duration. |
+| [frequency-separation-retouching](skills/frequency-separation-retouching/SKILL.md) | Retouch skin with frequency separation removing blemishes while preserving real texture. |
+| [group-portrait-posing](skills/group-portrait-posing/SKILL.md) | Pose groups of three to thirty so everyone is visible, relaxed and evenly lit. |
+| [headshot-session-workflow](skills/headshot-session-workflow/SKILL.md) | Run a headshot session delivering consistent, flattering, brand-ready portraits efficiently. |
+| [high-key-portrait-lighting](skills/high-key-portrait-lighting/SKILL.md) | Create bright, airy high-key portraits with minimal shadow and clean white feel. |
+| [jewelry-macro-product-shots](skills/jewelry-macro-product-shots/SKILL.md) | Shoot small jewellery sharp, sparkly and true to metal and stone colour for online sales. |
+| [lifestyle-brand-portraits](skills/lifestyle-brand-portraits/SKILL.md) | Shoot lifestyle portraits showing a founder or creator at work in their real environment. |
+| [light-painting-portraits](skills/light-painting-portraits/SKILL.md) | Paint portraits with moving light during long exposure for trails, outlines and glow effects. |
+| [low-key-portrait-lighting](skills/low-key-portrait-lighting/SKILL.md) | Create dramatic low-key portraits with mostly dark tones and sculpted facial highlight. |
+| [maternity-portrait-session](skills/maternity-portrait-session/SKILL.md) | Photograph expectant parents comfortably and elegantly at the right stage of pregnancy. |
+| [panning-motion-photography](skills/panning-motion-photography/SKILL.md) | Pan with moving subjects keeping them sharp against streaked, speed-filled background. |
+| [phone-astrophotography-settings](skills/phone-astrophotography-settings/SKILL.md) | Capture stars and Milky Way with a phone using manual controls and stable mount. |
+| [phone-macro-closeups](skills/phone-macro-closeups/SKILL.md) | Shoot detailed close-ups with phone macro mode or clip-on lens without distortion or shadow. |
+| [phone-night-mode-mastery](skills/phone-night-mode-mastery/SKILL.md) | Get clean, sharp phone photos at night by controlling stability, exposure and subject motion. |
+| [phone-panorama-stitching](skills/phone-panorama-stitching/SKILL.md) | Shoot seamless phone panoramas without warped people, broken lines or exposure banding. |
+| [phone-portrait-mode-fixes](skills/phone-portrait-mode-fixes/SKILL.md) | Fix phone portrait-mode failures around hair, glasses and busy backgrounds. |
+| [rain-street-photography](skills/rain-street-photography/SKILL.md) | Photograph city streets in rain using reflections, umbrellas and moody light. |
+| [rembrandt-lighting-portraits](skills/rembrandt-lighting-portraits/SKILL.md) | Use Rembrandt lighting to model faces with a triangle of light on the shadow cheek. |
+| [restaurant-menu-photography](skills/restaurant-menu-photography/SKILL.md) | Photograph a restaurant menu efficiently on site with consistent style across every dish. |
+| [seascape-long-exposure-filters](skills/seascape-long-exposure-filters/SKILL.md) | Use neutral-density filters for silky seascape long exposures in daylight. |
+| [senior-graduation-portraits](skills/senior-graduation-portraits/SKILL.md) | Create graduation portraits mixing formal achievement shots with personal style. |
+| [skin-tone-color-correction](skills/skin-tone-color-correction/SKILL.md) | Correct skin tones accurately across lighting conditions and diverse subjects in editing. |
+| [split-lighting-dramatic-portraits](skills/split-lighting-dramatic-portraits/SKILL.md) | Split the face into lit and shadow halves for bold, graphic portrait drama. |
+| [steam-and-sizzle-food-shots](skills/steam-and-sizzle-food-shots/SKILL.md) | Capture steam, sizzle and pour action that makes hot food look freshly cooked. |
+| [urban-night-neon-portraits](skills/urban-night-neon-portraits/SKILL.md) | Shoot portraits lit by neon signs and city lights with cinematic colour and reflections. |
+| [waterfall-silky-water-shots](skills/waterfall-silky-water-shots/SKILL.md) | Photograph waterfalls with shutter speeds balancing silky flow and retained texture. |
+| [wedding-detail-flat-lays](skills/wedding-detail-flat-lays/SKILL.md) | Style wedding detail flat lays of rings, invitations and heirlooms matching day's design. |
+| [wedding-reception-low-light](skills/wedding-reception-low-light/SKILL.md) | Photograph wedding receptions in dim, mixed light without killing atmosphere with flash. |
+
+### 3D, animation, VFX & audio production specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [after-effects-expressions-automation](skills/after-effects-expressions-automation/SKILL.md) | Automate After Effects animation with expressions for wiggle, loops, linking, and data-driven motion. |
+| [after-effects-shape-layer-morphs](skills/after-effects-shape-layer-morphs/SKILL.md) | Morph icons and logos in After Effects with shape-layer paths, trim paths, and vertex matching. |
+| [ar-3d-model-viewer-usdz-gltf](skills/ar-3d-model-viewer-usdz-gltf/SKILL.md) | Deliver AR-ready 3D models in glTF and USDZ with correct scale, materials, and web viewer fallback. |
+| [audiobook-character-voice-consistency](skills/audiobook-character-voice-consistency/SKILL.md) | Maintain distinct, consistent character voices across an audiobook with reference recordings and sustainable vocal choices. |
+| [blender-camera-tracking-matchmove](skills/blender-camera-tracking-matchmove/SKILL.md) | Track live-action footage in Blender and solve camera motion for seamless CG integration. |
+| [blender-cloth-simulation-garments](skills/blender-cloth-simulation-garments/SKILL.md) | Simulate cloth garments and flags in Blender with pinning, sewing, and collision settings that hold up in animation. |
+| [blender-cycles-light-paths-noise](skills/blender-cycles-light-paths-noise/SKILL.md) | Cut Cycles render noise and time by tuning light paths, clamping, and adaptive sampling per scene type. |
+| [blender-eevee-realtime-lighting](skills/blender-eevee-realtime-lighting/SKILL.md) | Light scenes in Eevee for real-time preview and stylized renders with shadows, AO, and volumetrics balanced. |
+| [blender-fluid-simulation-mantaflow](skills/blender-fluid-simulation-mantaflow/SKILL.md) | Simulate liquid and smoke in Blender Mantaflow with domain resolution, inflow, and cache discipline. |
+| [blender-particle-hair-grooming](skills/blender-particle-hair-grooming/SKILL.md) | Groom particle hair and fur in Blender with guides, clumping, and children settings for characters and animals. |
+| [blender-rigid-body-destruction](skills/blender-rigid-body-destruction/SKILL.md) | Stage rigid-body destruction in Blender with fractured pieces, constraints, and controlled collapse timing. |
+| [blender-video-sequencer-editing](skills/blender-video-sequencer-editing/SKILL.md) | Edit video in Blender's Video Sequencer with strips, transitions, audio sync, and color strips for quick cuts. |
+| [character-walk-cycle-animation](skills/character-walk-cycle-animation/SKILL.md) | Animate a convincing walk cycle with contact, passing, and weight shifts in 2D or 3D. |
+| [chroma-key-green-screen-compositing](skills/chroma-key-green-screen-compositing/SKILL.md) | Key green/blue screen footage cleanly with spill suppression, edge refinement, and background integration. |
+| [dialogue-adr-replacement-recording](skills/dialogue-adr-replacement-recording/SKILL.md) | Record ADR dialogue replacement that matches original performance, lip sync, room tone, and microphone perspective. |
+| [dj-harmonic-mixing-set-prep](skills/dj-harmonic-mixing-set-prep/SKILL.md) | Prepare DJ sets with harmonic key matching, energy planning, and cue points that make live mixing musical. |
+| [dj-mashup-tempo-key-matching](skills/dj-mashup-tempo-key-matching/SKILL.md) | Create DJ mashups and bootleg edits by matching tempo, key, and phrasing of vocals and instrumentals. |
+| [facial-capture-blendshape-mapping](skills/facial-capture-blendshape-mapping/SKILL.md) | Map facial capture (ARKit/iPhone or markerless) to character blendshapes with calibration and smoothing. |
+| [guided-meditation-audio-production](skills/guided-meditation-audio-production/SKILL.md) | Produce guided meditation audio with calm pacing, voice placement, and background beds that support relaxation. |
+| [houdini-procedural-modeling-networks](skills/houdini-procedural-modeling-networks/SKILL.md) | Build procedural models in Houdini SOP networks driven by parameters, attributes, and copy-to-points logic. |
+| [houdini-pyro-fire-simulation](skills/houdini-pyro-fire-simulation/SKILL.md) | Simulate fire and smoke in Houdini Pyro with sourcing, shaping, and render-ready shading. |
+| [karaoke-backing-track-production](skills/karaoke-backing-track-production/SKILL.md) | Produce karaoke backing tracks with guide melody options, clear structure cues, and singer-friendly keys and mixes. |
+| [kinetic-typography-motion-design](skills/kinetic-typography-motion-design/SKILL.md) | Animate kinetic typography that reinforces meaning with timing, hierarchy, and readable motion. |
+| [lip-sync-animation-dialogue](skills/lip-sync-animation-dialogue/SKILL.md) | Animate lip sync to dialogue with phoneme charts, jaw movement, and expression acting. |
+| [logo-animation-principles-reveal](skills/logo-animation-principles-reveal/SKILL.md) | Design logo reveals and stings that express brand character in two to four seconds. |
+| [marvelous-designer-clothing-patterns](skills/marvelous-designer-clothing-patterns/SKILL.md) | Create garments in Marvelous Designer from sewing patterns, simulate drape, and export for characters. |
+| [maya-rigging-deformers-skinning](skills/maya-rigging-deformers-skinning/SKILL.md) | Rig and skin characters in Maya with joints, skin weights, and corrective deformers for clean deformation. |
+| [motion-capture-cleanup-retargeting](skills/motion-capture-cleanup-retargeting/SKILL.md) | Clean motion-capture data and retarget it to characters with foot locking and root-motion handling. |
+| [nuke-compositing-node-workflow](skills/nuke-compositing-node-workflow/SKILL.md) | Composite VFX shots in Nuke with node organization, premultiplication discipline, and color pipeline awareness. |
+| [podcast-analytics-retention-review](skills/podcast-analytics-retention-review/SKILL.md) | Review podcast analytics for retention drop-off points, episode comparisons, and format decisions grounded in listening data. |
+| [podcast-chapter-markers-metadata](skills/podcast-chapter-markers-metadata/SKILL.md) | Create podcast chapter markers with titles, timestamps, and artwork that help listeners navigate long episodes. |
+| [podcast-double-ender-backup-recording](skills/podcast-double-ender-backup-recording/SKILL.md) | Record remote podcast guests locally on both ends and sync the files for studio-quality audio despite call connections. |
+| [podcast-rss-feed-migration-checklist](skills/podcast-rss-feed-migration-checklist/SKILL.md) | Migrate a podcast RSS feed to a new host without losing subscribers, reviews, or episode history. |
+| [rotoscoping-mask-animation](skills/rotoscoping-mask-animation/SKILL.md) | Rotoscoping subjects frame by frame with animated masks, feathering, and edge refinement for compositing. |
+| [spine-2d-skeletal-animation](skills/spine-2d-skeletal-animation/SKILL.md) | Rig and animate 2D characters in Spine with meshes, weights, IK constraints, and game-ready exports. |
+| [squash-and-stretch-timing-charts](skills/squash-and-stretch-timing-charts/SKILL.md) | Apply squash and stretch with volume preservation and timing charts for weight and elasticity. |
+| [substance-painter-texturing-workflow](skills/substance-painter-texturing-workflow/SKILL.md) | Texture PBR assets in Substance Painter with layers, masks, generators, and export presets per engine. |
+| [threejs-custom-shader-materials](skills/threejs-custom-shader-materials/SKILL.md) | Write custom GLSL ShaderMaterials in Three.js with uniforms, varying, and lighting integration trade-offs. |
+| [threejs-environment-lighting-hdri](skills/threejs-environment-lighting-hdri/SKILL.md) | Light Three.js PBR scenes with HDRI environment maps, PMREM, and tone mapping for realistic materials. |
+| [threejs-gltf-loading-optimization](skills/threejs-gltf-loading-optimization/SKILL.md) | Load and optimize glTF/GLB models in Three.js with Draco/meshopt compression, texture resizing, and loading UX. |
+| [threejs-instanced-mesh-performance](skills/threejs-instanced-mesh-performance/SKILL.md) | Render thousands of repeated objects in Three.js with InstancedMesh, per-instance color, and frustum-culling strategy. |
+| [threejs-orbit-controls-touch-ux](skills/threejs-orbit-controls-touch-ux/SKILL.md) | Tune OrbitControls for touch and mouse so 3D viewers feel deliberate, constrained, and accessible. |
+| [threejs-particle-systems-points](skills/threejs-particle-systems-points/SKILL.md) | Build GPU particle systems in Three.js with Points, custom shaders, and soft round sprites. |
+| [threejs-postprocessing-bloom-dof](skills/threejs-postprocessing-bloom-dof/SKILL.md) | Add bloom, depth of field, and color grading passes in Three.js with EffectComposer without tanking frame rate. |
+| [threejs-raycasting-interactive-objects](skills/threejs-raycasting-interactive-objects/SKILL.md) | Build reliable pointer interaction in Three.js with raycasting, hover states, and click-vs-drag discrimination. |
+| [threejs-scroll-driven-3d-scenes](skills/threejs-scroll-driven-3d-scenes/SKILL.md) | Drive Three.js camera and object animation from page scroll with easing, pinning, and performance safeguards. |
+| [threejs-webgpu-renderer-migration](skills/threejs-webgpu-renderer-migration/SKILL.md) | Migrate a Three.js scene from WebGLRenderer to WebGPURenderer with TSL materials and graceful fallback. |
+| [toon-boom-cutout-rigging](skills/toon-boom-cutout-rigging/SKILL.md) | Build cutout character rigs in Toon Boom Harmony with pegs, deformers, and master controllers. |
+| [vr-3d-asset-optimization-quest](skills/vr-3d-asset-optimization-quest/SKILL.md) | Optimize 3D assets for standalone VR headsets with triangle, texture, and draw-call budgets. |
+| [zbrush-sculpting-character-busts](skills/zbrush-sculpting-character-busts/SKILL.md) | Sculpt character busts in ZBrush with primary forms, anatomy, and presentation-ready finishing. |
+
+### Print, packaging & brand design specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [apparel-neck-print-labels](skills/apparel-neck-print-labels/SKILL.md) | Design printed neck labels and size marks that stay soft, legible, and correctly placed inside garments. |
+| [beverage-can-artwork](skills/beverage-can-artwork/SKILL.md) | Wrap beverage can artwork around a cylinder so the design reads from every angle and prints cleanly on metal. |
+| [book-spine-cover-system](skills/book-spine-cover-system/SKILL.md) | Design book covers as a system of front, spine, and back that sells in store and online thumbnails. |
+| [brand-icon-set-design](skills/brand-icon-set-design/SKILL.md) | Design a brand icon set with consistent grids, stroke logic, and metaphors people understand instantly. |
+| [branded-tissue-paper-pattern](skills/branded-tissue-paper-pattern/SKILL.md) | Design branded tissue paper patterns that look intentional at any fold, tear, or wrap angle. |
+| [business-card-print-ready](skills/business-card-print-ready/SKILL.md) | Design business cards that survive trimming, wallet wear, and quick scanning at arm's length. |
+| [candle-label-design](skills/candle-label-design/SKILL.md) | Design candle labels and warning stickers that sell scent and story while meeting burn-safety labeling needs. |
+| [cap-embroidery-layout](skills/cap-embroidery-layout/SKILL.md) | Adapt logos and lettering for cap embroidery within curved panels, stitch limits, and small sizes. |
+| [clear-label-white-ink-design](skills/clear-label-white-ink-design/SKILL.md) | Design clear labels with white ink planning so colors stay vivid on glass, plastic, and dark products. |
+| [cmyk-soft-proofing](skills/cmyk-soft-proofing/SKILL.md) | Soft-proof CMYK print work on screen so colors, blacks, and skin tones survive the press. |
+| [coffee-bag-label-system](skills/coffee-bag-label-system/SKILL.md) | Build a coffee bag label system that distinguishes origins and roasts while keeping shelf recognition. |
+| [cosmetic-container-labels](skills/cosmetic-container-labels/SKILL.md) | Design cosmetic jar and bottle labels that stay legible, compliant, and beautiful on curved wet surfaces. |
+| [custom-lettering-wordmark](skills/custom-lettering-wordmark/SKILL.md) | Draw a custom lettering wordmark that is ownable, legible, and reproducible at any size. |
+| [data-table-typography](skills/data-table-typography/SKILL.md) | Set data tables in reports, menus, and packaging so numbers align, compare, and scan without errors. |
+| [die-cut-sticker-sheet-design](skills/die-cut-sticker-sheet-design/SKILL.md) | Design die-cut sticker sheets where cut lines, spacing, and peelability work for users and printers. |
+| [display-type-kerning](skills/display-type-kerning/SKILL.md) | Kern display headlines and logos letter by letter so large type looks even instead of gappy. |
+| [duotone-print-imagery](skills/duotone-print-imagery/SKILL.md) | Create duotone and tritone print imagery that adds depth and brand color within limited ink budgets. |
+| [editorial-grid-layout-systems](skills/editorial-grid-layout-systems/SKILL.md) | Build editorial grid systems for magazines, reports, and catalogs that keep long documents coherent. |
+| [enamel-pin-artwork-prep](skills/enamel-pin-artwork-prep/SKILL.md) | Prepare enamel pin artwork with metal lines, color fills, and sizes that manufacture cleanly. |
+| [floor-graphic-decal-design](skills/floor-graphic-decal-design/SKILL.md) | Design floor graphics and decals that guide, promote, and survive foot traffic without becoming hazards. |
+| [folding-carton-sleeve-design](skills/folding-carton-sleeve-design/SKILL.md) | Design carton sleeves and belly bands that brand plain boxes while sliding on, stacking, and shipping well. |
+| [greeting-card-print-design](skills/greeting-card-print-design/SKILL.md) | Design greeting cards that read on a rack, fold cleanly, and leave room for a handwritten message. |
+| [insulated-bottle-wrap-design](skills/insulated-bottle-wrap-design/SKILL.md) | Design wraps and prints for insulated bottles that survive curvature, condensation, and daily handling. |
+| [knit-sock-pattern-design](skills/knit-sock-pattern-design/SKILL.md) | Design knitted sock patterns within stitch grids, yarn color limits, and stretch distortion. |
+| [letterpress-print-design](skills/letterpress-print-design/SKILL.md) | Design for letterpress printing where impression, paper, and limited color create the luxury. |
+| [magazine-masthead-design](skills/magazine-masthead-design/SKILL.md) | Design a magazine masthead and cover system that stays recognizable issue after issue. |
+| [mascot-brand-identity](skills/mascot-brand-identity/SKILL.md) | Create a mascot brand identity with poses, expressions, and rules that keep the character consistent everywhere. |
+| [monogram-logo-system](skills/monogram-logo-system/SKILL.md) | Design a monogram logo system from initials that works as avatar, stamp, favicon, and signage. |
+| [mug-wrap-print-design](skills/mug-wrap-print-design/SKILL.md) | Design mug wraps that read in hand and in photos, with the handle gap and curvature planned in. |
+| [multilingual-typography-layout](skills/multilingual-typography-layout/SKILL.md) | Lay out multilingual documents and packaging where scripts, direction, and expansion are planned, not patched. |
+| [notebook-cover-print-design](skills/notebook-cover-print-design/SKILL.md) | Design notebook covers that sell on a shelf and survive bags, desks, and daily handling. |
+| [pantone-color-matching](skills/pantone-color-matching/SKILL.md) | Match brand colors across Pantone, CMYK, RGB, vinyl, thread, and paint without unpleasant surprises. |
+| [qr-code-brand-integration](skills/qr-code-brand-integration/SKILL.md) | Integrate QR codes into packaging and print design so they scan reliably and look intentional. |
+| [restaurant-menu-typography](skills/restaurant-menu-typography/SKILL.md) | Set restaurant menus so guests scan categories, prices, and dietary marks without friction or sticker shock. |
+| [retail-shopping-bag-design](skills/retail-shopping-bag-design/SKILL.md) | Design retail shopping bags that advertise on the street and carry weight without tearing or looking cheap. |
+| [retractable-banner-design](skills/retractable-banner-design/SKILL.md) | Design pull-up banner stands that read top to bottom in a crowded aisle and pack away without damage. |
+| [seamless-pattern-repeat-design](skills/seamless-pattern-repeat-design/SKILL.md) | Create seamless pattern repeats for packaging, textiles, and brand backgrounds that tile invisibly. |
+| [shelf-talker-retail-design](skills/shelf-talker-retail-design/SKILL.md) | Design shelf talkers and wobblers that interrupt shoppers at the exact product they promote. |
+| [shipping-box-brand-design](skills/shipping-box-brand-design/SKILL.md) | Turn plain shipping boxes into branded unboxing moments without blowing the print budget. |
+| [snack-pouch-packaging-design](skills/snack-pouch-packaging-design/SKILL.md) | Design snack pouch packaging that pops on shelf and respects seals, zips, and gussets. |
+| [spot-color-separation](skills/spot-color-separation/SKILL.md) | Prepare spot-color separations for screen print, packaging, and labels where exact ink colors matter. |
+| [storefront-window-lettering](skills/storefront-window-lettering/SKILL.md) | Design shop window lettering and decals that pull passersby in without blocking light or sightlines. |
+| [trade-show-booth-graphics](skills/trade-show-booth-graphics/SKILL.md) | Plan trade show booth graphics as a hierarchy from aisle magnet to close-up conversation support. |
+| [trifold-brochure-layout](skills/trifold-brochure-layout/SKILL.md) | Lay out a six-panel trifold brochure where panel order, folds, and reading flow work in the hand. |
+| [unboxing-insert-design](skills/unboxing-insert-design/SKILL.md) | Design unboxing inserts that thank, instruct, and convert without feeling like junk mail. |
+| [vehicle-wrap-graphics](skills/vehicle-wrap-graphics/SKILL.md) | Design vehicle wraps and livery that stay legible in traffic and survive panels, curves, and door handles. |
+| [wall-calendar-print-layout](skills/wall-calendar-print-layout/SKILL.md) | Lay out wall calendars where date grids, holidays, and imagery stay accurate and legible all year. |
+| [wayfinding-signage-system](skills/wayfinding-signage-system/SKILL.md) | Design a wayfinding signage family that gets strangers to the right door without asking for help. |
+| [wedding-invitation-suite](skills/wedding-invitation-suite/SKILL.md) | Design a wedding invitation suite where typography, paper, and assembly feel considered and information is unmissable. |
+| [wine-bottle-label-design](skills/wine-bottle-label-design/SKILL.md) | Design wine bottle labels that signal region, varietal, and price tier on a crowded shelf. |
+
+### Fiction, comics, screenwriting & publishing specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [animation-script-visual-gag-writing](skills/animation-script-visual-gag-writing/SKILL.md) | Write animation scripts where visual gags, squash-and-stretch logic, and timing are specified for animators. |
+| [autofiction-fact-fiction-boundaries](skills/autofiction-fact-fiction-boundaries/SKILL.md) | Write autofiction that uses lived experience honestly while protecting real people and shaping a narrative arc. |
+| [book-metadata-isbn-cataloging](skills/book-metadata-isbn-cataloging/SKILL.md) | Prepare book metadata and ISBN records so retailers, libraries, and readers can find and catalogue a title correctly. |
+| [book-query-letter-agent-submission](skills/book-query-letter-agent-submission/SKILL.md) | Write a book query letter that hooks an agent with premise, stakes, comparable titles, and professional brevity. |
+| [comic-anthology-editorial-curation](skills/comic-anthology-editorial-curation/SKILL.md) | Curate a comics anthology with a theme, contributor mix, sequencing, and contracts that respect creators. |
+| [comic-page-turn-reveal-design](skills/comic-page-turn-reveal-design/SKILL.md) | Design comic page-turn reveals so the physical turn delivers surprise, scale, or emotional reversal. |
+| [comic-thumbnail-rough-to-clean](skills/comic-thumbnail-rough-to-clean/SKILL.md) | Move comic pages from rough thumbnails to clean art while preserving acting, clarity, and page rhythm. |
+| [cozy-fantasy-low-stakes-conflict](skills/cozy-fantasy-low-stakes-conflict/SKILL.md) | Craft cozy fantasy where small stakes, found family, and sensory comfort still produce a satisfying arc. |
+| [creative-nonfiction-braided-essay](skills/creative-nonfiction-braided-essay/SKILL.md) | Braid a creative nonfiction essay from two or three strands that illuminate each other without forcing a thesis. |
+| [documentary-narration-script-editing](skills/documentary-narration-script-editing/SKILL.md) | Edit documentary narration so voice-over adds context and argument without narrating what viewers already see. |
+| [ekphrastic-poetry-from-artwork](skills/ekphrastic-poetry-from-artwork/SKILL.md) | Write ekphrastic poetry that responds to visual art with argument and imagination rather than mere description. |
+| [epub-accessibility-quality-checks](skills/epub-accessibility-quality-checks/SKILL.md) | Check an EPUB for accessibility, navigation, image descriptions, and reading-order quality across devices. |
+| [food-memoir-recipe-narrative](skills/food-memoir-recipe-narrative/SKILL.md) | Write food memoir where recipes carry family history, migration, and identity instead of interrupting the story. |
+| [found-poetry-source-transformation](skills/found-poetry-source-transformation/SKILL.md) | Transform found text into poetry by selection, erasure, and arrangement while crediting and respecting the source. |
+| [ghazal-couplet-craft](skills/ghazal-couplet-craft/SKILL.md) | Write a ghazal with autonomous couplets, a radif and qafia, and a closing signature that earns its turn. |
+| [gothic-fiction-decay-setting](skills/gothic-fiction-decay-setting/SKILL.md) | Build gothic fiction where a decaying place actively pressures characters and reveals buried guilt. |
+| [graphic-novel-chapter-arc-planning](skills/graphic-novel-chapter-arc-planning/SKILL.md) | Plan graphic novel chapters with visual motifs, page budgets, and arcs that work in both serial and collected form. |
+| [heist-novel-ensemble-planning](skills/heist-novel-ensemble-planning/SKILL.md) | Plan a heist novel with a specialist crew, a layered target, reversals, and a payoff that recontextualises the plan. |
+| [historical-romance-period-accuracy](skills/historical-romance-period-accuracy/SKILL.md) | Write historical romance with period-accurate manners, money, clothing, and courtship constraints that create tension. |
+| [local-newsletter-community-reporting](skills/local-newsletter-community-reporting/SKILL.md) | Report a local newsletter with neighbourhood sources, public records, and service information readers can act on. |
+| [locked-room-mystery-logic](skills/locked-room-mystery-logic/SKILL.md) | Construct a locked-room mystery whose impossible method is fair, physical, and character-driven. |
+| [lyric-essay-fragment-structure](skills/lyric-essay-fragment-structure/SKILL.md) | Structure a lyric essay in fragments that accumulate meaning through image, white space, and recurrence. |
+| [magical-realism-everyday-wonder](skills/magical-realism-everyday-wonder/SKILL.md) | Write magical realism where one impossible element is treated as ordinary and illuminates a real community. |
+| [manga-action-scene-choreography](skills/manga-action-scene-choreography/SKILL.md) | Choreograph manga action scenes with clear geography, impact frames, and speed that readers can follow. |
+| [monologue-audition-piece-writing](skills/monologue-audition-piece-writing/SKILL.md) | Write an audition monologue with a clear objective, a turn, and actable beats inside two minutes. |
+| [newsletter-archive-evergreen-repurposing](skills/newsletter-archive-evergreen-repurposing/SKILL.md) | Repurpose a newsletter archive into evergreen guides, collections, and onboarding paths without spamming readers. |
+| [newsletter-reader-survey-feedback](skills/newsletter-reader-survey-feedback/SKILL.md) | Run a newsletter reader survey that yields decisions about topics, format, and pricing instead of vanity data. |
+| [newsletter-sponsorship-rate-card](skills/newsletter-sponsorship-rate-card/SKILL.md) | Build a newsletter sponsorship rate card with audience data, placements, pricing, and editorial boundaries. |
+| [newsletter-subject-line-testing](skills/newsletter-subject-line-testing/SKILL.md) | Test newsletter subject lines with controlled variables, adequate samples, and metrics beyond open rate. |
+| [newsletter-welcome-sequence-design](skills/newsletter-welcome-sequence-design/SKILL.md) | Design a newsletter welcome sequence that orients new subscribers, delivers best work, and invites a first reply. |
+| [newspaper-strip-daily-gag-writing](skills/newspaper-strip-daily-gag-writing/SKILL.md) | Write daily newspaper-style comic strips with a setup, escalation, and final-panel punch that works at small size. |
+| [niche-b2b-newsletter-briefing-format](skills/niche-b2b-newsletter-briefing-format/SKILL.md) | Format a niche B2B newsletter briefing that busy professionals can scan, trust, and forward to colleagues. |
+| [noir-detective-voice-writing](skills/noir-detective-voice-writing/SKILL.md) | Write a hard-boiled detective narrator whose metaphors, moral code, and blind spots drive the investigation. |
+| [nonfiction-book-proposal-package](skills/nonfiction-book-proposal-package/SKILL.md) | Build a nonfiction book proposal with overview, audience, comparable titles, chapter outline, and sample chapters. |
+| [paid-newsletter-value-proposition](skills/paid-newsletter-value-proposition/SKILL.md) | Define a paid newsletter value proposition with a clear reader, promise, cadence, and reason to pay now. |
+| [podcast-fiction-episode-scripting](skills/podcast-fiction-episode-scripting/SKILL.md) | Script a fiction podcast episode with audio-first scenes, distinct voices, and sound cues that carry the story. |
+| [print-on-demand-paperback-proofing](skills/print-on-demand-paperback-proofing/SKILL.md) | Proof a print-on-demand paperback for trim, margins, image resolution, and binding before readers order copies. |
+| [romantasy-power-romance-balance](skills/romantasy-power-romance-balance/SKILL.md) | Balance romantasy so the love story and the power struggle change each other in every act. |
+| [series-bible-continuity-tracking](skills/series-bible-continuity-tracking/SKILL.md) | Maintain a series bible tracking characters, timelines, world rules, and promises across books or seasons. |
+| [sestina-endword-rotation](skills/sestina-endword-rotation/SKILL.md) | Write a sestina by choosing six end-words that can rotate through thirty-nine lines without exhausting their meanings. |
+| [short-film-ten-minute-script](skills/short-film-ten-minute-script/SKILL.md) | Write a ten-minute short film script with one location, a visual turning point, and an ending that reframes the opening. |
+| [silent-comic-visual-narration](skills/silent-comic-visual-narration/SKILL.md) | Tell a silent comic story through gesture, staging, and panel rhythm without dialogue or captions. |
+| [sitcom-pilot-ensemble-setup](skills/sitcom-pilot-ensemble-setup/SKILL.md) | Write a sitcom pilot that establishes an ensemble, a comic premise engine, and relationships worth returning to. |
+| [slipstream-fiction-genre-blending](skills/slipstream-fiction-genre-blending/SKILL.md) | Blend slipstream fiction genres so the strangeness unsettles reality without collapsing into incoherence. |
+| [solarpunk-optimistic-futures](skills/solarpunk-optimistic-futures/SKILL.md) | Write solarpunk futures where hopeful technology, repair culture, and community governance create real conflict. |
+| [space-opera-fleet-politics](skills/space-opera-fleet-politics/SKILL.md) | Design space-opera fleet politics where logistics, ranks, and rival houses shape battles and betrayals. |
+| [stage-play-two-hander-structure](skills/stage-play-two-hander-structure/SKILL.md) | Structure a two-hander stage play where two actors, one space, and shifting power sustain a full evening. |
+| [tv-episode-cold-open-teaser](skills/tv-episode-cold-open-teaser/SKILL.md) | Write a television cold open that hooks viewers, states the episode's problem, and earns the title sequence. |
+| [villanelle-refrain-engineering](skills/villanelle-refrain-engineering/SKILL.md) | Engineer a villanelle whose two refrains change meaning across nineteen lines instead of merely repeating. |
+| [webcomic-update-schedule-sustainability](skills/webcomic-update-schedule-sustainability/SKILL.md) | Build a sustainable webcomic update schedule that protects quality, health, and reader trust over years. |
+
+### Indonesian UMKM & local service business specialties (50)
+
+| Skill | What it does |
+|---|---|
+| [agen-gas-lpg-resmi-layanan](skills/agen-gas-lpg-resmi-layanan/SKILL.md) | Run an authorized LPG agent or sub-agent service with correct subsidized-gas allocation, cylinder safety checks, and clear queues. |
+| [agen-perbankan-laku-pandai-layanan](skills/agen-perbankan-laku-pandai-layanan/SKILL.md) | Serve as a branchless banking agent with customer privacy, PIN safety, cash limits, and daily settlement. |
+| [agen-ppob-pulsa-token-listrik](skills/agen-ppob-pulsa-token-listrik/SKILL.md) | Operate a PPOB counter for pulsa, electricity tokens, and bill payments with balance control and proof-of-payment discipline. |
+| [antar-jemput-sekolah-berlangganan](skills/antar-jemput-sekolah-berlangganan/SKILL.md) | Run a school shuttle subscription with fixed routes, child handover rules, and parent communication. |
+| [anyaman-bambu-kerajinan-jual](skills/anyaman-bambu-kerajinan-jual/SKILL.md) | Sell woven bamboo crafts with material treatment, consistent sizing, and buyer-specific designs. |
+| [ayam-petelur-skala-rumahan](skills/ayam-petelur-skala-rumahan/SKILL.md) | Raise a small laying-hen flock for egg sales with feed conversion tracking and flock health routines. |
+| [beras-kemasan-merek-sendiri-umkm](skills/beras-kemasan-merek-sendiri-umkm/SKILL.md) | Pack rice under your own small brand with consistent quality, accurate net weight, and shop-ready labels. |
+| [bibit-buah-pekarangan-jual](skills/bibit-buah-pekarangan-jual/SKILL.md) | Propagate and sell fruit seedlings with true-to-type grafting, hardening, and planting guidance. |
+| [bimbel-rumahan-sd-smp](skills/bimbel-rumahan-sd-smp/SKILL.md) | Run a home tutoring center for elementary and junior-high students with diagnostics, parent reports, and class limits. |
+| [bordir-logo-seragam-komputer](skills/bordir-logo-seragam-komputer/SKILL.md) | Offer computerized logo embroidery with digitizing approval, stitch-count pricing, and garment handling care. |
+| [buku-kasbon-piutang-warung](skills/buku-kasbon-piutang-warung/SKILL.md) | Manage warung customer credit with a clear kasbon book, limits, and kind but firm collection. |
+| [distributor-snack-titip-warung](skills/distributor-snack-titip-warung/SKILL.md) | Place packaged snacks in small shops on consignment with visit cycles, stale-stock rotation, and honest settlement. |
+| [foto-wisuda-keluarga-layanan](skills/foto-wisuda-keluarga-layanan/SKILL.md) | Offer graduation family photo sessions with shot lists, delivery timelines, and print or file packages. |
+| [grosir-sembako-rute-kunjungan-warung](skills/grosir-sembako-rute-kunjungan-warung/SKILL.md) | Supply small shops on a fixed sembako route with order books, credit limits, and expiry control. |
+| [grosir-telur-ayam-sortir-kemasan](skills/grosir-telur-ayam-sortir-kemasan/SKILL.md) | Sort, grade, and pack eggs for wholesale buyers with breakage control and daily price updates. |
+| [henna-pengantin-jasa-lokal](skills/henna-pengantin-jasa-lokal/SKILL.md) | Provide bridal henna services with design references, natural paste safety, and drying-time instructions. |
+| [hidroponik-sayur-jual-lokal](skills/hidroponik-sayur-jual-lokal/SKILL.md) | Sell hydroponic greens locally with nutrient discipline, harvest scheduling, and restaurant or household buyers. |
+| [internet-rt-rw-kemitraan-legal](skills/internet-rt-rw-kemitraan-legal/SKILL.md) | Build neighborhood internet service through a legal ISP partnership with fair-use pricing and support SOPs. |
+| [jamur-tiram-rumahan-pemasaran](skills/jamur-tiram-rumahan-pemasaran/SKILL.md) | Grow oyster mushrooms at home with sterile baglog handling, humidity control, and same-day buyers. |
+| [jasa-giling-padi-keliling](skills/jasa-giling-padi-keliling/SKILL.md) | Offer mobile rice milling to farmers with transparent rendemen, queue scheduling, and machine maintenance. |
+| [jasa-pindahan-pickup-lokal](skills/jasa-pindahan-pickup-lokal/SKILL.md) | Move household goods locally with inventory lists, packing options, and damage responsibility agreed upfront. |
+| [kasir-shift-serah-terima-kas](skills/kasir-shift-serah-terima-kas/SKILL.md) | Hand over cashier shifts with counted cash, payment-method reconciliation, and signed variance notes. |
+| [katering-harian-anak-kos-karyawan](skills/katering-harian-anak-kos-karyawan/SKILL.md) | Run a daily meal subscription for boarding-house residents and workers with rotating menus, prepaid balances, and low waste. |
+| [katering-nasi-box-kantor](skills/katering-nasi-box-kantor/SKILL.md) | Plan, cost, and deliver office rice-box catering orders with consistent portions, food safety, and on-time handover. |
+| [kios-tani-pupuk-obat-tanaman](skills/kios-tani-pupuk-obat-tanaman/SKILL.md) | Run a farm-input kiosk selling fertilizer and crop protection with label guidance and safe storage. |
+| [kompos-kotoran-ternak-kemasan](skills/kompos-kotoran-ternak-kemasan/SKILL.md) | Turn livestock manure into packaged compost with maturity testing, odor control, and honest nutrient claims. |
+| [konsinyasi-titip-jual-toko-lokal](skills/konsinyasi-titip-jual-toko-lokal/SKILL.md) | Place products on consignment in local shops with written terms, stock cards, and settlement discipline. |
+| [konveksi-seragam-sekolah-kantor](skills/konveksi-seragam-sekolah-kantor/SKILL.md) | Produce school and office uniforms in batches with size charts, fabric approval, and deadline control. |
+| [kurir-motor-antar-paket-sekota](skills/kurir-motor-antar-paket-sekota/SKILL.md) | Run a same-city motorcycle courier service with zone pricing, package proof, and fragile-item rules. |
+| [label-pangan-rumahan-pirt](skills/label-pangan-rumahan-pirt/SKILL.md) | Prepare home-food labels and PIRT or related permits with ingredient honesty and batch traceability. |
+| [lapak-buah-musiman-pinggir-jalan](skills/lapak-buah-musiman-pinggir-jalan/SKILL.md) | Sell seasonal fruit from a roadside stall with ripeness grading, honest scales, and fast markdowns. |
+| [lapak-sayur-pasar-pagi](skills/lapak-sayur-pasar-pagi/SKILL.md) | Run a morning vegetable stall with subuh buying, trimming loss control, and same-day sell-through pricing. |
+| [lele-kolam-terpal-panen-jual](skills/lele-kolam-terpal-panen-jual/SKILL.md) | Grow catfish in tarpaulin ponds with stocking density control, feed records, and harvest buyers lined up early. |
+| [les-musik-rumahan-anak](skills/les-musik-rumahan-anak/SKILL.md) | Teach home music lessons for children with practice plans, instrument readiness, and parent progress updates. |
+| [mua-pengantin-paket-lokal](skills/mua-pengantin-paket-lokal/SKILL.md) | Offer bridal makeup packages with trial sessions, hygiene, timeline, and touch-up kit clarity. |
+| [negosiasi-sewa-kios-ruko](skills/negosiasi-sewa-kios-ruko/SKILL.md) | Negotiate shop and kiosk rent with location value checks, contract clauses, and total occupancy cost. |
+| [pasang-cctv-rumah-toko](skills/pasang-cctv-rumah-toko/SKILL.md) | Install CCTV for homes and shops with camera placement, storage sizing, and privacy-respecting angles. |
+| [photobooth-sewa-acara-lokal](skills/photobooth-sewa-acara-lokal/SKILL.md) | Rent a photobooth for local events with template design, print supplies, attendant, and queue flow. |
+| [produksi-hijab-rumahan-jahit](skills/produksi-hijab-rumahan-jahit/SKILL.md) | Produce hijabs at home with fabric consistency, neat hemming, size variants, and reseller-ready packing. |
+| [qris-warung-rekonsiliasi-harian](skills/qris-warung-rekonsiliasi-harian/SKILL.md) | Accept QRIS at a warung with correct merchant setup, daily settlement checks, and scam-proof confirmation. |
+| [rental-mobil-lokal-driver-lepas-kunci](skills/rental-mobil-lokal-driver-lepas-kunci/SKILL.md) | Rent cars locally with or without driver using identity checks, condition photos, fuel rules, and clear damage terms. |
+| [rental-playstation-game-center](skills/rental-playstation-game-center/SKILL.md) | Operate a PlayStation rental or game center with hourly pricing, controller care, and age-appropriate game rules. |
+| [rental-sound-system-acara-kecil](skills/rental-sound-system-acara-kecil/SKILL.md) | Rent small-event sound systems with venue power checks, operator options, and backup cables and microphones. |
+| [servis-tv-audio-elektronik-rumahan](skills/servis-tv-audio-elektronik-rumahan/SKILL.md) | Repair TVs and home audio with diagnostic fees, spare-part approval, and warranty terms in writing. |
+| [sewa-kostum-adat-sanggar](skills/sewa-kostum-adat-sanggar/SKILL.md) | Rent traditional costumes from a sanggar with sizing, cleaning, deposit, and cultural accuracy notes. |
+| [sewa-traktor-jasa-olah-lahan](skills/sewa-traktor-jasa-olah-lahan/SKILL.md) | Rent tractor services for land preparation with per-hectare pricing, operator skill, and fuel accounting. |
+| [souvenir-pernikahan-produksi-lokal](skills/souvenir-pernikahan-produksi-lokal/SKILL.md) | Make wedding souvenirs locally with sample approval, name-date accuracy, and bulk packing deadlines. |
+| [stok-opname-bulanan-toko-kecil](skills/stok-opname-bulanan-toko-kecil/SKILL.md) | Run monthly stock counts in a small shop with blind counts, variance investigation, and expiry checks. |
+| [usaha-es-batu-kristal-distribusi](skills/usaha-es-batu-kristal-distribusi/SKILL.md) | Operate a crystal ice cube distribution route with hygienic handling, melt-loss control, and reseller pricing tiers. |
+| [warnet-komputer-sewa-jam](skills/warnet-komputer-sewa-jam/SKILL.md) | Run an internet cafe with hourly billing, PC maintenance, and safe browsing rules for students and workers. |
