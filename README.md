@@ -1,6 +1,6 @@
 # TRASH Skills
 
-250 practical agent skills for game development, vertical video, design,
+500 practical agent skills for game development, vertical video, design,
 small-business marketing, coding, AI, defensive security, writing, 3D,
 and everyday creator life — written as original playbooks by
 TRASHNEVERDIE COMPANY.
@@ -31,7 +31,7 @@ Adjust the destination to your agent's configured skills directory
 Restart the agent or reload skills, then invoke a skill by name or let the
 agent pick it up from its description.
 
-## The 250 skills
+## The 500 skills
 
 ### Roblox game development (34)
 
@@ -332,6 +332,306 @@ agent pick it up from its description.
 | [analytics-dashboard](skills/analytics-dashboard/SKILL.md) | Build a simple analytics dashboard sheet to track content and business metrics without overwhelm. |
 | [automation-no-code](skills/automation-no-code/SKILL.md) | Automate forms, sheets, and notifications with no-code tools while keeping data safe. |
 | [customer-feedback-surveys](skills/customer-feedback-surveys/SKILL.md) | Create short customer surveys that people actually finish and that lead to useful changes. |
+
+### Roblox systems & genres (25)
+
+| Skill | What it does |
+|---|---|
+| [roblox-tower-defense-design](skills/roblox-tower-defense-design/SKILL.md) | Design a balanced tower defense game for your own Roblox Studio experience with paths, waves, towers, and economy. |
+| [roblox-horror-game-design](skills/roblox-horror-game-design/SKILL.md) | Design a tense, fair horror experience in your own Roblox Studio game using lighting, sound, pacing, and monster AI. |
+| [roblox-racing-game-design](skills/roblox-racing-game-design/SKILL.md) | Design arcade racing for your own Roblox Studio game with tracks, checkpoints, laps, and fair vehicle handling. |
+| [roblox-fighting-game-design](skills/roblox-fighting-game-design/SKILL.md) | Design fair, readable fighting combat for your own Roblox Studio game with combos, blocking, and server validation. |
+| [roblox-pet-system](skills/roblox-pet-system/SKILL.md) | Build a pet system for your own Roblox Studio game with hatching, equipping, following, and stat bonuses. |
+| [roblox-trading-system-design](skills/roblox-trading-system-design/SKILL.md) | Design a safe player-to-player trading system for your own Roblox Studio game with confirmation and anti-scam flow. |
+| [roblox-daily-rewards](skills/roblox-daily-rewards/SKILL.md) | Implement daily login rewards for your own Roblox Studio game with streaks, server time, and safe claiming. |
+| [roblox-leaderboards](skills/roblox-leaderboards/SKILL.md) | Build in-game and global leaderboards for your own Roblox Studio game using OrderedDataStores safely. |
+| [roblox-matchmaking](skills/roblox-matchmaking/SKILL.md) | Design matchmaking and lobby flow for your own Roblox Studio game, including parties and skill ranges. |
+| [roblox-procedural-generation](skills/roblox-procedural-generation/SKILL.md) | Generate levels, maps, or loot procedurally in your own Roblox Studio game with seeds and validation. |
+| [roblox-weather-system](skills/roblox-weather-system/SKILL.md) | Build a weather system for your own Roblox Studio game with rain, fog, storms, and gameplay effects. |
+| [roblox-day-night-cycle](skills/roblox-day-night-cycle/SKILL.md) | Implement a day-night cycle for your own Roblox Studio game with sun, moon, lighting, and time-based events. |
+| [roblox-vehicle-system](skills/roblox-vehicle-system/SKILL.md) | Build drivable vehicles for your own Roblox Studio game with seats, physics, spawning, and ownership checks. |
+| [roblox-building-system](skills/roblox-building-system/SKILL.md) | Build a player building system for your own Roblox Studio game with placement, snapping, and save/load. |
+| [roblox-crafting-system](skills/roblox-crafting-system/SKILL.md) | Design a crafting system for your own Roblox Studio game with recipes, stations, and inventory validation. |
+| [roblox-farming-system](skills/roblox-farming-system/SKILL.md) | Build a farming system for your own Roblox Studio game with plots, growth stages, watering, and harvesting. |
+| [roblox-fishing-system](skills/roblox-fishing-system/SKILL.md) | Build a fishing system for your own Roblox Studio game with casting, timing minigame, and loot tables. |
+| [roblox-dialogue-system](skills/roblox-dialogue-system/SKILL.md) | Build an NPC dialogue system for your own Roblox Studio game with branching choices, quests, and localization hooks. |
+| [roblox-cutscene-camera](skills/roblox-cutscene-camera/SKILL.md) | Create cutscene camera sequences for your own Roblox Studio game with tweens, skipping, and player control handoff. |
+| [roblox-mobile-controls](skills/roblox-mobile-controls/SKILL.md) | Design mobile controls and UI for your own Roblox Studio game that work on small touchscreens. |
+| [roblox-controller-support](skills/roblox-controller-support/SKILL.md) | Add gamepad/controller support to your own Roblox Studio game with focus navigation and sensible bindings. |
+| [roblox-localization](skills/roblox-localization/SKILL.md) | Localize your own Roblox Studio game with translation tables, locale-aware UI, and testing. |
+| [roblox-accessibility-settings](skills/roblox-accessibility-settings/SKILL.md) | Add accessibility settings to your own Roblox Studio game for vision, motion, audio, and input needs. |
+| [roblox-group-management](skills/roblox-group-management/SKILL.md) | Manage a Roblox group/community for your own game with roles, permissions, and safe moderation practices. |
+| [roblox-creator-store-assets](skills/roblox-creator-store-assets/SKILL.md) | Create, publish, and use Creator Store assets for your own Roblox Studio game safely and legally. |
+
+### Game development beyond Roblox (25)
+
+| Skill | What it does |
+|---|---|
+| [unity-game-basics](skills/unity-game-basics/SKILL.md) | Build a small, playable Unity game with clean scenes, prefabs, input, and a working build. |
+| [unity-2d-platformer](skills/unity-2d-platformer/SKILL.md) | Create a responsive Unity 2D platformer with tight movement, tilemaps, enemies, and checkpoints. |
+| [unity-ui-basics](skills/unity-ui-basics/SKILL.md) | Build readable, scalable Unity UI with Canvas, anchors, prefabs, and accessible controls. |
+| [godot-game-basics](skills/godot-game-basics/SKILL.md) | Build a complete small game in Godot with scenes, nodes, signals, and exported builds. |
+| [godot-2d-game](skills/godot-2d-game/SKILL.md) | Make a polished Godot 2D game with TileMapLayer levels, sprites, physics, and camera work. |
+| [unreal-blueprint-basics](skills/unreal-blueprint-basics/SKILL.md) | Prototype Unreal Engine gameplay with Blueprints, components, events, and clean graph organisation. |
+| [minecraft-mod-basics](skills/minecraft-mod-basics/SKILL.md) | Create a Minecraft mod for your own game or server with items, blocks, and recipes using a mod loader. |
+| [minecraft-datapack-basics](skills/minecraft-datapack-basics/SKILL.md) | Build a Minecraft data pack with recipes, loot tables, advancements, and functions using JSON and commands. |
+| [minecraft-world-building](skills/minecraft-world-building/SKILL.md) | Design and build Minecraft worlds, bases, and adventure maps with planning, palettes, and playtesting. |
+| [game-design-document](skills/game-design-document/SKILL.md) | Write a concise game design document that a small team can actually build from. |
+| [game-prototyping](skills/game-prototyping/SKILL.md) | Prototype game ideas fast to test fun before investing in art, content, or full systems. |
+| [game-juice-polish](skills/game-juice-polish/SKILL.md) | Add game feel and polish through feedback, timing, particles, sound, and screen effects without hurting clarity. |
+| [enemy-ai-design](skills/enemy-ai-design/SKILL.md) | Design readable, fair enemy AI with states, perception, and behaviours that create interesting decisions. |
+| [boss-fight-design](skills/boss-fight-design/SKILL.md) | Design memorable boss fights with phases, telegraphs, arenas, and fair difficulty curves. |
+| [puzzle-game-design](skills/puzzle-game-design/SKILL.md) | Design puzzle games with clear rules, escalating insight, and levels that teach through play. |
+| [roguelike-design](skills/roguelike-design/SKILL.md) | Design roguelike and roguelite runs with procedural variety, meaningful choices, and meta-progression. |
+| [idle-game-design](skills/idle-game-design/SKILL.md) | Design idle and incremental games with satisfying growth curves, prestige loops, and honest monetisation. |
+| [multiplayer-game-design](skills/multiplayer-game-design/SKILL.md) | Design multiplayer games with clear roles, fair matchmaking, anti-griefing, and network-aware mechanics. |
+| [game-economy-design](skills/game-economy-design/SKILL.md) | Design balanced game economies with sources, sinks, currencies, and progression pacing. |
+| [game-tutorial-design](skills/game-tutorial-design/SKILL.md) | Design tutorials that teach through play with pacing, practice spaces, and minimal text. |
+| [game-save-system](skills/game-save-system/SKILL.md) | Implement reliable game saves with versioning, corruption protection, and cloud-ready design. |
+| [procedural-level-design](skills/procedural-level-design/SKILL.md) | Generate procedural levels that are always solvable, varied, and tuned with constraints and validation. |
+| [shader-basics](skills/shader-basics/SKILL.md) | Write beginner shaders for colour, lighting, and effects in Unity, Godot, or GLSL with performance in mind. |
+| [sprite-animation](skills/sprite-animation/SKILL.md) | Create expressive 2D sprite animation with timing, keyframes, and clean sprite sheet workflows. |
+| [game-audio-implementation](skills/game-audio-implementation/SKILL.md) | Implement game audio with buses, spatialisation, adaptive music, and performance-safe playback. |
+
+### Web, mobile, data & AI development (25)
+
+| Skill | What it does |
+|---|---|
+| [react-basics](skills/react-basics/SKILL.md) | Build maintainable React interfaces with components, props, state, effects, and forms. |
+| [nextjs-basics](skills/nextjs-basics/SKILL.md) | Build full-stack Next.js apps with the App Router, server components, data fetching, and route handlers. |
+| [vue-basics](skills/vue-basics/SKILL.md) | Build Vue 3 applications with the Composition API, reactivity, components, and routing. |
+| [tailwind-css-workflow](skills/tailwind-css-workflow/SKILL.md) | Style interfaces consistently with Tailwind utilities, design tokens, and responsive patterns. |
+| [typescript-basics](skills/typescript-basics/SKILL.md) | Add practical TypeScript types to JavaScript projects without over-engineering the type system. |
+| [nodejs-api-building](skills/nodejs-api-building/SKILL.md) | Design and build reliable Node.js HTTP APIs with validation, auth, logging, and tests. |
+| [express-api-basics](skills/express-api-basics/SKILL.md) | Build Express APIs with routing, middleware, validation, and centralised error handling. |
+| [postgresql-basics](skills/postgresql-basics/SKILL.md) | Model data and write safe, indexed queries in PostgreSQL with migrations and transactions. |
+| [mongodb-basics](skills/mongodb-basics/SKILL.md) | Model documents, query, index, and aggregate data in MongoDB without common schema traps. |
+| [firebase-basics](skills/firebase-basics/SKILL.md) | Build apps with Firebase Auth, Firestore, Storage, and security rules that protect user data. |
+| [supabase-basics](skills/supabase-basics/SKILL.md) | Build apps on Supabase with Postgres, Auth, Row Level Security, Storage, and realtime. |
+| [docker-basics](skills/docker-basics/SKILL.md) | Containerise applications with small, secure Dockerfiles and Docker Compose for local development. |
+| [linux-server-basics](skills/linux-server-basics/SKILL.md) | Set up and operate a Linux server safely with users, SSH, firewall, services, and updates. |
+| [rest-api-testing](skills/rest-api-testing/SKILL.md) | Test REST APIs systematically for status codes, schemas, auth, and edge cases. |
+| [graphql-basics](skills/graphql-basics/SKILL.md) | Design GraphQL schemas, resolvers, and clients while avoiding N+1 queries and auth leaks. |
+| [websocket-apps](skills/websocket-apps/SKILL.md) | Build realtime features with WebSockets covering auth, rooms, reconnection, and scaling. |
+| [pwa-building](skills/pwa-building/SKILL.md) | Turn a web app into an installable, offline-capable Progressive Web App. |
+| [flutter-app-basics](skills/flutter-app-basics/SKILL.md) | Build Flutter apps with widgets, state management, navigation, and API integration. |
+| [react-native-basics](skills/react-native-basics/SKILL.md) | Build React Native apps with navigation, native components, and API data handling. |
+| [kotlin-android-basics](skills/kotlin-android-basics/SKILL.md) | Build native Android apps in Kotlin with Jetpack Compose, ViewModels, and coroutines. |
+| [data-analysis-python](skills/data-analysis-python/SKILL.md) | Analyse tabular data in Python with pandas, from cleaning and exploration to reproducible reports. |
+| [data-visualization](skills/data-visualization/SKILL.md) | Choose and build clear, honest charts that answer a specific question for a specific audience. |
+| [machine-learning-basics](skills/machine-learning-basics/SKILL.md) | Build and evaluate a first machine learning model with clean data splits and honest metrics. |
+| [llm-app-building](skills/llm-app-building/SKILL.md) | Build reliable LLM-powered features with structured outputs, guardrails, and evaluation. |
+| [rag-chatbot-basics](skills/rag-chatbot-basics/SKILL.md) | Build a retrieval-augmented chatbot that answers from your documents with citations. |
+
+### Video, photo & audio production (25)
+
+| Skill | What it does |
+|---|---|
+| [youtube-longform-strategy](skills/youtube-longform-strategy/SKILL.md) | Plan long-form YouTube videos around a clear promise, structured chapters, and honest packaging that earns sustained watch time. |
+| [youtube-retention-editing](skills/youtube-retention-editing/SKILL.md) | Edit YouTube videos to hold attention with tight pacing, open loops, and visual variety while keeping the content honest and clear. |
+| [tiktok-live-selling](skills/tiktok-live-selling/SKILL.md) | Run honest TikTok Shop livestreams that demonstrate products clearly, answer questions, and convert viewers without misleading claims or fake urgency. |
+| [instagram-story-strategy](skills/instagram-story-strategy/SKILL.md) | Plan Instagram Stories that build daily trust and conversation with polls, behind-the-scenes moments, and honest calls to action. |
+| [shorts-series-planning](skills/shorts-series-planning/SKILL.md) | Plan a repeatable short-form video series with a clear format, episode hooks, and a sustainable production batch workflow. |
+| [video-b-roll-planning](skills/video-b-roll-planning/SKILL.md) | Plan and shoot B-roll that covers edits, proves claims, and makes videos feel complete instead of like a single talking shot. |
+| [drone-video-basics](skills/drone-video-basics/SKILL.md) | Shoot safe, legal, and cinematic beginner drone video by checking local regulations, planning shots, and flying conservatively. |
+| [product-video-demo](skills/product-video-demo/SKILL.md) | Create product demo videos that show real use, honest strengths and limits, and clear buying information. |
+| [unboxing-video](skills/unboxing-video/SKILL.md) | Film unboxing videos that document packaging, contents, first impressions, and honest setup without hype or hidden sponsorship. |
+| [tutorial-video-making](skills/tutorial-video-making/SKILL.md) | Make clear tutorial videos with a defined outcome, visible steps, common mistakes, and a recap viewers can follow along with. |
+| [documentary-short-making](skills/documentary-short-making/SKILL.md) | Make a short documentary with a focused subject, ethical interviewing, verifiable facts, and a clear narrative arc in under 20 minutes. |
+| [music-video-editing](skills/music-video-editing/SKILL.md) | Edit music videos that cut on the beat, match performance energy, and use only music and footage you have rights to publish. |
+| [lyric-video-making](skills/lyric-video-making/SKILL.md) | Create lyric videos with accurate, readable, well-timed text and licensed music, styled to match the song without distracting from it. |
+| [anime-edit-style](skills/anime-edit-style/SKILL.md) | Create anime-style edits using your own or licensed artwork and footage, with beat-synced cuts, effects, and respect for copyright. |
+| [photo-product-styling](skills/photo-product-styling/SKILL.md) | Style product photos with clean backgrounds, honest colour, props that add context, and consistent sets for shops and social media. |
+| [portrait-photography-basics](skills/portrait-photography-basics/SKILL.md) | Take flattering, natural portraits by managing light, background, posing direction, and consent, with simple gear. |
+| [street-photography-basics](skills/street-photography-basics/SKILL.md) | Practise street photography ethically and legally, capturing candid public life with composition, timing, and respect for subjects. |
+| [food-photography-basics](skills/food-photography-basics/SKILL.md) | Photograph food appetisingly and honestly with natural light, thoughtful styling, and angles that match the dish. |
+| [photo-backup-workflow](skills/photo-backup-workflow/SKILL.md) | Back up photos with a simple 3-2-1 workflow, consistent naming, and verified restores so a lost device never means lost memories. |
+| [lightroom-editing-basics](skills/lightroom-editing-basics/SKILL.md) | Edit photos in Lightroom with a repeatable workflow: cull, correct exposure and colour, local adjustments, and honest export settings. |
+| [audiobook-recording](skills/audiobook-recording/SKILL.md) | Record clear, consistent audiobook narration with a treated space, steady performance, and chapter files that meet platform specs. |
+| [podcast-interviewing](skills/podcast-interviewing/SKILL.md) | Prepare and conduct podcast interviews that draw out specific stories, respect guests, and produce clean, editable audio. |
+| [music-mixing-vocals](skills/music-mixing-vocals/SKILL.md) | Mix vocals to sit clearly in a track with gain staging, EQ, compression, de-essing, and space effects that serve the song. |
+| [sound-design-game](skills/sound-design-game/SKILL.md) | Design game sound effects and ambiences that give clear feedback, fit the art style, and are made from owned or licensed sources. |
+| [voice-acting-basics](skills/voice-acting-basics/SKILL.md) | Build voice acting fundamentals: breath, articulation, character choices, home recording, and honest audition practice. |
+
+### Design specialties (25)
+
+| Skill | What it does |
+|---|---|
+| [figma-workflow](skills/figma-workflow/SKILL.md) | Organize Figma files, components, variables, and handoff so a team can find, reuse, and ship designs without chaos. |
+| [figma-prototyping](skills/figma-prototyping/SKILL.md) | Build clickable Figma prototypes with clear flows, transitions, overlays, and testable interactions. |
+| [wireframing-basics](skills/wireframing-basics/SKILL.md) | Create low-fidelity wireframes that settle layout, hierarchy, and content priority before visual design begins. |
+| [user-research-basics](skills/user-research-basics/SKILL.md) | Plan lightweight user research with interviews, surveys, and synthesis that produces decisions instead of opinions. |
+| [usability-testing](skills/usability-testing/SKILL.md) | Run moderated and unmoderated usability tests that reveal where real users succeed, hesitate, or fail. |
+| [design-portfolio](skills/design-portfolio/SKILL.md) | Build a design portfolio with focused case studies that show process, decisions, and measurable outcomes. |
+| [brand-guidelines-writing](skills/brand-guidelines-writing/SKILL.md) | Write practical brand guidelines covering logo, color, type, voice, and usage rules people will actually follow. |
+| [mascot-design](skills/mascot-design/SKILL.md) | Design an original mascot character with a clear silhouette, expression set, and usable brand poses. |
+| [sticker-design](skills/sticker-design/SKILL.md) | Design print-ready and chat-ready stickers with bold shapes, safe margins, and correct cut lines. |
+| [tshirt-design](skills/tshirt-design/SKILL.md) | Create original T-shirt graphics sized, colored, and exported correctly for screen print, DTG, or vinyl. |
+| [book-cover-design](skills/book-cover-design/SKILL.md) | Design a book cover that sells the genre at thumbnail size and prints correctly with spine and back cover. |
+| [album-cover-design](skills/album-cover-design/SKILL.md) | Design square album artwork that reads at streaming thumbnail size and holds up in print. |
+| [infographic-design](skills/infographic-design/SKILL.md) | Turn data into a clear infographic with honest charts, strong hierarchy, and readable labels. |
+| [presentation-slide-design](skills/presentation-slide-design/SKILL.md) | Design presentation slides with one message per slide, readable type, and visuals that support the speaker. |
+| [social-media-template-kit](skills/social-media-template-kit/SKILL.md) | Build a reusable social media template kit with consistent layouts for posts, stories, and covers. |
+| [email-template-design](skills/email-template-design/SKILL.md) | Design responsive email templates that render across clients, load fast, and drive one clear action. |
+| [app-icon-design](skills/app-icon-design/SKILL.md) | Design an app icon that is recognizable at tiny sizes and distinct in crowded home screens and stores. |
+| [web-banner-ads-design](skills/web-banner-ads-design/SKILL.md) | Design web banner ads in standard sizes with a clear offer, readable type, and fast-loading files. |
+| [menu-design-restaurant](skills/menu-design-restaurant/SKILL.md) | Design a restaurant menu that is easy to scan, guides profitable choices, and prints cleanly. |
+| [signage-design](skills/signage-design/SKILL.md) | Design signs that people can read at distance, in motion, and in real lighting conditions. |
+| [packaging-label-design](skills/packaging-label-design/SKILL.md) | Design product packaging and labels that stand out on shelf and meet print and legal requirements. |
+| [illustration-character-sheet](skills/illustration-character-sheet/SKILL.md) | Create a character sheet with turnarounds, expressions, and notes that keep a character consistent. |
+| [comic-panel-layout](skills/comic-panel-layout/SKILL.md) | Lay out comic pages with panel flow, pacing, and lettering space that guide the reader smoothly. |
+| [manga-page-basics](skills/manga-page-basics/SKILL.md) | Create manga pages with right-to-left flow, screentones, inking, and print-ready page setup. |
+| [color-palette-building](skills/color-palette-building/SKILL.md) | Build accessible, harmonious color palettes with defined roles for brand, web, print, and illustration. |
+
+### Indonesian UMKM & local business (25)
+
+| Skill | What it does |
+|---|---|
+| [warung-management-basics](skills/warung-management-basics/SKILL.md) | Run a small Indonesian warung or kiosk with simple stock, cash, pricing, and daily routines that keep margins visible. |
+| [umkm-digital-marketing](skills/umkm-digital-marketing/SKILL.md) | Market an Indonesian UMKM honestly with WhatsApp, Google Maps, and social media content that converts local customers. |
+| [umkm-pricing-costing](skills/umkm-pricing-costing/SKILL.md) | Calculate true cost (HPP), margin, and selling price for UMKM products so every sale actually makes money. |
+| [food-stall-menu-pricing](skills/food-stall-menu-pricing/SKILL.md) | Price a warung makan or food stall menu by portion costing, food-cost percentage, and smart menu structure. |
+| [coffee-shop-basics](skills/coffee-shop-basics/SKILL.md) | Start and run a small Indonesian coffee shop or kedai kopi with drink costing, bean sourcing, and repeat customers. |
+| [laundry-business-basics](skills/laundry-business-basics/SKILL.md) | Run a kiloan or satuan laundry with per-kilo costing, clear service tiers, and systems that prevent lost clothes. |
+| [barbershop-business-basics](skills/barbershop-business-basics/SKILL.md) | Run a barbershop or pangkas rambut with fair barber pay, hygiene standards, booking flow, and loyal regulars. |
+| [phone-repair-shop-basics](skills/phone-repair-shop-basics/SKILL.md) | Run a phone repair counter with honest diagnosis, sparepart tiers, warranty terms, and customer data safety. |
+| [wifi-reseller-business](skills/wifi-reseller-business/SKILL.md) | Build a neighbourhood WiFi reseller or RT/RW-net style service with honest packages, coverage planning, and support. |
+| [ice-business-basics](skills/ice-business-basics/SKILL.md) | Run a crystal ice cube or es balok business with production costing, cold-chain discipline, and reseller pricing. |
+| [frozen-food-selling](skills/frozen-food-selling/SKILL.md) | Sell frozen food from home or a small shop with freezer management, expiry control, and honest reseller pricing. |
+| [reseller-dropship-honest](skills/reseller-dropship-honest/SKILL.md) | Sell as a reseller or dropshipper honestly with real product knowledge, clear margins, and no fake claims. |
+| [shopee-selling-basics](skills/shopee-selling-basics/SKILL.md) | Sell on Shopee Indonesia with honest listings, fee-aware pricing, fast shipping, and healthy shop metrics. |
+| [tokopedia-selling-basics](skills/tokopedia-selling-basics/SKILL.md) | Sell on Tokopedia with trustworthy listings, Power Merchant readiness, and pricing that survives fees and promos. |
+| [tiktok-affiliate-honest](skills/tiktok-affiliate-honest/SKILL.md) | Earn TikTok affiliate commissions honestly by reviewing products you tested, disclosing links, and avoiding fake claims. |
+| [whatsapp-broadcast-ethical](skills/whatsapp-broadcast-ethical/SKILL.md) | Send WhatsApp broadcasts that customers welcome, using opt-in lists, useful content, and respect for opt-outs. |
+| [google-business-profile](skills/google-business-profile/SKILL.md) | Set up and maintain a Google Business Profile so local customers find your shop on Maps and Search with accurate info. |
+| [customer-loyalty-program](skills/customer-loyalty-program/SKILL.md) | Design a simple loyalty program for UMKM - stamp cards, member prices, or points - that rewards repeat buyers profitably. |
+| [stock-opname-basics](skills/stock-opname-basics/SKILL.md) | Count and reconcile physical stock against records to find shrinkage, expiry, and recording errors in a small business. |
+| [cashier-pos-basics](skills/cashier-pos-basics/SKILL.md) | Set up cashier and POS routines for UMKM covering payments, shift closing, discounts, and loss prevention. |
+| [invoice-receipt-making](skills/invoice-receipt-making/SKILL.md) | Create clear invoices, receipts, and quotations for UMKM that get paid faster and prevent payment disputes. |
+| [business-license-indonesia-basics](skills/business-license-indonesia-basics/SKILL.md) | Understand Indonesian small-business licensing basics like NIB and OSS, with steps to verify current official requirements. |
+| [halal-certification-basics](skills/halal-certification-basics/SKILL.md) | Understand halal certification in Indonesia through BPJPH and self-declare routes, with steps to verify official requirements. |
+| [franchise-evaluation](skills/franchise-evaluation/SKILL.md) | Evaluate a franchise or kemitraan offer with unit economics, contract checks, and red flags before paying any fee. |
+| [cooperative-business-basics](skills/cooperative-business-basics/SKILL.md) | Understand koperasi basics in Indonesia - member ownership, savings and loans, SHU, and governance - before joining or forming one. |
+
+### Writing, languages, learning & career (25)
+
+| Skill | What it does |
+|---|---|
+| [copywriting-headlines](skills/copywriting-headlines/SKILL.md) | Write clear, honest headlines and subheadlines for pages, ads, emails, and products that earn attention without clickbait. |
+| [story-outline-writing](skills/story-outline-writing/SKILL.md) | Outline a story with a clear premise, character arcs, and scene-by-scene beats before drafting prose. |
+| [novel-writing-basics](skills/novel-writing-basics/SKILL.md) | Plan and draft a novel sustainably with premise, structure, scene craft, and a realistic writing routine. |
+| [poetry-writing-basics](skills/poetry-writing-basics/SKILL.md) | Write poems with concrete imagery, deliberate line breaks, sound, and revision toward compression and surprise. |
+| [song-lyrics-writing](skills/song-lyrics-writing/SKILL.md) | Write singable lyrics with a strong hook, verse-chorus structure, concrete imagery, and rhythm matched to melody. |
+| [comic-script-writing](skills/comic-script-writing/SKILL.md) | Write comic scripts with clear panel descriptions, economical dialogue, and page turns that pull readers forward. |
+| [youtube-script-hooks](skills/youtube-script-hooks/SKILL.md) | Script YouTube videos with a strong opening hook, retention-aware structure, and a satisfying payoff. |
+| [blog-seo-writing](skills/blog-seo-writing/SKILL.md) | Write blog posts that satisfy search intent, rank honestly, and genuinely help readers with clear structure. |
+| [newsletter-writing](skills/newsletter-writing/SKILL.md) | Write newsletters readers open and finish, with a clear promise, scannable structure, and a consistent voice. |
+| [academic-writing-basics](skills/academic-writing-basics/SKILL.md) | Write honest academic work with clear argument, proper citation, and structure that respects evidence and sources. |
+| [essay-writing](skills/essay-writing/SKILL.md) | Write clear essays with a strong thesis, structured paragraphs, and a conclusion that earns its ending. |
+| [speech-writing](skills/speech-writing/SKILL.md) | Write speeches that sound natural aloud, with a memorable opening, clear structure, and a closing call to action. |
+| [japanese-learning-plan](skills/japanese-learning-plan/SKILL.md) | Build a practical Japanese study plan covering kana, kanji, grammar, listening, and speaking in balanced weekly routines. |
+| [korean-learning-plan](skills/korean-learning-plan/SKILL.md) | Build a practical Korean study plan covering Hangul, grammar patterns, vocabulary, listening, and speaking practice. |
+| [arabic-learning-plan](skills/arabic-learning-plan/SKILL.md) | Build a practical Arabic study plan covering the script, Modern Standard Arabic, dialect choices, and daily practice. |
+| [mandarin-learning-plan](skills/mandarin-learning-plan/SKILL.md) | Build a practical Mandarin study plan covering pinyin, tones, characters, vocabulary, and conversation practice. |
+| [math-study-plan](skills/math-study-plan/SKILL.md) | Build a math study plan based on diagnosing gaps, deliberate problem practice, and spaced review of weak topics. |
+| [science-study-plan](skills/science-study-plan/SKILL.md) | Build a science study plan using concept maps, active recall, worked problems, and lab-style reasoning across subjects. |
+| [exam-preparation](skills/exam-preparation/SKILL.md) | Prepare for exams with a realistic timetable, active recall, past papers, and calm routines for the final week. |
+| [memory-techniques](skills/memory-techniques/SKILL.md) | Use proven memory techniques — spaced repetition, retrieval practice, mnemonics, and memory palaces — to remember more. |
+| [speed-reading](skills/speed-reading/SKILL.md) | Read faster with better comprehension using purpose-setting, reduced subvocalisation, and structured previewing. |
+| [public-speaking-practice](skills/public-speaking-practice/SKILL.md) | Practise public speaking with structured rehearsal, recording feedback, and techniques for nerves and delivery. |
+| [freelance-proposal-writing](skills/freelance-proposal-writing/SKILL.md) | Write freelance proposals that show understanding of the client's problem, a clear plan, and credible proof. |
+| [linkedin-profile-basics](skills/linkedin-profile-basics/SKILL.md) | Build a credible LinkedIn profile with a clear headline, evidence-based summary, and experience written for readers. |
+| [remote-work-basics](skills/remote-work-basics/SKILL.md) | Set up effective remote work with clear communication habits, a functional workspace, and boundaries that protect focus. |
+
+### Money, health, home & travel (25)
+
+| Skill | What it does |
+|---|---|
+| [emergency-fund-planning](skills/emergency-fund-planning/SKILL.md) | Plan and build an emergency fund sized to essential monthly expenses, with a safe place to keep it and clear rules for using it. |
+| [investing-basics-education](skills/investing-basics-education/SKILL.md) | Explain investing fundamentals, risk, diversification, and scam red flags in plain language without recommending specific products. |
+| [stock-market-basics-education](skills/stock-market-basics-education/SKILL.md) | Teach how stock markets, shares, brokers, and orders work, and how to read basic company information without giving stock tips. |
+| [mutual-fund-basics-indonesia](skills/mutual-fund-basics-indonesia/SKILL.md) | Explain Indonesian mutual funds (reksa dana), their types, risks, fees, and how to read a fund fact sheet before investing. |
+| [gold-saving-basics](skills/gold-saving-basics/SKILL.md) | Explain physical and digital gold saving, buy-sell spreads, purity, storage, and safety checks for beginners in Indonesia. |
+| [insurance-basics-education](skills/insurance-basics-education/SKILL.md) | Explain how insurance works, common policy types, key terms, and how to evaluate coverage and exclusions before buying. |
+| [tax-basics-indonesia](skills/tax-basics-indonesia/SKILL.md) | Introduce Indonesian personal tax concepts, NPWP/NIK, annual SPT filing, and where to verify current rules with official DJP sources. |
+| [bpjs-basics-guide](skills/bpjs-basics-guide/SKILL.md) | Explain BPJS Kesehatan and BPJS Ketenagakerjaan membership, classes, contributions, and referral flow using official sources. |
+| [healthy-eating-basics](skills/healthy-eating-basics/SKILL.md) | Build balanced everyday meals with affordable Indonesian ingredients, portion guidance, and label-reading skills. |
+| [home-workout-basics](skills/home-workout-basics/SKILL.md) | Design a safe beginner bodyweight workout routine at home with progression, form cues, and recovery guidance. |
+| [running-training-basics](skills/running-training-basics/SKILL.md) | Build a beginner running plan with walk-run intervals, gradual mileage, footwear, and injury-prevention habits. |
+| [sleep-hygiene-basics](skills/sleep-hygiene-basics/SKILL.md) | Improve sleep quality with consistent schedules, light, caffeine, screen, and bedroom-environment habits. |
+| [stress-management-basics](skills/stress-management-basics/SKILL.md) | Practical everyday stress skills including breathing, workload triage, movement, sleep, and knowing when to seek support. |
+| [first-aid-basics](skills/first-aid-basics/SKILL.md) | Safety-first first aid for bleeding, burns, choking, fainting, and sprains, with clear emergency escalation steps. |
+| [home-cleaning-system](skills/home-cleaning-system/SKILL.md) | Build a realistic daily, weekly, and monthly home cleaning routine with supplies, zones, and decluttering steps. |
+| [home-repair-basics](skills/home-repair-basics/SKILL.md) | Handle small home repairs safely, from leaks and hinges to wall patching, and know when to call a professional. |
+| [gardening-basics](skills/gardening-basics/SKILL.md) | Start a productive home garden with site selection, soil preparation, watering, and simple pest management. |
+| [hydroponics-basics](skills/hydroponics-basics/SKILL.md) | Set up a small hydroponic system for leafy greens with nutrient, pH, light, and hygiene fundamentals. |
+| [pet-care-basics](skills/pet-care-basics/SKILL.md) | Cover everyday feeding, housing, exercise, grooming, vaccination, and vet-visit basics for common household pets. |
+| [travel-planning-indonesia](skills/travel-planning-indonesia/SKILL.md) | Plan trips within Indonesia covering transport, islands, seasons, documents, budgets, and local etiquette. |
+| [budget-travel-tips](skills/budget-travel-tips/SKILL.md) | Cut travel costs through timing, transport, lodging, food, and activity choices without sacrificing safety. |
+| [motorcycle-maintenance-basics](skills/motorcycle-maintenance-basics/SKILL.md) | Maintain a motorcycle with routine oil, chain, tire, brake, and battery checks plus a service schedule. |
+| [car-maintenance-basics](skills/car-maintenance-basics/SKILL.md) | Keep a car reliable with scheduled fluids, tires, brakes, battery, and inspection routines based on the owner's manual. |
+| [home-electricity-safety](skills/home-electricity-safety/SKILL.md) | Prevent electrical hazards at home with load awareness, safe cords and outlets, breaker basics, and when to call an electrician. |
+| [water-pump-troubleshooting](skills/water-pump-troubleshooting/SKILL.md) | Diagnose common household water-pump problems safely, from no water and low pressure to cycling and leaks. |
+
+### Creator economy, community & productivity (25)
+
+| Skill | What it does |
+|---|---|
+| [content-idea-system](skills/content-idea-system/SKILL.md) | Build a repeatable pipeline that captures, scores, and schedules content ideas so you never start from a blank page. |
+| [creator-media-kit](skills/creator-media-kit/SKILL.md) | Create an honest one-page media kit that shows brands your audience, results, and rates without inflated numbers. |
+| [brand-deal-negotiation](skills/brand-deal-negotiation/SKILL.md) | Negotiate sponsorship deals on scope, usage rights, exclusivity, and payment terms instead of arguing only about price. |
+| [fan-art-community](skills/fan-art-community/SKILL.md) | Run a fan-art community that encourages original work, credits artists, and handles contests and reposts fairly. |
+| [moderation-guidelines](skills/moderation-guidelines/SKILL.md) | Write moderation guidelines with clear rules, an escalation ladder, and an appeals path that moderators can apply consistently. |
+| [community-event-planning](skills/community-event-planning/SKILL.md) | Plan community events (online or in person) with a clear goal, run-of-show, roles, and a follow-up that keeps momentum. |
+| [discord-server-setup](skills/discord-server-setup/SKILL.md) | Set up a Discord server with a clear channel structure, roles, permissions, and onboarding that new members understand in minutes. |
+| [telegram-group-management](skills/telegram-group-management/SKILL.md) | Manage a Telegram group with clear rules, anti-spam settings, pinned resources, and admin routines that keep discussion useful. |
+| [facebook-group-moderation](skills/facebook-group-moderation/SKILL.md) | Moderate a Facebook group with membership questions, post approval settings, and admin routines that cut spam without killing discussion. |
+| [online-course-creation](skills/online-course-creation/SKILL.md) | Design and launch an online course with a defined outcome, a tight curriculum, and lessons students actually finish. |
+| [ebook-making](skills/ebook-making/SKILL.md) | Write, format, and publish an ebook with a clear promise, clean structure, and files that render well on every reader. |
+| [digital-product-selling](skills/digital-product-selling/SKILL.md) | Sell a digital product with a clear offer, honest sales page, reliable delivery, and support that prevents refunds. |
+| [notion-workspace-setup](skills/notion-workspace-setup/SKILL.md) | Set up a Notion workspace with a small set of databases, dashboards, and templates that stay fast and findable. |
+| [obsidian-note-system](skills/obsidian-note-system/SKILL.md) | Build an Obsidian vault with simple folders, links, and daily notes that make ideas easy to capture and rediscover. |
+| [task-management-system](skills/task-management-system/SKILL.md) | Run a task system with capture, prioritisation, and weekly review so commitments stop living in your head. |
+| [calendar-planning](skills/calendar-planning/SKILL.md) | Plan your calendar with time blocking, buffers, and a weekly layout that protects priorities and energy. |
+| [focus-deep-work](skills/focus-deep-work/SKILL.md) | Build deep-work sessions with environment design, single-tasking rules, and shutdown rituals that produce focused output. |
+| [digital-minimalism](skills/digital-minimalism/SKILL.md) | Reduce digital clutter and compulsive use with an audit, intentional defaults, and replacement habits that stick. |
+| [second-brain-system](skills/second-brain-system/SKILL.md) | Build a second brain that captures, organises, distils, and expresses ideas using a simple PARA-style structure. |
+| [meeting-facilitation](skills/meeting-facilitation/SKILL.md) | Facilitate meetings with a clear purpose, agenda, time discipline, and decisions recorded with owners and dates. |
+| [team-communication](skills/team-communication/SKILL.md) | Set team communication norms for channels, response times, updates, and escalation so information flows without constant pings. |
+| [project-management-basics](skills/project-management-basics/SKILL.md) | Manage a project with a defined scope, milestones, owners, risks, and status rhythm from kickoff to closeout. |
+| [kanban-workflow](skills/kanban-workflow/SKILL.md) | Run a Kanban board with WIP limits, clear column policies, and flow metrics that expose bottlenecks. |
+| [personal-knowledge-management](skills/personal-knowledge-management/SKILL.md) | Practise personal knowledge management by capturing selectively, organising for retrieval, and turning notes into output. |
+| [journaling-system](skills/journaling-system/SKILL.md) | Keep a journaling practice with daily prompts, weekly reviews, and privacy rules that make reflection sustainable. |
+
+### Defensive security, privacy & tech support (25)
+
+| Skill | What it does |
+|---|---|
+| [vpn-basics-guide](skills/vpn-basics-guide/SKILL.md) | Explain and set up a VPN for privacy on untrusted networks without overstating what it protects. |
+| [antivirus-malware-cleanup](skills/antivirus-malware-cleanup/SKILL.md) | Safely remove suspected malware from a personal device and verify the system is clean afterwards. |
+| [browser-security-settings](skills/browser-security-settings/SKILL.md) | Harden browser privacy and security settings while keeping everyday browsing usable. |
+| [email-security-basics](skills/email-security-basics/SKILL.md) | Secure an email account and teach safer handling of attachments, links, and recovery options. |
+| [social-account-recovery](skills/social-account-recovery/SKILL.md) | Recover access to your own social account through official channels only, then lock it down. |
+| [identity-theft-prevention](skills/identity-theft-prevention/SKILL.md) | Reduce the risk of identity theft and respond quickly if personal data is exposed. |
+| [child-online-safety](skills/child-online-safety/SKILL.md) | Set up age-appropriate device, app, and conversation habits that keep children safer online. |
+| [smart-home-basics](skills/smart-home-basics/SKILL.md) | Plan and secure a small smart-home setup so convenience does not create new risks. |
+| [cctv-home-setup](skills/cctv-home-setup/SKILL.md) | Plan, install, and secure a home camera system with sensible placement and privacy. |
+| [router-configuration-basics](skills/router-configuration-basics/SKILL.md) | Configure a home router for strong Wi-Fi security, coverage, and easy maintenance. |
+| [network-troubleshooting](skills/network-troubleshooting/SKILL.md) | Diagnose home or small-office network problems methodically from the wall socket outward. |
+| [printer-troubleshooting](skills/printer-troubleshooting/SKILL.md) | Fix common home and office printer problems: offline errors, jams, streaks, and driver issues. |
+| [windows-troubleshooting](skills/windows-troubleshooting/SKILL.md) | Diagnose and fix common Windows problems safely, with backups before risky changes. |
+| [android-troubleshooting](skills/android-troubleshooting/SKILL.md) | Fix common Android problems: battery drain, storage, app crashes, and connectivity. |
+| [iphone-basics-guide](skills/iphone-basics-guide/SKILL.md) | Set up and teach essential iPhone features, privacy settings, and account security. |
+| [data-recovery-basics](skills/data-recovery-basics/SKILL.md) | Recover deleted or inaccessible files safely and know when to stop and seek professional help. |
+| [cloud-storage-organization](skills/cloud-storage-organization/SKILL.md) | Organize cloud files with a simple folder system, sharing rules, and backup awareness. |
+| [password-hygiene-audit](skills/password-hygiene-audit/SKILL.md) | Audit passwords across accounts and migrate to a password manager with two-factor authentication. |
+| [scam-message-spotting](skills/scam-message-spotting/SKILL.md) | Recognize and respond to scam texts, emails, and social messages without engaging the sender. |
+| [online-privacy-for-creators](skills/online-privacy-for-creators/SKILL.md) | Protect a creator's identity, location, and accounts while staying publicly visible. |
+| [ai-safety-basics](skills/ai-safety-basics/SKILL.md) | Use AI chatbots and generators safely: protect private data, verify outputs, and respect others. |
+| [deepfake-spotting](skills/deepfake-spotting/SKILL.md) | Spot likely AI-generated or manipulated media and verify before sharing or acting. |
+| [copyright-basics-creators](skills/copyright-basics-creators/SKILL.md) | Understand copyright fundamentals for publishing music, video, images, and writing online. |
+| [creative-commons-guide](skills/creative-commons-guide/SKILL.md) | Choose and correctly use Creative Commons licenses for sharing and reusing creative work. |
+| [open-source-licensing-basics](skills/open-source-licensing-basics/SKILL.md) | Understand common open-source licenses and comply when using or releasing code. |
 
 ## Notes
 
